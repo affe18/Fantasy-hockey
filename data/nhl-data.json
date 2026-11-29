@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:16:58.326841+00:00",
+  "updatedAt": "2026-11-29T19:30:04.361795+00:00",
   "season": "current",
   "sourceStatus": {
     "nhlStats": false,
@@ -78,7 +78,7 @@
           "sequenceNumber": 436
         }
       ],
-      "gameState": "FUT",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 30,
@@ -86,34 +86,9 @@
           "default": "Wild"
         },
         "abbrev": "MIN",
-        "record": "18-4-6",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-        "odds": [
-          {
-            "providerId": 9,
-            "value": "-250"
-          },
-          {
-            "providerId": 3,
-            "value": "1.40"
-          },
-          {
-            "providerId": 6,
-            "value": "3.01"
-          },
-          {
-            "providerId": 7,
-            "value": "-245"
-          },
-          {
-            "providerId": 8,
-            "value": "-258"
-          },
-          {
-            "providerId": 10,
-            "value": "1.73"
-          }
-        ]
+        "score": 0,
+        "sog": 6,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg"
       },
       "homeTeam": {
         "id": 16,
@@ -121,130 +96,84 @@
           "default": "Blackhawks"
         },
         "abbrev": "CHI",
-        "record": "10-14-2",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-        "odds": [
-          {
-            "providerId": 9,
-            "value": "+205"
-          },
-          {
-            "providerId": 3,
-            "value": "2.95"
-          },
-          {
-            "providerId": 6,
-            "value": "1.39"
-          },
-          {
-            "providerId": 7,
-            "value": "+198"
-          },
-          {
-            "providerId": 8,
-            "value": "+205"
-          },
-          {
-            "providerId": 10,
-            "value": "4.20"
-          }
-        ]
+        "score": 1,
+        "sog": 8,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg"
       },
       "gameCenterLink": "/gamecenter/min-vs-chi/2026/11/29/2026020428",
+      "clock": {
+        "timeRemaining": "10:20",
+        "secondsRemaining": 620,
+        "running": false,
+        "inIntermission": false
+      },
       "neutralSite": false,
       "venueTimezone": "America/Chicago",
-      "ticketsLink": "https://www.ticketmaster.com/event/040064F09073788D?brand=nhl&wt.mc_id=NHL_LEAGUE_CHI_SCORES_PG_GM15&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_CHI&utm_content=SCORES_PG_GM15",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/040064F09073788D?brand=nhl&wt.mc_id=NHL_LEAGUE_CHI_SCORES_PG_GM15&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_CHI&utm_content=SCORES_PG_GM15",
-      "teamLeaders": [
-        {
-          "id": 8478864,
-          "firstName": {
-            "default": "Kirill"
-          },
-          "lastName": {
-            "default": "Kaprizov"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8478864.png",
-          "teamAbbrev": "MIN",
-          "sweaterNumber": 97,
-          "position": "L",
-          "category": "goals",
-          "value": 19
+      "period": 1,
+      "periodDescriptor": {
+        "number": 1,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "situation": {
+        "homeTeam": {
+          "abbrev": "CHI",
+          "situationDescriptions": [
+            "PP"
+          ],
+          "strength": 5
         },
+        "awayTeam": {
+          "abbrev": "MIN",
+          "strength": 4
+        },
+        "situationCode": "1451",
+        "timeRemaining": "01:48",
+        "secondsRemaining": 108
+      },
+      "goals": [
         {
-          "id": 8484390,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "04:02",
+          "playerId": 8476882,
+          "name": {
+            "default": "T. Teravainen",
+            "cs": "T. Teräväinen",
+            "fi": "T. Teräväinen",
+            "sk": "T. Teräväinen",
+            "sv": "T. Teräväinen"
+          },
           "firstName": {
-            "default": "Roman"
+            "default": "Teuvo"
           },
           "lastName": {
-            "default": "Kantserov"
+            "default": "Teravainen",
+            "cs": "Teräväinen",
+            "fi": "Teräväinen",
+            "sk": "Teräväinen",
+            "sv": "Teräväinen"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8484390.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8485391,
+              "name": {
+                "default": "A. Frondell"
+              },
+              "assistsToDate": 8
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8476882.png",
           "teamAbbrev": "CHI",
-          "sweaterNumber": 80,
-          "position": "R",
-          "category": "goals",
-          "value": 15
-        },
-        {
-          "id": 8478864,
-          "firstName": {
-            "default": "Kirill"
-          },
-          "lastName": {
-            "default": "Kaprizov"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8478864.png",
-          "teamAbbrev": "MIN",
-          "sweaterNumber": 97,
-          "position": "L",
-          "category": "assists",
-          "value": 30
-        },
-        {
-          "id": 8474141,
-          "firstName": {
-            "default": "Patrick"
-          },
-          "lastName": {
-            "default": "Kane"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8474141.png",
-          "teamAbbrev": "CHI",
-          "sweaterNumber": 88,
-          "position": "R",
-          "category": "assists",
-          "value": 16
-        },
-        {
-          "id": 8482661,
-          "firstName": {
-            "default": "Jesper"
-          },
-          "lastName": {
-            "default": "Wallstedt"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8482661.png",
-          "teamAbbrev": "MIN",
-          "sweaterNumber": 30,
-          "position": "G",
-          "category": "wins",
-          "value": 16
-        },
-        {
-          "id": 8481519,
-          "firstName": {
-            "default": "Spencer"
-          },
-          "lastName": {
-            "default": "Knight"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8481519.png",
-          "teamAbbrev": "CHI",
-          "sweaterNumber": 30,
-          "position": "G",
-          "category": "wins",
-          "value": 9
+          "goalsToDate": 3,
+          "awayScore": 0,
+          "homeScore": 1,
+          "strength": "ev"
         }
       ]
     },
@@ -303,24 +232,24 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
         "odds": [
           {
-            "providerId": 8,
-            "value": "+245"
-          },
-          {
-            "providerId": 7,
-            "value": "+245"
-          },
-          {
-            "providerId": 6,
-            "value": "3.34"
+            "providerId": 3,
+            "value": "3.40"
           },
           {
             "providerId": 9,
             "value": "+240"
           },
           {
-            "providerId": 3,
-            "value": "3.40"
+            "providerId": 6,
+            "value": "3.34"
+          },
+          {
+            "providerId": 7,
+            "value": "+245"
+          },
+          {
+            "providerId": 8,
+            "value": "+245"
           },
           {
             "providerId": 10,
@@ -338,24 +267,24 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
         "odds": [
           {
-            "providerId": 8,
-            "value": "-312"
-          },
-          {
-            "providerId": 7,
-            "value": "-310"
-          },
-          {
-            "providerId": 6,
-            "value": "1.33"
+            "providerId": 3,
+            "value": "1.32"
           },
           {
             "providerId": 9,
             "value": "-298"
           },
           {
-            "providerId": 3,
-            "value": "1.32"
+            "providerId": 6,
+            "value": "1.33"
+          },
+          {
+            "providerId": 7,
+            "value": "-310"
+          },
+          {
+            "providerId": 8,
+            "value": "-312"
           },
           {
             "providerId": 10,
@@ -535,7 +464,7 @@
           "sequenceNumber": 436
         }
       ],
-      "gameState": "FUT",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 30,
@@ -543,34 +472,9 @@
           "default": "Wild"
         },
         "abbrev": "MIN",
-        "record": "18-4-6",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-        "odds": [
-          {
-            "providerId": 9,
-            "value": "-250"
-          },
-          {
-            "providerId": 3,
-            "value": "1.40"
-          },
-          {
-            "providerId": 6,
-            "value": "3.01"
-          },
-          {
-            "providerId": 7,
-            "value": "-245"
-          },
-          {
-            "providerId": 8,
-            "value": "-258"
-          },
-          {
-            "providerId": 10,
-            "value": "1.73"
-          }
-        ]
+        "score": 0,
+        "sog": 6,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg"
       },
       "homeTeam": {
         "id": 16,
@@ -578,130 +482,84 @@
           "default": "Blackhawks"
         },
         "abbrev": "CHI",
-        "record": "10-14-2",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-        "odds": [
-          {
-            "providerId": 9,
-            "value": "+205"
-          },
-          {
-            "providerId": 3,
-            "value": "2.95"
-          },
-          {
-            "providerId": 6,
-            "value": "1.39"
-          },
-          {
-            "providerId": 7,
-            "value": "+198"
-          },
-          {
-            "providerId": 8,
-            "value": "+205"
-          },
-          {
-            "providerId": 10,
-            "value": "4.20"
-          }
-        ]
+        "score": 1,
+        "sog": 8,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg"
       },
       "gameCenterLink": "/gamecenter/min-vs-chi/2026/11/29/2026020428",
+      "clock": {
+        "timeRemaining": "10:20",
+        "secondsRemaining": 620,
+        "running": false,
+        "inIntermission": false
+      },
       "neutralSite": false,
       "venueTimezone": "America/Chicago",
-      "ticketsLink": "https://www.ticketmaster.com/event/040064F09073788D?brand=nhl&wt.mc_id=NHL_LEAGUE_CHI_SCORES_PG_GM15&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_CHI&utm_content=SCORES_PG_GM15",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/040064F09073788D?brand=nhl&wt.mc_id=NHL_LEAGUE_CHI_SCORES_PG_GM15&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_CHI&utm_content=SCORES_PG_GM15",
-      "teamLeaders": [
-        {
-          "id": 8478864,
-          "firstName": {
-            "default": "Kirill"
-          },
-          "lastName": {
-            "default": "Kaprizov"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8478864.png",
-          "teamAbbrev": "MIN",
-          "sweaterNumber": 97,
-          "position": "L",
-          "category": "goals",
-          "value": 19
+      "period": 1,
+      "periodDescriptor": {
+        "number": 1,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "situation": {
+        "homeTeam": {
+          "abbrev": "CHI",
+          "situationDescriptions": [
+            "PP"
+          ],
+          "strength": 5
         },
+        "awayTeam": {
+          "abbrev": "MIN",
+          "strength": 4
+        },
+        "situationCode": "1451",
+        "timeRemaining": "01:48",
+        "secondsRemaining": 108
+      },
+      "goals": [
         {
-          "id": 8484390,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "04:02",
+          "playerId": 8476882,
+          "name": {
+            "default": "T. Teravainen",
+            "cs": "T. Teräväinen",
+            "fi": "T. Teräväinen",
+            "sk": "T. Teräväinen",
+            "sv": "T. Teräväinen"
+          },
           "firstName": {
-            "default": "Roman"
+            "default": "Teuvo"
           },
           "lastName": {
-            "default": "Kantserov"
+            "default": "Teravainen",
+            "cs": "Teräväinen",
+            "fi": "Teräväinen",
+            "sk": "Teräväinen",
+            "sv": "Teräväinen"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8484390.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8485391,
+              "name": {
+                "default": "A. Frondell"
+              },
+              "assistsToDate": 8
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8476882.png",
           "teamAbbrev": "CHI",
-          "sweaterNumber": 80,
-          "position": "R",
-          "category": "goals",
-          "value": 15
-        },
-        {
-          "id": 8478864,
-          "firstName": {
-            "default": "Kirill"
-          },
-          "lastName": {
-            "default": "Kaprizov"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8478864.png",
-          "teamAbbrev": "MIN",
-          "sweaterNumber": 97,
-          "position": "L",
-          "category": "assists",
-          "value": 30
-        },
-        {
-          "id": 8474141,
-          "firstName": {
-            "default": "Patrick"
-          },
-          "lastName": {
-            "default": "Kane"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8474141.png",
-          "teamAbbrev": "CHI",
-          "sweaterNumber": 88,
-          "position": "R",
-          "category": "assists",
-          "value": 16
-        },
-        {
-          "id": 8482661,
-          "firstName": {
-            "default": "Jesper"
-          },
-          "lastName": {
-            "default": "Wallstedt"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8482661.png",
-          "teamAbbrev": "MIN",
-          "sweaterNumber": 30,
-          "position": "G",
-          "category": "wins",
-          "value": 16
-        },
-        {
-          "id": 8481519,
-          "firstName": {
-            "default": "Spencer"
-          },
-          "lastName": {
-            "default": "Knight"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8481519.png",
-          "teamAbbrev": "CHI",
-          "sweaterNumber": 30,
-          "position": "G",
-          "category": "wins",
-          "value": 9
+          "goalsToDate": 3,
+          "awayScore": 0,
+          "homeScore": 1,
+          "strength": "ev"
         }
       ]
     },
@@ -760,24 +618,24 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
         "odds": [
           {
-            "providerId": 8,
-            "value": "+245"
-          },
-          {
-            "providerId": 7,
-            "value": "+245"
-          },
-          {
-            "providerId": 6,
-            "value": "3.34"
+            "providerId": 3,
+            "value": "3.40"
           },
           {
             "providerId": 9,
             "value": "+240"
           },
           {
-            "providerId": 3,
-            "value": "3.40"
+            "providerId": 6,
+            "value": "3.34"
+          },
+          {
+            "providerId": 7,
+            "value": "+245"
+          },
+          {
+            "providerId": 8,
+            "value": "+245"
           },
           {
             "providerId": 10,
@@ -795,24 +653,24 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
         "odds": [
           {
-            "providerId": 8,
-            "value": "-312"
-          },
-          {
-            "providerId": 7,
-            "value": "-310"
-          },
-          {
-            "providerId": 6,
-            "value": "1.33"
+            "providerId": 3,
+            "value": "1.32"
           },
           {
             "providerId": 9,
             "value": "-298"
           },
           {
-            "providerId": 3,
-            "value": "1.32"
+            "providerId": 6,
+            "value": "1.33"
+          },
+          {
+            "providerId": 7,
+            "value": "-310"
+          },
+          {
+            "providerId": 8,
+            "value": "-312"
           },
           {
             "providerId": 10,
@@ -28034,6 +27892,619 @@
       "id": "30",
       "displayName": "Minnesota Wild",
       "injuries": [
+        {
+          "id": "601710",
+          "longComment": "Yurov will miss at least one game, but it's unclear if he will be ready to return against Anaheim on Tuesday. He has earned nine goals, 12 points, 45 shots on net, 21 blocked shots and 18 hits in 28 appearances this season. Nico Sturm will replace Yurov in Sunday's lineup against the Blackhawks.",
+          "shortComment": "Yurov (upper body) won't play against Chicago on Sunday, according to Joe Smith of The Athletic.",
+          "status": "Out",
+          "date": "2026-11-29T18:49Z",
+          "athlete": {
+            "firstName": "Danila",
+            "lastName": "Yurov",
+            "displayName": "Danila Yurov",
+            "shortName": "D. Yurov",
+            "links": [
+              {
+                "language": "en-US",
+                "rel": [
+                  "playercard",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/5080172",
+                "text": "Player Card",
+                "shortText": "Player Card",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/stats/_/id/5080172/danila-yurov",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5080172&section=stats",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "splits",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/splits/_/id/5080172/danila-yurov",
+                "text": "Splits",
+                "shortText": "Splits",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/gamelog/_/id/5080172/danila-yurov",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5080172&section=gamelog",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/news/_/id/5080172/danila-yurov",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5080172&section=news",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/bio/_/id/5080172/danila-yurov",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5080172&section=bio",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/5080172/danila-yurov",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5080172",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              }
+            ],
+            "headshot": {
+              "href": "https://a.espncdn.com/i/headshots/nhl/players/full/5080172.png",
+              "alt": "Danila Yurov"
+            },
+            "position": {
+              "id": "3",
+              "name": "Right Wing",
+              "displayName": "Right Wing",
+              "abbreviation": "RW",
+              "leaf": true
+            },
+            "team": {
+              "id": "30",
+              "uid": "s:70~l:90~t:30",
+              "slug": "minnesota-wild",
+              "name": "Wild",
+              "abbreviation": "MIN",
+              "displayName": "Minnesota Wild",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2024-07-02T15:51Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/min.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-07-02T15:46Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard"
+                  ],
+                  "lastUpdated": "2024-07-02T15:51Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/min.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-07-02T15:46Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b024c635-e192-6545-f8c1-b5da0df5ff6c/logos/primary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b024c635-e192-6545-f8c1-b5da0df5ff6c/logos/primary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b024c635-e192-6545-f8c1-b5da0df5ff6c/logos/primary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b024c635-e192-6545-f8c1-b5da0df5ff6c/logos/primary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b024c635-e192-6545-f8c1-b5da0df5ff6c/logos/primary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b024c635-e192-6545-f8c1-b5da0df5ff6c/logos/primary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b024c635-e192-6545-f8c1-b5da0df5ff6c/logos/secondary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b024c635-e192-6545-f8c1-b5da0df5ff6c/logos/secondary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b024c635-e192-6545-f8c1-b5da0df5ff6c/logos/secondary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b024c635-e192-6545-f8c1-b5da0df5ff6c/logos/secondary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b024c635-e192-6545-f8c1-b5da0df5ff6c/logos/secondary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/b024c635-e192-6545-f8c1-b5da0df5ff6c/logos/secondary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                }
+              ],
+              "links": [
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/_/name/min/minnesota-wild",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "mobile",
+                    "team"
+                  ],
+                  "href": "https://m.espn.com/nhl/clubhouse?teamId=30",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/roster/_/name/min/minnesota-wild",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:30&section=roster",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/stats/_/name/min/minnesota-wild",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:30&section=stats",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/schedule/_/name/min",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:30&section=scores",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "photos",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/photos/_/name/min",
+                  "text": "photos",
+                  "shortText": "photos",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "tickets",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.vividseats.com/minnesota-wild-tickets--sports-nhl-hockey/performer/1137?wsUser=717",
+                  "text": "Tickets",
+                  "shortText": "Tickets",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "transactions",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/transactions/_/name/min",
+                  "text": "Transactions",
+                  "shortText": "Transactions",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "injuries",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/injuries/_/name/min",
+                  "text": "Injuries",
+                  "shortText": "Injuries",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/line-combo/_/name/min",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:30&section=depthchart",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                }
+              ]
+            },
+            "notes": {
+              "items": [
+                {
+                  "id": "601710",
+                  "type": "news",
+                  "date": "2026-11-29T18:49Z",
+                  "headline": "Yurov (upper body) won't play against Chicago on Sunday, according to Joe Smith of The Athletic.",
+                  "text": "Yurov will miss at least one game, but it's unclear if he will be ready to return against Anaheim on Tuesday. He has earned nine goals, 12 points, 45 shots on net, 21 blocked shots and 18 hits in 28 appearances this season. Nico Sturm will replace Yurov in Sunday's lineup against the Blackhawks.",
+                  "source": "RotoWire",
+                  "injury": {
+                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/5080172/injuries/601710?lang=en&region=us"
+                  }
+                },
+                {
+                  "id": "601707",
+                  "type": "news",
+                  "date": "2026-11-29T18:47Z",
+                  "headline": "out",
+                  "text": "out",
+                  "source": "RotoWire",
+                  "injury": {
+                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/5080172/injuries/601707?lang=en&region=us"
+                  }
+                }
+              ]
+            },
+            "status": {
+              "id": "1",
+              "name": "Active",
+              "type": "active",
+              "abbreviation": "Active"
+            }
+          },
+          "source": {
+            "id": "1",
+            "description": "basic/manual",
+            "state": "basic"
+          },
+          "type": {
+            "id": "4",
+            "name": "INJURY_STATUS_OUT",
+            "description": "out",
+            "abbreviation": "O"
+          },
+          "details": {
+            "fantasyStatus": {
+              "description": "OUT",
+              "abbreviation": "OUT"
+            },
+            "type": "Upper Body",
+            "returnDate": "2026-12-01"
+          }
+        },
         {
           "id": "601516",
           "longComment": "Maatta resumed skating Saturday, which is a solid indication that the 32-year-old blueliner is nearing a return. Prior to missing the team's last six games with an upper-body injury, he compiled a goal, six points, a plus-11 rating, 10 shots on net and 31 blocked shots over 18 appearances this season. He'll have a chance to return during the upcoming three-game road trip, with his first opportunity being Sunday's clash against the Blackhawks.",
