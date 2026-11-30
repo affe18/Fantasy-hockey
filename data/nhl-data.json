@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:19:58.944071+00:00",
+  "updatedAt": "2026-11-30T21:25:51.739646+00:00",
   "season": "current",
   "sourceStatus": {
     "nhlStats": false,
@@ -55,7 +55,7 @@
           "sequenceNumber": 657
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "FINAL",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 9,
@@ -64,8 +64,8 @@
           "fr": "Sénateurs"
         },
         "abbrev": "OTT",
-        "score": 2,
-        "sog": 28,
+        "score": 3,
+        "sog": 30,
         "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
       },
       "homeTeam": {
@@ -75,14 +75,14 @@
         },
         "abbrev": "NSH",
         "score": 2,
-        "sog": 22,
+        "sog": 28,
         "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
       },
       "gameCenterLink": "/gamecenter/ott-vs-nsh/2026/11/30/2026020430",
       "clock": {
-        "timeRemaining": "09:03",
-        "secondsRemaining": 543,
-        "running": true,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
+        "running": false,
         "inIntermission": false
       },
       "neutralSite": false,
@@ -93,21 +93,8 @@
         "periodType": "REG",
         "maxRegulationPeriods": 3
       },
-      "situation": {
-        "homeTeam": {
-          "abbrev": "NSH",
-          "situationDescriptions": [
-            "PP"
-          ],
-          "strength": 5
-        },
-        "awayTeam": {
-          "abbrev": "OTT",
-          "strength": 4
-        },
-        "situationCode": "1451",
-        "timeRemaining": "01:34",
-        "secondsRemaining": 94
+      "gameOutcome": {
+        "lastPeriodType": "REG"
       },
       "goals": [
         {
@@ -199,6 +186,8 @@
           "awayScore": 0,
           "homeScore": 2,
           "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/ott-nsh-skjei-scores-goal-against-linus-ullmark-6409051013112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/ott-nsh-skjei-marque-un-but-contre-linus-ullmark-6409052572112",
           "highlightClip": 6409051013112,
           "highlightClipFr": 6409052572112,
           "discreteClip": 6409050433112,
@@ -245,7 +234,9 @@
           "awayScore": 1,
           "homeScore": 2,
           "strength": "ev",
-          "highlightClip": 6409052652112,
+          "highlightClipSharingUrl": "https://nhl.com/video/ott-nsh-tomasino-scores-goal-against-juuse-saros-6409052432112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/ott-nsh-tomasino-marque-un-but-contre-juuse-saros-6409054193112",
+          "highlightClip": 6409052432112,
           "highlightClipFr": 6409054193112,
           "discreteClip": 6409052588112
         },
@@ -290,10 +281,58 @@
           "awayScore": 2,
           "homeScore": 2,
           "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/ott-nsh-stutzle-scores-goal-against-juuse-saros-6409052605112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/ott-nsh-stutzle-marque-un-but-contre-juuse-saros-6409052698112",
           "highlightClip": 6409052605112,
           "highlightClipFr": 6409052698112,
           "discreteClip": 6409052408112,
           "discreteClipFr": 6409053176112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "18:37",
+          "playerId": 8484321,
+          "name": {
+            "default": "N. Matinpalo"
+          },
+          "firstName": {
+            "default": "Nikolas"
+          },
+          "lastName": {
+            "default": "Matinpalo"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482095,
+              "name": {
+                "default": "T. Kleven"
+              },
+              "assistsToDate": 5
+            },
+            {
+              "playerId": 8481596,
+              "name": {
+                "default": "S. Pinto"
+              },
+              "assistsToDate": 10
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8484321.png",
+          "teamAbbrev": "OTT",
+          "goalsToDate": 1,
+          "awayScore": 3,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClip": 6409053844112,
+          "highlightClipFr": 6409055500112,
+          "discreteClip": 6409054425112,
+          "discreteClipFr": 6409053944112
         }
       ]
     },
@@ -586,7 +625,7 @@
           },
           {
             "providerId": 3,
-            "value": "1.99"
+            "value": "2.01"
           },
           {
             "providerId": 10,
@@ -621,7 +660,7 @@
           },
           {
             "providerId": 3,
-            "value": "1.85"
+            "value": "1.84"
           },
           {
             "providerId": 10,
@@ -789,7 +828,7 @@
           },
           {
             "providerId": 8,
-            "value": "+111"
+            "value": "+112"
           },
           {
             "providerId": 10,
@@ -824,7 +863,7 @@
           },
           {
             "providerId": 8,
-            "value": "-134"
+            "value": "-135"
           },
           {
             "providerId": 10,
@@ -993,7 +1032,7 @@
           },
           {
             "providerId": 7,
-            "value": "+220"
+            "value": "+230"
           },
           {
             "providerId": 3,
@@ -1028,7 +1067,7 @@
           },
           {
             "providerId": 7,
-            "value": "-275"
+            "value": "-285"
           },
           {
             "providerId": 3,
@@ -1192,7 +1231,7 @@
         "odds": [
           {
             "providerId": 3,
-            "value": "1.86"
+            "value": "1.83"
           },
           {
             "providerId": 6,
@@ -1208,7 +1247,7 @@
           },
           {
             "providerId": 7,
-            "value": "-118"
+            "value": "-120"
           }
         ]
       },
@@ -1223,7 +1262,7 @@
         "odds": [
           {
             "providerId": 3,
-            "value": "1.98"
+            "value": "2.02"
           },
           {
             "providerId": 6,
@@ -1388,7 +1427,7 @@
           "sequenceNumber": 657
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "FINAL",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 9,
@@ -1397,8 +1436,8 @@
           "fr": "Sénateurs"
         },
         "abbrev": "OTT",
-        "score": 2,
-        "sog": 28,
+        "score": 3,
+        "sog": 30,
         "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
       },
       "homeTeam": {
@@ -1408,14 +1447,14 @@
         },
         "abbrev": "NSH",
         "score": 2,
-        "sog": 22,
+        "sog": 28,
         "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
       },
       "gameCenterLink": "/gamecenter/ott-vs-nsh/2026/11/30/2026020430",
       "clock": {
-        "timeRemaining": "09:03",
-        "secondsRemaining": 543,
-        "running": true,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
+        "running": false,
         "inIntermission": false
       },
       "neutralSite": false,
@@ -1426,21 +1465,8 @@
         "periodType": "REG",
         "maxRegulationPeriods": 3
       },
-      "situation": {
-        "homeTeam": {
-          "abbrev": "NSH",
-          "situationDescriptions": [
-            "PP"
-          ],
-          "strength": 5
-        },
-        "awayTeam": {
-          "abbrev": "OTT",
-          "strength": 4
-        },
-        "situationCode": "1451",
-        "timeRemaining": "01:34",
-        "secondsRemaining": 94
+      "gameOutcome": {
+        "lastPeriodType": "REG"
       },
       "goals": [
         {
@@ -1532,6 +1558,8 @@
           "awayScore": 0,
           "homeScore": 2,
           "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/ott-nsh-skjei-scores-goal-against-linus-ullmark-6409051013112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/ott-nsh-skjei-marque-un-but-contre-linus-ullmark-6409052572112",
           "highlightClip": 6409051013112,
           "highlightClipFr": 6409052572112,
           "discreteClip": 6409050433112,
@@ -1578,7 +1606,9 @@
           "awayScore": 1,
           "homeScore": 2,
           "strength": "ev",
-          "highlightClip": 6409052652112,
+          "highlightClipSharingUrl": "https://nhl.com/video/ott-nsh-tomasino-scores-goal-against-juuse-saros-6409052432112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/ott-nsh-tomasino-marque-un-but-contre-juuse-saros-6409054193112",
+          "highlightClip": 6409052432112,
           "highlightClipFr": 6409054193112,
           "discreteClip": 6409052588112
         },
@@ -1623,10 +1653,58 @@
           "awayScore": 2,
           "homeScore": 2,
           "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/ott-nsh-stutzle-scores-goal-against-juuse-saros-6409052605112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/ott-nsh-stutzle-marque-un-but-contre-juuse-saros-6409052698112",
           "highlightClip": 6409052605112,
           "highlightClipFr": 6409052698112,
           "discreteClip": 6409052408112,
           "discreteClipFr": 6409053176112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "18:37",
+          "playerId": 8484321,
+          "name": {
+            "default": "N. Matinpalo"
+          },
+          "firstName": {
+            "default": "Nikolas"
+          },
+          "lastName": {
+            "default": "Matinpalo"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482095,
+              "name": {
+                "default": "T. Kleven"
+              },
+              "assistsToDate": 5
+            },
+            {
+              "playerId": 8481596,
+              "name": {
+                "default": "S. Pinto"
+              },
+              "assistsToDate": 10
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8484321.png",
+          "teamAbbrev": "OTT",
+          "goalsToDate": 1,
+          "awayScore": 3,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClip": 6409053844112,
+          "highlightClipFr": 6409055500112,
+          "discreteClip": 6409054425112,
+          "discreteClipFr": 6409053944112
         }
       ]
     },
@@ -1919,7 +1997,7 @@
           },
           {
             "providerId": 3,
-            "value": "1.99"
+            "value": "2.01"
           },
           {
             "providerId": 10,
@@ -1954,7 +2032,7 @@
           },
           {
             "providerId": 3,
-            "value": "1.85"
+            "value": "1.84"
           },
           {
             "providerId": 10,
@@ -2122,7 +2200,7 @@
           },
           {
             "providerId": 8,
-            "value": "+111"
+            "value": "+112"
           },
           {
             "providerId": 10,
@@ -2157,7 +2235,7 @@
           },
           {
             "providerId": 8,
-            "value": "-134"
+            "value": "-135"
           },
           {
             "providerId": 10,
@@ -2326,7 +2404,7 @@
           },
           {
             "providerId": 7,
-            "value": "+220"
+            "value": "+230"
           },
           {
             "providerId": 3,
@@ -2361,7 +2439,7 @@
           },
           {
             "providerId": 7,
-            "value": "-275"
+            "value": "-285"
           },
           {
             "providerId": 3,
@@ -2525,7 +2603,7 @@
         "odds": [
           {
             "providerId": 3,
-            "value": "1.86"
+            "value": "1.83"
           },
           {
             "providerId": 6,
@@ -2541,7 +2619,7 @@
           },
           {
             "providerId": 7,
-            "value": "-118"
+            "value": "-120"
           }
         ]
       },
@@ -2556,7 +2634,7 @@
         "odds": [
           {
             "providerId": 3,
-            "value": "1.98"
+            "value": "2.02"
           },
           {
             "providerId": 6,
@@ -2772,14 +2850,14 @@
     {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 9,
-      "conferenceL10Sequence": 6,
+      "conferenceL10Sequence": 5,
       "conferenceName": "Western",
       "conferenceRoadSequence": 1,
       "conferenceSequence": 1,
       "date": "2026-11-30",
       "divisionAbbrev": "C",
       "divisionHomeSequence": 7,
-      "divisionL10Sequence": 6,
+      "divisionL10Sequence": 5,
       "divisionName": "Central",
       "divisionRoadSequence": 1,
       "divisionSequence": 1,
@@ -2955,11 +3033,104 @@
     },
     {
       "conferenceAbbrev": "E",
-      "conferenceHomeSequence": 1,
+      "conferenceHomeSequence": 4,
       "conferenceL10Sequence": 2,
       "conferenceName": "Eastern",
-      "conferenceRoadSequence": 9,
+      "conferenceRoadSequence": 3,
       "conferenceSequence": 2,
+      "date": "2026-11-30",
+      "divisionAbbrev": "A",
+      "divisionHomeSequence": 1,
+      "divisionL10Sequence": 1,
+      "divisionName": "Atlantic",
+      "divisionRoadSequence": 2,
+      "divisionSequence": 1,
+      "gameTypeId": 2,
+      "gamesPlayed": 29,
+      "goalDifferential": 12,
+      "goalDifferentialPctg": 0.413793,
+      "goalAgainst": 83,
+      "goalFor": 95,
+      "goalsForPctg": 3.275862,
+      "homeGamesPlayed": 13,
+      "homeGoalDifferential": 5,
+      "homeGoalsAgainst": 39,
+      "homeGoalsFor": 44,
+      "homeLosses": 2,
+      "homeOtLosses": 2,
+      "homePoints": 20,
+      "homeRegulationPlusOtWins": 7,
+      "homeRegulationWins": 6,
+      "homeTies": 0,
+      "homeWins": 9,
+      "l10GamesPlayed": 10,
+      "l10GoalDifferential": 9,
+      "l10GoalsAgainst": 26,
+      "l10GoalsFor": 35,
+      "l10Losses": 2,
+      "l10OtLosses": 1,
+      "l10Points": 15,
+      "l10RegulationPlusOtWins": 7,
+      "l10RegulationWins": 6,
+      "l10Ties": 0,
+      "l10Wins": 7,
+      "leagueHomeSequence": 5,
+      "leagueL10Sequence": 3,
+      "leagueRoadSequence": 5,
+      "leagueSequence": 4,
+      "losses": 8,
+      "otLosses": 3,
+      "placeName": {
+        "default": "Ottawa"
+      },
+      "pointPctg": 0.672414,
+      "points": 39,
+      "regulationPlusOtWinPctg": 0.551724,
+      "regulationPlusOtWins": 16,
+      "regulationWinPctg": 0.517241,
+      "regulationWins": 15,
+      "roadGamesPlayed": 16,
+      "roadGoalDifferential": 7,
+      "roadGoalsAgainst": 44,
+      "roadGoalsFor": 51,
+      "roadLosses": 6,
+      "roadOtLosses": 1,
+      "roadPoints": 19,
+      "roadRegulationPlusOtWins": 9,
+      "roadRegulationWins": 9,
+      "roadTies": 0,
+      "roadWins": 9,
+      "seasonId": 20262027,
+      "shootoutLosses": 0,
+      "shootoutWins": 2,
+      "streakCode": "W",
+      "streakCount": 1,
+      "teamName": {
+        "default": "Ottawa Senators",
+        "fr": "Sénateurs d'Ottawa"
+      },
+      "teamCommonName": {
+        "default": "Senators",
+        "fr": "Sénateurs"
+      },
+      "teamAbbrev": {
+        "default": "OTT"
+      },
+      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/OTT_dark.svg",
+      "ties": 0,
+      "waiversSequence": 27,
+      "wildcardSequence": 0,
+      "winPctg": 0.62069,
+      "wins": 18
+    },
+    {
+      "conferenceAbbrev": "E",
+      "conferenceHomeSequence": 1,
+      "conferenceL10Sequence": 3,
+      "conferenceName": "Eastern",
+      "conferenceRoadSequence": 9,
+      "conferenceSequence": 3,
       "date": "2026-11-30",
       "divisionAbbrev": "M",
       "divisionHomeSequence": 1,
@@ -2999,7 +3170,7 @@
       "leagueHomeSequence": 1,
       "leagueL10Sequence": 7,
       "leagueRoadSequence": 17,
-      "leagueSequence": 4,
+      "leagueSequence": 5,
       "losses": 8,
       "otLosses": 0,
       "placeName": {
@@ -3046,99 +3217,6 @@
       "wins": 19
     },
     {
-      "conferenceAbbrev": "E",
-      "conferenceHomeSequence": 4,
-      "conferenceL10Sequence": 3,
-      "conferenceName": "Eastern",
-      "conferenceRoadSequence": 5,
-      "conferenceSequence": 3,
-      "date": "2026-11-30",
-      "divisionAbbrev": "A",
-      "divisionHomeSequence": 1,
-      "divisionL10Sequence": 1,
-      "divisionName": "Atlantic",
-      "divisionRoadSequence": 3,
-      "divisionSequence": 1,
-      "gameTypeId": 2,
-      "gamesPlayed": 28,
-      "goalDifferential": 11,
-      "goalDifferentialPctg": 0.392857,
-      "goalAgainst": 81,
-      "goalFor": 92,
-      "goalsForPctg": 3.285714,
-      "homeGamesPlayed": 13,
-      "homeGoalDifferential": 5,
-      "homeGoalsAgainst": 39,
-      "homeGoalsFor": 44,
-      "homeLosses": 2,
-      "homeOtLosses": 2,
-      "homePoints": 20,
-      "homeRegulationPlusOtWins": 7,
-      "homeRegulationWins": 6,
-      "homeTies": 0,
-      "homeWins": 9,
-      "l10GamesPlayed": 10,
-      "l10GoalDifferential": 7,
-      "l10GoalsAgainst": 27,
-      "l10GoalsFor": 34,
-      "l10Losses": 2,
-      "l10OtLosses": 2,
-      "l10Points": 14,
-      "l10RegulationPlusOtWins": 6,
-      "l10RegulationWins": 5,
-      "l10Ties": 0,
-      "l10Wins": 6,
-      "leagueHomeSequence": 5,
-      "leagueL10Sequence": 9,
-      "leagueRoadSequence": 9,
-      "leagueSequence": 5,
-      "losses": 8,
-      "otLosses": 3,
-      "placeName": {
-        "default": "Ottawa"
-      },
-      "pointPctg": 0.660714,
-      "points": 37,
-      "regulationPlusOtWinPctg": 0.535714,
-      "regulationPlusOtWins": 15,
-      "regulationWinPctg": 0.5,
-      "regulationWins": 14,
-      "roadGamesPlayed": 15,
-      "roadGoalDifferential": 6,
-      "roadGoalsAgainst": 42,
-      "roadGoalsFor": 48,
-      "roadLosses": 6,
-      "roadOtLosses": 1,
-      "roadPoints": 17,
-      "roadRegulationPlusOtWins": 8,
-      "roadRegulationWins": 8,
-      "roadTies": 0,
-      "roadWins": 8,
-      "seasonId": 20262027,
-      "shootoutLosses": 0,
-      "shootoutWins": 2,
-      "streakCode": "L",
-      "streakCount": 1,
-      "teamName": {
-        "default": "Ottawa Senators",
-        "fr": "Sénateurs d'Ottawa"
-      },
-      "teamCommonName": {
-        "default": "Senators",
-        "fr": "Sénateurs"
-      },
-      "teamAbbrev": {
-        "default": "OTT"
-      },
-      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/OTT_dark.svg",
-      "ties": 0,
-      "waiversSequence": 27,
-      "wildcardSequence": 0,
-      "winPctg": 0.607143,
-      "wins": 17
-    },
-    {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 4,
       "conferenceL10Sequence": 8,
@@ -3183,7 +3261,7 @@
       "l10Wins": 5,
       "leagueHomeSequence": 10,
       "leagueL10Sequence": 14,
-      "leagueRoadSequence": 6,
+      "leagueRoadSequence": 7,
       "leagueSequence": 6,
       "losses": 7,
       "otLosses": 5,
@@ -3416,110 +3494,18 @@
     },
     {
       "conferenceAbbrev": "W",
-      "conferenceHomeSequence": 5,
-      "conferenceL10Sequence": 2,
+      "conferenceHomeSequence": 2,
+      "conferenceL10Sequence": 6,
       "conferenceName": "Western",
-      "conferenceRoadSequence": 4,
+      "conferenceRoadSequence": 8,
       "conferenceSequence": 5,
       "date": "2026-11-30",
       "divisionAbbrev": "C",
-      "divisionHomeSequence": 4,
-      "divisionL10Sequence": 2,
-      "divisionName": "Central",
-      "divisionRoadSequence": 2,
-      "divisionSequence": 3,
-      "gameTypeId": 2,
-      "gamesPlayed": 26,
-      "goalDifferential": 4,
-      "goalDifferentialPctg": 0.153846,
-      "goalAgainst": 78,
-      "goalFor": 82,
-      "goalsForPctg": 3.153846,
-      "homeGamesPlayed": 13,
-      "homeGoalDifferential": 6,
-      "homeGoalsAgainst": 39,
-      "homeGoalsFor": 45,
-      "homeLosses": 3,
-      "homeOtLosses": 3,
-      "homePoints": 17,
-      "homeRegulationPlusOtWins": 6,
-      "homeRegulationWins": 6,
-      "homeTies": 0,
-      "homeWins": 7,
-      "l10GamesPlayed": 10,
-      "l10GoalDifferential": 5,
-      "l10GoalsAgainst": 28,
-      "l10GoalsFor": 33,
-      "l10Losses": 2,
-      "l10OtLosses": 1,
-      "l10Points": 15,
-      "l10RegulationPlusOtWins": 6,
-      "l10RegulationWins": 6,
-      "l10Ties": 0,
-      "l10Wins": 7,
-      "leagueHomeSequence": 11,
-      "leagueL10Sequence": 3,
-      "leagueRoadSequence": 8,
-      "leagueSequence": 9,
-      "losses": 6,
-      "otLosses": 6,
-      "placeName": {
-        "default": "Nashville"
-      },
-      "pointPctg": 0.653846,
-      "points": 34,
-      "regulationPlusOtWinPctg": 0.461538,
-      "regulationPlusOtWins": 12,
-      "regulationWinPctg": 0.423077,
-      "regulationWins": 11,
-      "roadGamesPlayed": 13,
-      "roadGoalDifferential": -2,
-      "roadGoalsAgainst": 39,
-      "roadGoalsFor": 37,
-      "roadLosses": 3,
-      "roadOtLosses": 3,
-      "roadPoints": 17,
-      "roadRegulationPlusOtWins": 6,
-      "roadRegulationWins": 5,
-      "roadTies": 0,
-      "roadWins": 7,
-      "seasonId": 20262027,
-      "shootoutLosses": 4,
-      "shootoutWins": 2,
-      "streakCode": "W",
-      "streakCount": 1,
-      "teamName": {
-        "default": "Nashville Predators",
-        "fr": "Predators de Nashville"
-      },
-      "teamCommonName": {
-        "default": "Predators"
-      },
-      "teamAbbrev": {
-        "default": "NSH"
-      },
-      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/NSH_dark.svg",
-      "ties": 0,
-      "waiversSequence": 24,
-      "wildcardSequence": 0,
-      "winPctg": 0.538462,
-      "wins": 14
-    },
-    {
-      "conferenceAbbrev": "W",
-      "conferenceHomeSequence": 2,
-      "conferenceL10Sequence": 7,
-      "conferenceName": "Western",
-      "conferenceRoadSequence": 8,
-      "conferenceSequence": 6,
-      "date": "2026-11-30",
-      "divisionAbbrev": "C",
       "divisionHomeSequence": 2,
-      "divisionL10Sequence": 7,
+      "divisionL10Sequence": 6,
       "divisionName": "Central",
       "divisionRoadSequence": 5,
-      "divisionSequence": 4,
+      "divisionSequence": 3,
       "gameTypeId": 2,
       "gamesPlayed": 26,
       "goalDifferential": 8,
@@ -3550,9 +3536,9 @@
       "l10Ties": 0,
       "l10Wins": 7,
       "leagueHomeSequence": 7,
-      "leagueL10Sequence": 11,
+      "leagueL10Sequence": 10,
       "leagueRoadSequence": 14,
-      "leagueSequence": 10,
+      "leagueSequence": 9,
       "losses": 8,
       "otLosses": 2,
       "placeName": {
@@ -3593,10 +3579,102 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/DAL_dark.svg",
       "ties": 0,
-      "waiversSequence": 23,
-      "wildcardSequence": 1,
+      "waiversSequence": 24,
+      "wildcardSequence": 0,
       "winPctg": 0.615385,
       "wins": 16
+    },
+    {
+      "conferenceAbbrev": "W",
+      "conferenceHomeSequence": 5,
+      "conferenceL10Sequence": 7,
+      "conferenceName": "Western",
+      "conferenceRoadSequence": 4,
+      "conferenceSequence": 6,
+      "date": "2026-11-30",
+      "divisionAbbrev": "C",
+      "divisionHomeSequence": 4,
+      "divisionL10Sequence": 7,
+      "divisionName": "Central",
+      "divisionRoadSequence": 2,
+      "divisionSequence": 4,
+      "gameTypeId": 2,
+      "gamesPlayed": 27,
+      "goalDifferential": 3,
+      "goalDifferentialPctg": 0.111111,
+      "goalAgainst": 81,
+      "goalFor": 84,
+      "goalsForPctg": 3.111111,
+      "homeGamesPlayed": 14,
+      "homeGoalDifferential": 5,
+      "homeGoalsAgainst": 42,
+      "homeGoalsFor": 47,
+      "homeLosses": 4,
+      "homeOtLosses": 3,
+      "homePoints": 17,
+      "homeRegulationPlusOtWins": 6,
+      "homeRegulationWins": 6,
+      "homeTies": 0,
+      "homeWins": 7,
+      "l10GamesPlayed": 10,
+      "l10GoalDifferential": 2,
+      "l10GoalsAgainst": 30,
+      "l10GoalsFor": 32,
+      "l10Losses": 3,
+      "l10OtLosses": 1,
+      "l10Points": 13,
+      "l10RegulationPlusOtWins": 5,
+      "l10RegulationWins": 5,
+      "l10Ties": 0,
+      "l10Wins": 6,
+      "leagueHomeSequence": 11,
+      "leagueL10Sequence": 13,
+      "leagueRoadSequence": 9,
+      "leagueSequence": 10,
+      "losses": 7,
+      "otLosses": 6,
+      "placeName": {
+        "default": "Nashville"
+      },
+      "pointPctg": 0.62963,
+      "points": 34,
+      "regulationPlusOtWinPctg": 0.444444,
+      "regulationPlusOtWins": 12,
+      "regulationWinPctg": 0.407407,
+      "regulationWins": 11,
+      "roadGamesPlayed": 13,
+      "roadGoalDifferential": -2,
+      "roadGoalsAgainst": 39,
+      "roadGoalsFor": 37,
+      "roadLosses": 3,
+      "roadOtLosses": 3,
+      "roadPoints": 17,
+      "roadRegulationPlusOtWins": 6,
+      "roadRegulationWins": 5,
+      "roadTies": 0,
+      "roadWins": 7,
+      "seasonId": 20262027,
+      "shootoutLosses": 4,
+      "shootoutWins": 2,
+      "streakCode": "L",
+      "streakCount": 1,
+      "teamName": {
+        "default": "Nashville Predators",
+        "fr": "Predators de Nashville"
+      },
+      "teamCommonName": {
+        "default": "Predators"
+      },
+      "teamAbbrev": {
+        "default": "NSH"
+      },
+      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/NSH_dark.svg",
+      "ties": 0,
+      "waiversSequence": 22,
+      "wildcardSequence": 1,
+      "winPctg": 0.518519,
+      "wins": 14
     },
     {
       "conferenceAbbrev": "E",
@@ -3685,7 +3763,7 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/BOS_dark.svg",
       "ties": 0,
-      "waiversSequence": 22,
+      "waiversSequence": 23,
       "wildcardSequence": 0,
       "winPctg": 0.615385,
       "wins": 16
@@ -3695,14 +3773,14 @@
       "conferenceHomeSequence": 8,
       "conferenceL10Sequence": 5,
       "conferenceName": "Eastern",
-      "conferenceRoadSequence": 3,
+      "conferenceRoadSequence": 4,
       "conferenceSequence": 6,
       "date": "2026-11-30",
       "divisionAbbrev": "A",
       "divisionHomeSequence": 4,
       "divisionL10Sequence": 2,
       "divisionName": "Atlantic",
-      "divisionRoadSequence": 2,
+      "divisionRoadSequence": 3,
       "divisionSequence": 4,
       "gameTypeId": 2,
       "gamesPlayed": 27,
@@ -3734,8 +3812,8 @@
       "l10Ties": 0,
       "l10Wins": 6,
       "leagueHomeSequence": 19,
-      "leagueL10Sequence": 12,
-      "leagueRoadSequence": 5,
+      "leagueL10Sequence": 11,
+      "leagueRoadSequence": 6,
       "leagueSequence": 12,
       "losses": 9,
       "otLosses": 3,
@@ -3878,14 +3956,14 @@
     {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 7,
-      "conferenceL10Sequence": 4,
+      "conferenceL10Sequence": 3,
       "conferenceName": "Western",
       "conferenceRoadSequence": 7,
       "conferenceSequence": 7,
       "date": "2026-11-30",
       "divisionAbbrev": "C",
       "divisionHomeSequence": 6,
-      "divisionL10Sequence": 4,
+      "divisionL10Sequence": 3,
       "divisionName": "Central",
       "divisionRoadSequence": 4,
       "divisionSequence": 5,
@@ -3972,7 +4050,7 @@
       "conferenceHomeSequence": 9,
       "conferenceL10Sequence": 4,
       "conferenceName": "Eastern",
-      "conferenceRoadSequence": 4,
+      "conferenceRoadSequence": 5,
       "conferenceSequence": 8,
       "date": "2026-11-30",
       "divisionAbbrev": "M",
@@ -4011,8 +4089,8 @@
       "l10Ties": 0,
       "l10Wins": 6,
       "leagueHomeSequence": 21,
-      "leagueL10Sequence": 10,
-      "leagueRoadSequence": 7,
+      "leagueL10Sequence": 9,
+      "leagueRoadSequence": 8,
       "leagueSequence": 15,
       "losses": 8,
       "otLosses": 5,
@@ -4062,14 +4140,14 @@
     {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 3,
-      "conferenceL10Sequence": 5,
+      "conferenceL10Sequence": 4,
       "conferenceName": "Western",
       "conferenceRoadSequence": 11,
       "conferenceSequence": 8,
       "date": "2026-11-30",
       "divisionAbbrev": "C",
       "divisionHomeSequence": 3,
-      "divisionL10Sequence": 5,
+      "divisionL10Sequence": 4,
       "divisionName": "Central",
       "divisionRoadSequence": 7,
       "divisionSequence": 6,
@@ -4563,7 +4641,7 @@
       "l10Ties": 0,
       "l10Wins": 6,
       "leagueHomeSequence": 24,
-      "leagueL10Sequence": 13,
+      "leagueL10Sequence": 12,
       "leagueRoadSequence": 21,
       "leagueSequence": 21,
       "losses": 13,
@@ -4891,14 +4969,14 @@
     {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 6,
-      "conferenceL10Sequence": 3,
+      "conferenceL10Sequence": 2,
       "conferenceName": "Western",
       "conferenceRoadSequence": 16,
       "conferenceSequence": 13,
       "date": "2026-11-30",
       "divisionAbbrev": "C",
       "divisionHomeSequence": 5,
-      "divisionL10Sequence": 3,
+      "divisionL10Sequence": 2,
       "divisionName": "Central",
       "divisionRoadSequence": 8,
       "divisionSequence": 8,
@@ -5627,6 +5705,27 @@
   ],
   "news": [
     {
+      "headline": "Ottawa Senators vs. Nashville Predators: Game Highlights",
+      "description": "Ottawa Senators vs. Nashville Predators: Game Highlights",
+      "published": "2026-11-30T20:59:29Z",
+      "url": "https://www.espn.com/video/clip/_/id/50647279/game-highlights",
+      "source": "ESPN"
+    },
+    {
+      "headline": "Matinpalo scores to lift Senators past Predators 3-2",
+      "description": "— Nikolas Matinpalo scored on a tip-in with 1:23 remaining and the Ottawa Senators overcame a two-goal deficit to beat the Nashville Predators 3-2 on Monday.",
+      "published": "2026-11-30T20:58:33Z",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892825",
+      "source": "ESPN"
+    },
+    {
+      "headline": "Penguins put Andrei Kuzmenko on waivers",
+      "description": "Penguins place forward Andrei Kuzmenko on waivers just over two months after father was killed in bear attack.",
+      "published": "2026-11-30T20:58:56Z",
+      "url": "https://www.espn.com/nhl/story/_/id/50647233/penguins-put-andrei-kuzmenko-waivers",
+      "source": "ESPN"
+    },
+    {
       "headline": "Bruins place top 2 scorers David Pastrnak, Elias Lindholm on injured reserve",
       "description": "The Bruins have placed their top two scorers -- David Pastrnak and Elias Lindholm -- on injured reserve, the team announced on Monday.",
       "published": "2026-11-30T19:27:16Z",
@@ -5645,27 +5744,6 @@
       "description": "Neither Amanda nor Phil particularly likes attention, so it feels fitting that they get to share it together at the 2026 induction ceremony.",
       "published": "2026-11-30T15:36:58Z",
       "url": "https://www.espn.com/olympics/story/_/id/50574606/amanda-kessel-phil-kessel-us-hockey-hall-fame",
-      "source": "ESPN"
-    },
-    {
-      "headline": "NHL Tonight: Your guide to all six games on Monday",
-      "description": "Find game previews, betting intel, broadcast information, stats and highlights here.",
-      "published": "2026-11-30T11:03:31Z",
-      "url": "https://www.espn.com/nhl/story/_/id/50633397/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Minnesota brings losing streak into matchup with Anaheim",
-      "description": "Minnesota Wild (18-5-6, in the Central Division) vs. Anaheim Ducks (12-15-1, in the Pacific Division)",
-      "published": "2026-11-30T09:11:37Z",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892838",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Kings host the Golden Knights after Panarin's 2-goal game",
-      "description": "Vegas Golden Knights (16-7-5, in the Pacific Division) vs. Los Angeles Kings (10-12-2, in the Pacific Division)",
-      "published": "2026-11-30T09:11:36Z",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892839",
       "source": "ESPN"
     }
   ],
@@ -8883,11 +8961,11 @@
       "displayName": "Buffalo Sabres",
       "injuries": [
         {
-          "id": "601487",
-          "longComment": "day-to-day",
-          "shortComment": "day-to-day",
-          "status": "Day-To-Day",
-          "date": "2026-11-28T14:08Z",
+          "id": "601794",
+          "longComment": "out",
+          "shortComment": "out",
+          "status": "Out",
+          "date": "2026-11-30T20:29Z",
           "athlete": {
             "firstName": "Zach",
             "lastName": "Benson",
@@ -9445,6 +9523,17 @@
             "notes": {
               "items": [
                 {
+                  "id": "601794",
+                  "type": "news",
+                  "date": "2026-11-30T20:29Z",
+                  "headline": "out",
+                  "text": "out",
+                  "source": "RotoWire",
+                  "injury": {
+                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/5149186/injuries/601794?lang=en&region=us"
+                  }
+                },
+                {
                   "id": "601487",
                   "type": "news",
                   "date": "2026-11-28T14:08Z",
@@ -9508,18 +9597,18 @@
             "state": "basic"
           },
           "type": {
-            "id": "6",
-            "name": "INJURY_STATUS_DAYTODAY",
-            "description": "day-to-day",
-            "abbreviation": "DD"
+            "id": "4",
+            "name": "INJURY_STATUS_OUT",
+            "description": "out",
+            "abbreviation": "O"
           },
           "details": {
             "fantasyStatus": {
-              "description": "Day-To-Day",
-              "abbreviation": "Day-To-Day"
+              "description": "OUT",
+              "abbreviation": "OUT"
             },
             "type": "Upper Body",
-            "returnDate": "2026-12-01"
+            "returnDate": "2026-12-06"
           }
         },
         {
@@ -10835,596 +10924,6 @@
           }
         },
         {
-          "id": "599462",
-          "longComment": "ir",
-          "shortComment": "ir",
-          "status": "Injured Reserve",
-          "date": "2026-11-12T21:00Z",
-          "athlete": {
-            "firstName": "Konsta",
-            "lastName": "Helenius",
-            "displayName": "Konsta Helenius",
-            "shortName": "K. Helenius",
-            "links": [
-              {
-                "language": "en-US",
-                "rel": [
-                  "playercard",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/_/id/5216882",
-                "text": "Player Card",
-                "shortText": "Player Card",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "stats",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/stats/_/id/5216882/konsta-helenius",
-                "text": "Stats",
-                "shortText": "Stats",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "stats",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5216882&section=stats",
-                "text": "Stats",
-                "shortText": "Stats",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "splits",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/splits/_/id/5216882/konsta-helenius",
-                "text": "Splits",
-                "shortText": "Splits",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "gamelog",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/gamelog/_/id/5216882/konsta-helenius",
-                "text": "Game Log",
-                "shortText": "Game Log",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "gamelog",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5216882&section=gamelog",
-                "text": "Game Log",
-                "shortText": "Game Log",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "news",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/news/_/id/5216882/konsta-helenius",
-                "text": "News",
-                "shortText": "News",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "news",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5216882&section=news",
-                "text": "News",
-                "shortText": "News",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "bio",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/bio/_/id/5216882/konsta-helenius",
-                "text": "Bio",
-                "shortText": "Bio",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "bio",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5216882&section=bio",
-                "text": "Bio",
-                "shortText": "Bio",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "overview",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/_/id/5216882/konsta-helenius",
-                "text": "Overview",
-                "shortText": "Overview",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "overview",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5216882",
-                "text": "Overview",
-                "shortText": "Overview",
-                "isExternal": false,
-                "isPremium": false
-              }
-            ],
-            "headshot": {
-              "href": "https://a.espncdn.com/i/headshots/nhl/players/full/5216882.png",
-              "alt": "Konsta Helenius"
-            },
-            "position": {
-              "id": "1",
-              "name": "Center",
-              "displayName": "Center",
-              "abbreviation": "C",
-              "leaf": true
-            },
-            "team": {
-              "id": "2",
-              "uid": "s:70~l:90~t:2",
-              "slug": "buffalo-sabres",
-              "name": "Sabres",
-              "abbreviation": "BUF",
-              "displayName": "Buffalo Sabres",
-              "logos": [
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "default"
-                  ],
-                  "lastUpdated": "2024-07-02T15:51Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/buf.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "dark"
-                  ],
-                  "lastUpdated": "2024-07-02T15:46Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "scoreboard"
-                  ],
-                  "lastUpdated": "2024-07-02T15:51Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/buf.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "scoreboard",
-                    "dark"
-                  ],
-                  "lastUpdated": "2024-07-02T15:46Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/primary_logo_on_white_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_white_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/primary_logo_on_black_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_black_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/primary_logo_on_primary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_primary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/primary_logo_on_secondary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_secondary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/primary_logo_black.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_black"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/primary_logo_white.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_white"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/secondary_logo_on_white_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_white_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/secondary_logo_on_black_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_black_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/secondary_logo_on_primary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_primary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/secondary_logo_on_secondary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_secondary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/secondary_logo_black.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_black"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/secondary_logo_white.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_white"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                }
-              ],
-              "links": [
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "clubhouse",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/_/name/buf/buffalo-sabres",
-                  "text": "Clubhouse",
-                  "shortText": "Clubhouse",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "clubhouse",
-                    "mobile",
-                    "team"
-                  ],
-                  "href": "https://m.espn.com/nhl/clubhouse?teamId=2",
-                  "text": "Clubhouse",
-                  "shortText": "Clubhouse",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "roster",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/roster/_/name/buf/buffalo-sabres",
-                  "text": "Roster",
-                  "shortText": "Roster",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "roster",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:2&section=roster",
-                  "text": "Roster",
-                  "shortText": "Roster",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "stats",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/stats/_/name/buf/buffalo-sabres",
-                  "text": "Statistics",
-                  "shortText": "Statistics",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "stats",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:2&section=stats",
-                  "text": "Statistics",
-                  "shortText": "Statistics",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "schedule",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/schedule/_/name/buf",
-                  "text": "Schedule",
-                  "shortText": "Schedule",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "schedule",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:2&section=scores",
-                  "text": "Schedule",
-                  "shortText": "Schedule",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "photos",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/photos/_/name/buf",
-                  "text": "photos",
-                  "shortText": "photos",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "tickets",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.vividseats.com/buffalo-sabres-tickets--sports-nhl-hockey/performer/129?wsUser=717",
-                  "text": "Tickets",
-                  "shortText": "Tickets",
-                  "isExternal": true,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "transactions",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/transactions/_/name/buf",
-                  "text": "Transactions",
-                  "shortText": "Transactions",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "injuries",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/injuries/_/name/buf",
-                  "text": "Injuries",
-                  "shortText": "Injuries",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "depthchart",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/line-combo/_/name/buf",
-                  "text": "Line Combo",
-                  "shortText": "Line Combo",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "depthchart",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:2&section=depthchart",
-                  "text": "Line Combo",
-                  "shortText": "Line Combo",
-                  "isExternal": false,
-                  "isPremium": false
-                }
-              ]
-            },
-            "notes": {
-              "items": []
-            },
-            "status": {
-              "id": "1",
-              "name": "Active",
-              "type": "active",
-              "abbreviation": "Active"
-            }
-          },
-          "source": {
-            "id": "1",
-            "description": "basic/manual",
-            "state": "basic"
-          },
-          "type": {
-            "id": "5",
-            "name": "INJURY_STATUS_IR",
-            "description": "Injured Reserve",
-            "abbreviation": "IR"
-          },
-          "details": {
-            "fantasyStatus": {
-              "description": "IR",
-              "abbreviation": "IR"
-            },
-            "type": "Upper Body",
-            "returnDate": "2026-12-01"
-          }
-        },
-        {
           "id": "595732",
           "longComment": "Buffalo placed Grzelcyk on injured reserve Tuesday. He hasn't played since Opening Night against Columbus on Oct. 1. With Rasmus Dahlin (upper body) and Grzelcyk unavailable, the Sabres recalled Dennis Gilbert from AHL Rochester to play against Montreal on Tuesday.",
           "shortComment": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
@@ -12020,6 +11519,609 @@
       "id": "3",
       "displayName": "Calgary Flames",
       "injuries": [
+        {
+          "id": "601801",
+          "longComment": "In his first game action since Feb. 4 against Edmonton, Huberdeau notched one goal and four assists in two minor-league appearances with the Wranglers during his conditional loan. He remains on Calgary's injured reserve list for now, but he could return to the lineup soon following a long recovery process from hip surgery.",
+          "shortComment": "Huberdeau (hip) was recalled from his conditioning stint with AHL Calgary on Monday.",
+          "status": "Injured Reserve",
+          "date": "2026-11-30T20:58Z",
+          "athlete": {
+            "firstName": "Jonathan",
+            "lastName": "Huberdeau",
+            "displayName": "Jonathan Huberdeau",
+            "shortName": "J. Huberdeau",
+            "links": [
+              {
+                "language": "en-US",
+                "rel": [
+                  "playercard",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/2562606",
+                "text": "Player Card",
+                "shortText": "Player Card",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/stats/_/id/2562606/jonathan-huberdeau",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:2562606&section=stats",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "splits",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/splits/_/id/2562606/jonathan-huberdeau",
+                "text": "Splits",
+                "shortText": "Splits",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/gamelog/_/id/2562606/jonathan-huberdeau",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:2562606&section=gamelog",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/news/_/id/2562606/jonathan-huberdeau",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:2562606&section=news",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/bio/_/id/2562606/jonathan-huberdeau",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:2562606&section=bio",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/2562606/jonathan-huberdeau",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:2562606",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              }
+            ],
+            "headshot": {
+              "href": "https://a.espncdn.com/i/headshots/nhl/players/full/2562606.png",
+              "alt": "Jonathan Huberdeau"
+            },
+            "position": {
+              "id": "2",
+              "name": "Left Wing",
+              "displayName": "Left Wing",
+              "abbreviation": "LW",
+              "leaf": true
+            },
+            "team": {
+              "id": "3",
+              "uid": "s:70~l:90~t:3",
+              "slug": "calgary-flames",
+              "name": "Flames",
+              "abbreviation": "CGY",
+              "displayName": "Calgary Flames",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2024-07-02T15:51Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/cgy.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-07-02T15:46Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard"
+                  ],
+                  "lastUpdated": "2024-07-02T15:51Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/cgy.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-07-02T15:46Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/primary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/primary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/primary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/primary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/primary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/primary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/secondary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/secondary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/secondary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/secondary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/secondary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/secondary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                }
+              ],
+              "links": [
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/_/name/cgy/calgary-flames",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "mobile",
+                    "team"
+                  ],
+                  "href": "https://m.espn.com/nhl/clubhouse?teamId=3",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/roster/_/name/cgy/calgary-flames",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:3&section=roster",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/stats/_/name/cgy/calgary-flames",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:3&section=stats",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/schedule/_/name/cgy",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:3&section=scores",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "photos",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/photos/_/name/cgy",
+                  "text": "photos",
+                  "shortText": "photos",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "tickets",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.vividseats.com/calgary-flames-tickets--sports-nhl-hockey/performer/136?wsUser=717",
+                  "text": "Tickets",
+                  "shortText": "Tickets",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "transactions",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/transactions/_/name/cgy",
+                  "text": "Transactions",
+                  "shortText": "Transactions",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "injuries",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/injuries/_/name/cgy",
+                  "text": "Injuries",
+                  "shortText": "Injuries",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/line-combo/_/name/cgy",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:3&section=depthchart",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                }
+              ]
+            },
+            "notes": {
+              "items": [
+                {
+                  "id": "601801",
+                  "type": "news",
+                  "date": "2026-11-30T20:58Z",
+                  "headline": "Huberdeau (hip) was recalled from his conditioning stint with AHL Calgary on Monday.",
+                  "text": "In his first game action since Feb. 4 against Edmonton, Huberdeau notched one goal and four assists in two minor-league appearances with the Wranglers during his conditional loan. He remains on Calgary's injured reserve list for now, but he could return to the lineup soon following a long recovery process from hip surgery.",
+                  "source": "RotoWire",
+                  "injury": {
+                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/2562606/injuries/601801?lang=en&region=us"
+                  }
+                }
+              ]
+            },
+            "status": {
+              "id": "1",
+              "name": "Active",
+              "type": "active",
+              "abbreviation": "Active"
+            }
+          },
+          "source": {
+            "id": "1",
+            "description": "basic/manual",
+            "state": "basic"
+          },
+          "type": {
+            "id": "5",
+            "name": "INJURY_STATUS_IR",
+            "description": "Injured Reserve",
+            "abbreviation": "IR"
+          },
+          "details": {
+            "fantasyStatus": {
+              "description": "IR",
+              "abbreviation": "IR"
+            },
+            "type": "Hip",
+            "detail": "Surgery",
+            "returnDate": "2026-12-03"
+          }
+        },
         {
           "id": "601514",
           "longComment": "Othmann may have hurt his shoulder late in Friday's 5-3 loss to New Jersey after delivering a hit. He won't play against the Rangers on Saturday and will sit out Tuesday's matchup against Detroit. It's unclear when he will be ready to return. Othmann has one goal, one assist, 11 shots on net and 20 hits in nine appearances this season.",
@@ -12638,597 +12740,6 @@
               "abbreviation": "OUT"
             },
             "type": "Upper Body",
-            "returnDate": "2026-12-03"
-          }
-        },
-        {
-          "id": "600238",
-          "longComment": "Huberdeau played well in his first career AHL game. The 33-year-old is wrapping up the rehab process for his hip surgery. He can spend up to two weeks with the Wranglers on this conditioning loan, but if he continues to play well, he may not need the full amount of time before he's ready for his NHL season debut.",
-          "shortComment": "Huberdeau (hip) had three assists in AHL Calgary's 4-3 win over Coachella Valley on Wednesday.",
-          "status": "Injured Reserve",
-          "date": "2026-11-19T04:00Z",
-          "athlete": {
-            "firstName": "Jonathan",
-            "lastName": "Huberdeau",
-            "displayName": "Jonathan Huberdeau",
-            "shortName": "J. Huberdeau",
-            "links": [
-              {
-                "language": "en-US",
-                "rel": [
-                  "playercard",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/_/id/2562606",
-                "text": "Player Card",
-                "shortText": "Player Card",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "stats",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/stats/_/id/2562606/jonathan-huberdeau",
-                "text": "Stats",
-                "shortText": "Stats",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "stats",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:2562606&section=stats",
-                "text": "Stats",
-                "shortText": "Stats",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "splits",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/splits/_/id/2562606/jonathan-huberdeau",
-                "text": "Splits",
-                "shortText": "Splits",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "gamelog",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/gamelog/_/id/2562606/jonathan-huberdeau",
-                "text": "Game Log",
-                "shortText": "Game Log",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "gamelog",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:2562606&section=gamelog",
-                "text": "Game Log",
-                "shortText": "Game Log",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "news",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/news/_/id/2562606/jonathan-huberdeau",
-                "text": "News",
-                "shortText": "News",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "news",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:2562606&section=news",
-                "text": "News",
-                "shortText": "News",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "bio",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/bio/_/id/2562606/jonathan-huberdeau",
-                "text": "Bio",
-                "shortText": "Bio",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "bio",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:2562606&section=bio",
-                "text": "Bio",
-                "shortText": "Bio",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "overview",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/_/id/2562606/jonathan-huberdeau",
-                "text": "Overview",
-                "shortText": "Overview",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "overview",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:2562606",
-                "text": "Overview",
-                "shortText": "Overview",
-                "isExternal": false,
-                "isPremium": false
-              }
-            ],
-            "headshot": {
-              "href": "https://a.espncdn.com/i/headshots/nhl/players/full/2562606.png",
-              "alt": "Jonathan Huberdeau"
-            },
-            "position": {
-              "id": "2",
-              "name": "Left Wing",
-              "displayName": "Left Wing",
-              "abbreviation": "LW",
-              "leaf": true
-            },
-            "team": {
-              "id": "3",
-              "uid": "s:70~l:90~t:3",
-              "slug": "calgary-flames",
-              "name": "Flames",
-              "abbreviation": "CGY",
-              "displayName": "Calgary Flames",
-              "logos": [
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "default"
-                  ],
-                  "lastUpdated": "2024-07-02T15:51Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/cgy.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "dark"
-                  ],
-                  "lastUpdated": "2024-07-02T15:46Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "scoreboard"
-                  ],
-                  "lastUpdated": "2024-07-02T15:51Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/cgy.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "scoreboard",
-                    "dark"
-                  ],
-                  "lastUpdated": "2024-07-02T15:46Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/primary_logo_on_white_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_white_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/primary_logo_on_black_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_black_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/primary_logo_on_primary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_primary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/primary_logo_on_secondary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_secondary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/primary_logo_black.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_black"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/primary_logo_white.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_white"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/secondary_logo_on_white_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_white_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/secondary_logo_on_black_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_black_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/secondary_logo_on_primary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_primary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/secondary_logo_on_secondary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_secondary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/secondary_logo_black.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_black"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/1b1346bb-9cad-dd44-4de5-91724595e92b/logos/secondary_logo_white.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_white"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                }
-              ],
-              "links": [
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "clubhouse",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/_/name/cgy/calgary-flames",
-                  "text": "Clubhouse",
-                  "shortText": "Clubhouse",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "clubhouse",
-                    "mobile",
-                    "team"
-                  ],
-                  "href": "https://m.espn.com/nhl/clubhouse?teamId=3",
-                  "text": "Clubhouse",
-                  "shortText": "Clubhouse",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "roster",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/roster/_/name/cgy/calgary-flames",
-                  "text": "Roster",
-                  "shortText": "Roster",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "roster",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:3&section=roster",
-                  "text": "Roster",
-                  "shortText": "Roster",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "stats",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/stats/_/name/cgy/calgary-flames",
-                  "text": "Statistics",
-                  "shortText": "Statistics",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "stats",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:3&section=stats",
-                  "text": "Statistics",
-                  "shortText": "Statistics",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "schedule",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/schedule/_/name/cgy",
-                  "text": "Schedule",
-                  "shortText": "Schedule",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "schedule",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:3&section=scores",
-                  "text": "Schedule",
-                  "shortText": "Schedule",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "photos",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/photos/_/name/cgy",
-                  "text": "photos",
-                  "shortText": "photos",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "tickets",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.vividseats.com/calgary-flames-tickets--sports-nhl-hockey/performer/136?wsUser=717",
-                  "text": "Tickets",
-                  "shortText": "Tickets",
-                  "isExternal": true,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "transactions",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/transactions/_/name/cgy",
-                  "text": "Transactions",
-                  "shortText": "Transactions",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "injuries",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/injuries/_/name/cgy",
-                  "text": "Injuries",
-                  "shortText": "Injuries",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "depthchart",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/line-combo/_/name/cgy",
-                  "text": "Line Combo",
-                  "shortText": "Line Combo",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "depthchart",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:3&section=depthchart",
-                  "text": "Line Combo",
-                  "shortText": "Line Combo",
-                  "isExternal": false,
-                  "isPremium": false
-                }
-              ]
-            },
-            "notes": {
-              "items": []
-            },
-            "status": {
-              "id": "1",
-              "name": "Active",
-              "type": "active",
-              "abbreviation": "Active"
-            }
-          },
-          "source": {
-            "id": "1",
-            "description": "basic/manual",
-            "state": "basic"
-          },
-          "type": {
-            "id": "5",
-            "name": "INJURY_STATUS_IR",
-            "description": "Injured Reserve",
-            "abbreviation": "IR"
-          },
-          "details": {
-            "fantasyStatus": {
-              "description": "IR",
-              "abbreviation": "IR"
-            },
-            "type": "Hip",
-            "detail": "Surgery",
             "returnDate": "2026-12-03"
           }
         },
@@ -25567,11 +25078,11 @@
       "displayName": "Edmonton Oilers",
       "injuries": [
         {
-          "id": "601768",
-          "longComment": "While Dach hasn't been officially ruled out versus the Sabres on Tuesday, the fact that he still hasn't been cleared for contact would seem to indicate he won't be ready in time. In 22 games this year, the 23-year-old center has notched six goals and two helpers, and he could push for the 20-point threshold if he avoids missing any significant ice time.",
-          "shortComment": "Dach (undisclosed) practiced Monday wearing a non-contact sweater, Bob Stauffer of the Oilers Radio Network reports.",
-          "status": "Day-To-Day",
-          "date": "2026-11-30T17:01Z",
+          "id": "601807",
+          "longComment": "out",
+          "shortComment": "out",
+          "status": "Out",
+          "date": "2026-11-30T21:19Z",
           "athlete": {
             "firstName": "Colton",
             "lastName": "Dach",
@@ -26129,6 +25640,17 @@
             "notes": {
               "items": [
                 {
+                  "id": "601807",
+                  "type": "news",
+                  "date": "2026-11-30T21:19Z",
+                  "headline": "out",
+                  "text": "out",
+                  "source": "RotoWire",
+                  "injury": {
+                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/4874940/injuries/601807?lang=en&region=us"
+                  }
+                },
+                {
                   "id": "601768",
                   "type": "news",
                   "date": "2026-11-30T17:01Z",
@@ -26184,18 +25706,18 @@
             "state": "basic"
           },
           "type": {
-            "id": "6",
-            "name": "INJURY_STATUS_DAYTODAY",
-            "description": "day-to-day",
-            "abbreviation": "DD"
+            "id": "4",
+            "name": "INJURY_STATUS_OUT",
+            "description": "out",
+            "abbreviation": "O"
           },
           "details": {
             "fantasyStatus": {
-              "description": "Day-To-Day",
-              "abbreviation": "Day-To-Day"
+              "description": "OUT",
+              "abbreviation": "OUT"
             },
             "type": "Undisclosed",
-            "returnDate": "2026-12-01"
+            "returnDate": "2026-12-03"
           }
         },
         {
@@ -73107,7 +72629,7 @@
               "abbreviation": "IR"
             },
             "type": "Upper Body",
-            "returnDate": "2026-12-05"
+            "returnDate": "2026-12-15"
           }
         },
         {
@@ -77967,647 +77489,6 @@
             "type": "Hip",
             "detail": "Surgery",
             "returnDate": "2026-12-21"
-          }
-        }
-      ]
-    },
-    {
-      "id": "37",
-      "displayName": "Vegas Golden Knights",
-      "injuries": [
-        {
-          "id": "601671",
-          "longComment": "day-to-day",
-          "shortComment": "day-to-day",
-          "status": "Day-To-Day",
-          "date": "2026-11-29T14:03Z",
-          "athlete": {
-            "firstName": "Mark",
-            "lastName": "Stone",
-            "displayName": "Mark Stone",
-            "shortName": "M. Stone",
-            "links": [
-              {
-                "language": "en-US",
-                "rel": [
-                  "playercard",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/_/id/5545",
-                "text": "Player Card",
-                "shortText": "Player Card",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "stats",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/stats/_/id/5545/mark-stone",
-                "text": "Stats",
-                "shortText": "Stats",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "stats",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5545&section=stats",
-                "text": "Stats",
-                "shortText": "Stats",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "splits",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/splits/_/id/5545/mark-stone",
-                "text": "Splits",
-                "shortText": "Splits",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "gamelog",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/gamelog/_/id/5545/mark-stone",
-                "text": "Game Log",
-                "shortText": "Game Log",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "gamelog",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5545&section=gamelog",
-                "text": "Game Log",
-                "shortText": "Game Log",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "news",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/news/_/id/5545/mark-stone",
-                "text": "News",
-                "shortText": "News",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "news",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5545&section=news",
-                "text": "News",
-                "shortText": "News",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "bio",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/bio/_/id/5545/mark-stone",
-                "text": "Bio",
-                "shortText": "Bio",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "bio",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5545&section=bio",
-                "text": "Bio",
-                "shortText": "Bio",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "overview",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/_/id/5545/mark-stone",
-                "text": "Overview",
-                "shortText": "Overview",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "overview",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5545",
-                "text": "Overview",
-                "shortText": "Overview",
-                "isExternal": false,
-                "isPremium": false
-              }
-            ],
-            "headshot": {
-              "href": "https://a.espncdn.com/i/headshots/nhl/players/full/5545.png",
-              "alt": "Mark Stone"
-            },
-            "position": {
-              "id": "3",
-              "name": "Right Wing",
-              "displayName": "Right Wing",
-              "abbreviation": "RW",
-              "leaf": true
-            },
-            "team": {
-              "id": "37",
-              "uid": "s:70~l:90~t:37",
-              "slug": "vegas-golden-knights",
-              "name": "Golden Knights",
-              "abbreviation": "VGK",
-              "displayName": "Vegas Golden Knights",
-              "logos": [
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "default"
-                  ],
-                  "lastUpdated": "2024-07-02T15:51Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/vgk.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "dark"
-                  ],
-                  "lastUpdated": "2024-07-02T15:46Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "scoreboard"
-                  ],
-                  "lastUpdated": "2024-07-02T15:51Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/vgk.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "scoreboard",
-                    "dark"
-                  ],
-                  "lastUpdated": "2024-07-02T15:46Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/dd8e7d92-918d-4ec1-4e50-c328fc09467a/logos/primary_logo_on_white_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_white_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/dd8e7d92-918d-4ec1-4e50-c328fc09467a/logos/primary_logo_on_black_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_black_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/dd8e7d92-918d-4ec1-4e50-c328fc09467a/logos/primary_logo_on_primary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_primary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/dd8e7d92-918d-4ec1-4e50-c328fc09467a/logos/primary_logo_on_secondary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_secondary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/dd8e7d92-918d-4ec1-4e50-c328fc09467a/logos/primary_logo_black.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_black"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/dd8e7d92-918d-4ec1-4e50-c328fc09467a/logos/primary_logo_white.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_white"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/dd8e7d92-918d-4ec1-4e50-c328fc09467a/logos/secondary_logo_on_white_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_white_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/dd8e7d92-918d-4ec1-4e50-c328fc09467a/logos/secondary_logo_on_black_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_black_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/dd8e7d92-918d-4ec1-4e50-c328fc09467a/logos/secondary_logo_on_primary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_primary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/dd8e7d92-918d-4ec1-4e50-c328fc09467a/logos/secondary_logo_on_secondary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_secondary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/dd8e7d92-918d-4ec1-4e50-c328fc09467a/logos/secondary_logo_black.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_black"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/dd8e7d92-918d-4ec1-4e50-c328fc09467a/logos/secondary_logo_white.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_white"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                }
-              ],
-              "links": [
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "clubhouse",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/_/name/vgk/vegas-golden-knights",
-                  "text": "Clubhouse",
-                  "shortText": "Clubhouse",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "clubhouse",
-                    "mobile",
-                    "team"
-                  ],
-                  "href": "https://m.espn.com/nhl/clubhouse?teamId=37",
-                  "text": "Clubhouse",
-                  "shortText": "Clubhouse",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "roster",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/roster/_/name/vgk/vegas-golden-knights",
-                  "text": "Roster",
-                  "shortText": "Roster",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "roster",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:37&section=roster",
-                  "text": "Roster",
-                  "shortText": "Roster",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "stats",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/stats/_/name/vgk/vegas-golden-knights",
-                  "text": "Statistics",
-                  "shortText": "Statistics",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "stats",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:37&section=stats",
-                  "text": "Statistics",
-                  "shortText": "Statistics",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "schedule",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/schedule/_/name/vgk",
-                  "text": "Schedule",
-                  "shortText": "Schedule",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "schedule",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:37&section=scores",
-                  "text": "Schedule",
-                  "shortText": "Schedule",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "photos",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/photos/_/name/vgk",
-                  "text": "photos",
-                  "shortText": "photos",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "tickets",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.vividseats.com/vegas-golden-knights-tickets--sports-nhl-hockey/performer/54228?wsUser=717",
-                  "text": "Tickets",
-                  "shortText": "Tickets",
-                  "isExternal": true,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "transactions",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/transactions/_/name/vgk",
-                  "text": "Transactions",
-                  "shortText": "Transactions",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "injuries",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/injuries/_/name/vgk",
-                  "text": "Injuries",
-                  "shortText": "Injuries",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "depthchart",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/line-combo/_/name/vgk",
-                  "text": "Line Combo",
-                  "shortText": "Line Combo",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "depthchart",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:37&section=depthchart",
-                  "text": "Line Combo",
-                  "shortText": "Line Combo",
-                  "isExternal": false,
-                  "isPremium": false
-                }
-              ]
-            },
-            "notes": {
-              "items": [
-                {
-                  "id": "601671",
-                  "type": "news",
-                  "date": "2026-11-29T14:03Z",
-                  "headline": "day-to-day",
-                  "text": "day-to-day",
-                  "source": "RotoWire",
-                  "injury": {
-                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/5545/injuries/601671?lang=en&region=us"
-                  }
-                },
-                {
-                  "id": "601538",
-                  "type": "news",
-                  "date": "2026-11-28T20:34Z",
-                  "headline": "out",
-                  "text": "out",
-                  "source": "RotoWire",
-                  "injury": {
-                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/5545/injuries/601538?lang=en&region=us"
-                  }
-                },
-                {
-                  "id": "601348",
-                  "type": "news",
-                  "date": "2026-11-28T00:05Z",
-                  "headline": "Stone (undisclosed) is set for further evaluation after leaving Friday's game versus the Sharks, Danny Webster of the Las Vegas Review-Journal reports.",
-                  "text": "Stone was unable to finish Friday's contest despite coming back to the bench for part of the third period. The 34-year-old winger is at risk of missing Saturday's game versus the Canadiens. If he's unable to play, Raphael Lavoie would likely enter the lineup.",
-                  "source": "RotoWire",
-                  "injury": {
-                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/5545/injuries/601348?lang=en&region=us"
-                  }
-                },
-                {
-                  "id": "601347",
-                  "type": "news",
-                  "date": "2026-11-28T00:05Z",
-                  "headline": "day-to-day",
-                  "text": "day-to-day",
-                  "source": "RotoWire",
-                  "injury": {
-                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/5545/injuries/601347?lang=en&region=us"
-                  }
-                }
-              ]
-            },
-            "status": {
-              "id": "1",
-              "name": "Active",
-              "type": "active",
-              "abbreviation": "Active"
-            }
-          },
-          "source": {
-            "id": "1",
-            "description": "basic/manual",
-            "state": "basic"
-          },
-          "type": {
-            "id": "6",
-            "name": "INJURY_STATUS_DAYTODAY",
-            "description": "day-to-day",
-            "abbreviation": "DD"
-          },
-          "details": {
-            "fantasyStatus": {
-              "description": "Day-To-Day",
-              "abbreviation": "Day-To-Day"
-            },
-            "type": "Undisclosed",
-            "returnDate": "2026-12-01"
           }
         }
       ]
