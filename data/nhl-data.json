@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:40:30.449408+00:00",
+  "updatedAt": "2026-12-05T00:45:39.106645+00:00",
   "season": "current",
   "sourceStatus": {
     "nhlStats": false,
@@ -59,7 +59,7 @@
           "sequenceNumber": 424
         }
       ],
-      "gameState": "PRE",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 28,
@@ -67,34 +67,9 @@
           "default": "Sharks"
         },
         "abbrev": "SJS",
-        "record": "12-17-2",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-        "odds": [
-          {
-            "providerId": 6,
-            "value": "1.61"
-          },
-          {
-            "providerId": 8,
-            "value": "+136"
-          },
-          {
-            "providerId": 7,
-            "value": "+134"
-          },
-          {
-            "providerId": 9,
-            "value": "+136"
-          },
-          {
-            "providerId": 3,
-            "value": "2.31"
-          },
-          {
-            "providerId": 10,
-            "value": "3.15"
-          }
-        ]
+        "score": 0,
+        "sog": 9,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
       },
       "homeTeam": {
         "id": 2,
@@ -102,137 +77,73 @@
           "default": "Islanders"
         },
         "abbrev": "NYI",
-        "record": "14-9-5",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-        "odds": [
-          {
-            "providerId": 6,
-            "value": "2.32"
-          },
-          {
-            "providerId": 8,
-            "value": "-166"
-          },
-          {
-            "providerId": 7,
-            "value": "-162"
-          },
-          {
-            "providerId": 9,
-            "value": "-162"
-          },
-          {
-            "providerId": 3,
-            "value": "1.63"
-          },
-          {
-            "providerId": 10,
-            "value": "2.03"
-          }
-        ]
+        "score": 1,
+        "sog": 9,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
       },
       "gameCenterLink": "/gamecenter/sjs-vs-nyi/2026/12/04/2026020460",
+      "clock": {
+        "timeRemaining": "01:58",
+        "secondsRemaining": 118,
+        "running": true,
+        "inIntermission": false
+      },
       "neutralSite": false,
       "venueTimezone": "America/New_York",
-      "ticketsLink": "https://www.ticketmaster.com/event/300064E2D2926205?brand=nhl&wt.mc_id=NHL_LEAGUE_NYI_SCORES_PG_GM15&utm_source=nhl_website&utm_medium=leaguescoremodule&utm_campaign=NHL_LEAGUE_NYI&utm_content=SCORES_PG_GM15",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/300064E2D2926205?brand=nhl&wt.mc_id=NHL_LEAGUE_NYI_SCORES_PG_GM15&utm_source=nhl_website&utm_medium=leaguescoremodule&utm_campaign=NHL_LEAGUE_NYI&utm_content=SCORES_PG_GM15",
-      "teamLeaders": [
+      "period": 1,
+      "periodDescriptor": {
+        "number": 1,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
         {
-          "id": 8484801,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "08:22",
+          "playerId": 8482476,
+          "name": {
+            "default": "E. Heineman"
+          },
           "firstName": {
-            "default": "Macklin"
+            "default": "Emil"
           },
           "lastName": {
-            "default": "Celebrini"
+            "default": "Heineman"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
-          "teamAbbrev": "SJS",
-          "sweaterNumber": 71,
-          "position": "C",
-          "category": "goals",
-          "value": 14
-        },
-        {
-          "id": 8481601,
-          "firstName": {
-            "default": "Simon"
-          },
-          "lastName": {
-            "default": "Holmstrom",
-            "cs": "Holmström",
-            "fi": "Holmström",
-            "sk": "Holmström",
-            "sv": "Holmström"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8481601.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8479378,
+              "name": {
+                "default": "L. Stanley"
+              },
+              "assistsToDate": 6
+            },
+            {
+              "playerId": 8478445,
+              "name": {
+                "default": "M. Barzal"
+              },
+              "assistsToDate": 5
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8482476.png",
           "teamAbbrev": "NYI",
-          "sweaterNumber": 92,
-          "position": "R",
-          "category": "goals",
-          "value": 11
-        },
-        {
-          "id": 8484801,
-          "firstName": {
-            "default": "Macklin"
-          },
-          "lastName": {
-            "default": "Celebrini"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
-          "teamAbbrev": "SJS",
-          "sweaterNumber": 71,
-          "position": "C",
-          "category": "assists",
-          "value": 24
-        },
-        {
-          "id": 8485366,
-          "firstName": {
-            "default": "Matthew"
-          },
-          "lastName": {
-            "default": "Schaefer"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8485366.png",
-          "teamAbbrev": "NYI",
-          "sweaterNumber": 48,
-          "position": "D",
-          "category": "assists",
-          "value": 17
-        },
-        {
-          "id": 8482137,
-          "firstName": {
-            "default": "Yaroslav"
-          },
-          "lastName": {
-            "default": "Askarov"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8482137.png",
-          "teamAbbrev": "SJS",
-          "sweaterNumber": 30,
-          "position": "G",
-          "category": "wins",
-          "value": 7
-        },
-        {
-          "id": 8478009,
-          "firstName": {
-            "default": "Ilya",
-            "cs": "Ilja",
-            "fi": "Ilja",
-            "sk": "Ilja"
-          },
-          "lastName": {
-            "default": "Sorokin"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8478009.png",
-          "teamAbbrev": "NYI",
-          "sweaterNumber": 30,
-          "position": "G",
-          "category": "wins",
-          "value": 12
+          "goalsToDate": 4,
+          "awayScore": 0,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/emil-heineman-with-a-goal-vs-san-jose-sharks-6409293798112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-nyi-heineman-marque-un-but-contre-yaroslav-askarov-6409293900112",
+          "highlightClip": 6409293798112,
+          "highlightClipFr": 6409293900112,
+          "discreteClip": 6409293284112,
+          "discreteClipFr": 6409294001112
         }
       ]
     },
@@ -281,7 +192,7 @@
           "sequenceNumber": 437
         }
       ],
-      "gameState": "FUT",
+      "gameState": "PRE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 16,
@@ -298,7 +209,7 @@
           },
           {
             "providerId": 7,
-            "value": "+230"
+            "value": "+235"
           },
           {
             "providerId": 8,
@@ -306,15 +217,15 @@
           },
           {
             "providerId": 6,
-            "value": "1.34"
+            "value": "1.32"
           },
           {
             "providerId": 3,
-            "value": "3.29"
+            "value": "3.27"
           },
           {
             "providerId": 10,
-            "value": "4.60"
+            "value": "4.70"
           }
         ]
       },
@@ -333,7 +244,7 @@
           },
           {
             "providerId": 7,
-            "value": "-285"
+            "value": "-295"
           },
           {
             "providerId": 8,
@@ -341,7 +252,7 @@
           },
           {
             "providerId": 6,
-            "value": "3.29"
+            "value": "3.34"
           },
           {
             "providerId": 3,
@@ -349,7 +260,7 @@
           },
           {
             "providerId": 10,
-            "value": "1.63"
+            "value": "1.60"
           }
         ]
       },
@@ -506,23 +417,23 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
         "odds": [
           {
+            "providerId": 6,
+            "value": "1.52"
+          },
+          {
             "providerId": 8,
             "value": "-197"
-          },
-          {
-            "providerId": 3,
-            "value": "1.51"
-          },
-          {
-            "providerId": 9,
-            "value": "-198"
           },
           {
             "providerId": 7,
             "value": "-194"
           },
           {
-            "providerId": 6,
+            "providerId": 9,
+            "value": "-198"
+          },
+          {
+            "providerId": 3,
             "value": "1.51"
           },
           {
@@ -541,28 +452,28 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
         "odds": [
           {
+            "providerId": 6,
+            "value": "2.54"
+          },
+          {
             "providerId": 8,
             "value": "+160"
-          },
-          {
-            "providerId": 3,
-            "value": "2.59"
-          },
-          {
-            "providerId": 9,
-            "value": "+164"
           },
           {
             "providerId": 7,
             "value": "+160"
           },
           {
-            "providerId": 6,
-            "value": "2.55"
+            "providerId": 9,
+            "value": "+164"
+          },
+          {
+            "providerId": 3,
+            "value": "2.58"
           },
           {
             "providerId": 10,
-            "value": "3.55"
+            "value": "3.50"
           }
         ]
       },
@@ -722,7 +633,7 @@
           },
           {
             "providerId": 9,
-            "value": "+164"
+            "value": "+170"
           },
           {
             "providerId": 7,
@@ -730,7 +641,7 @@
           },
           {
             "providerId": 8,
-            "value": "+167"
+            "value": "+169"
           },
           {
             "providerId": 6,
@@ -757,7 +668,7 @@
           },
           {
             "providerId": 9,
-            "value": "-198"
+            "value": "-205"
           },
           {
             "providerId": 7,
@@ -765,7 +676,7 @@
           },
           {
             "providerId": 8,
-            "value": "-207"
+            "value": "-209"
           },
           {
             "providerId": 6,
@@ -926,7 +837,7 @@
           "sequenceNumber": 424
         }
       ],
-      "gameState": "PRE",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 28,
@@ -934,34 +845,9 @@
           "default": "Sharks"
         },
         "abbrev": "SJS",
-        "record": "12-17-2",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-        "odds": [
-          {
-            "providerId": 6,
-            "value": "1.61"
-          },
-          {
-            "providerId": 8,
-            "value": "+136"
-          },
-          {
-            "providerId": 7,
-            "value": "+134"
-          },
-          {
-            "providerId": 9,
-            "value": "+136"
-          },
-          {
-            "providerId": 3,
-            "value": "2.31"
-          },
-          {
-            "providerId": 10,
-            "value": "3.15"
-          }
-        ]
+        "score": 0,
+        "sog": 9,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
       },
       "homeTeam": {
         "id": 2,
@@ -969,137 +855,73 @@
           "default": "Islanders"
         },
         "abbrev": "NYI",
-        "record": "14-9-5",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-        "odds": [
-          {
-            "providerId": 6,
-            "value": "2.32"
-          },
-          {
-            "providerId": 8,
-            "value": "-166"
-          },
-          {
-            "providerId": 7,
-            "value": "-162"
-          },
-          {
-            "providerId": 9,
-            "value": "-162"
-          },
-          {
-            "providerId": 3,
-            "value": "1.63"
-          },
-          {
-            "providerId": 10,
-            "value": "2.03"
-          }
-        ]
+        "score": 1,
+        "sog": 9,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
       },
       "gameCenterLink": "/gamecenter/sjs-vs-nyi/2026/12/04/2026020460",
+      "clock": {
+        "timeRemaining": "01:58",
+        "secondsRemaining": 118,
+        "running": true,
+        "inIntermission": false
+      },
       "neutralSite": false,
       "venueTimezone": "America/New_York",
-      "ticketsLink": "https://www.ticketmaster.com/event/300064E2D2926205?brand=nhl&wt.mc_id=NHL_LEAGUE_NYI_SCORES_PG_GM15&utm_source=nhl_website&utm_medium=leaguescoremodule&utm_campaign=NHL_LEAGUE_NYI&utm_content=SCORES_PG_GM15",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/300064E2D2926205?brand=nhl&wt.mc_id=NHL_LEAGUE_NYI_SCORES_PG_GM15&utm_source=nhl_website&utm_medium=leaguescoremodule&utm_campaign=NHL_LEAGUE_NYI&utm_content=SCORES_PG_GM15",
-      "teamLeaders": [
+      "period": 1,
+      "periodDescriptor": {
+        "number": 1,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
         {
-          "id": 8484801,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "08:22",
+          "playerId": 8482476,
+          "name": {
+            "default": "E. Heineman"
+          },
           "firstName": {
-            "default": "Macklin"
+            "default": "Emil"
           },
           "lastName": {
-            "default": "Celebrini"
+            "default": "Heineman"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
-          "teamAbbrev": "SJS",
-          "sweaterNumber": 71,
-          "position": "C",
-          "category": "goals",
-          "value": 14
-        },
-        {
-          "id": 8481601,
-          "firstName": {
-            "default": "Simon"
-          },
-          "lastName": {
-            "default": "Holmstrom",
-            "cs": "Holmström",
-            "fi": "Holmström",
-            "sk": "Holmström",
-            "sv": "Holmström"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8481601.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8479378,
+              "name": {
+                "default": "L. Stanley"
+              },
+              "assistsToDate": 6
+            },
+            {
+              "playerId": 8478445,
+              "name": {
+                "default": "M. Barzal"
+              },
+              "assistsToDate": 5
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8482476.png",
           "teamAbbrev": "NYI",
-          "sweaterNumber": 92,
-          "position": "R",
-          "category": "goals",
-          "value": 11
-        },
-        {
-          "id": 8484801,
-          "firstName": {
-            "default": "Macklin"
-          },
-          "lastName": {
-            "default": "Celebrini"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
-          "teamAbbrev": "SJS",
-          "sweaterNumber": 71,
-          "position": "C",
-          "category": "assists",
-          "value": 24
-        },
-        {
-          "id": 8485366,
-          "firstName": {
-            "default": "Matthew"
-          },
-          "lastName": {
-            "default": "Schaefer"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8485366.png",
-          "teamAbbrev": "NYI",
-          "sweaterNumber": 48,
-          "position": "D",
-          "category": "assists",
-          "value": 17
-        },
-        {
-          "id": 8482137,
-          "firstName": {
-            "default": "Yaroslav"
-          },
-          "lastName": {
-            "default": "Askarov"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8482137.png",
-          "teamAbbrev": "SJS",
-          "sweaterNumber": 30,
-          "position": "G",
-          "category": "wins",
-          "value": 7
-        },
-        {
-          "id": 8478009,
-          "firstName": {
-            "default": "Ilya",
-            "cs": "Ilja",
-            "fi": "Ilja",
-            "sk": "Ilja"
-          },
-          "lastName": {
-            "default": "Sorokin"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8478009.png",
-          "teamAbbrev": "NYI",
-          "sweaterNumber": 30,
-          "position": "G",
-          "category": "wins",
-          "value": 12
+          "goalsToDate": 4,
+          "awayScore": 0,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/emil-heineman-with-a-goal-vs-san-jose-sharks-6409293798112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-nyi-heineman-marque-un-but-contre-yaroslav-askarov-6409293900112",
+          "highlightClip": 6409293798112,
+          "highlightClipFr": 6409293900112,
+          "discreteClip": 6409293284112,
+          "discreteClipFr": 6409294001112
         }
       ]
     },
@@ -1148,7 +970,7 @@
           "sequenceNumber": 437
         }
       ],
-      "gameState": "FUT",
+      "gameState": "PRE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 16,
@@ -1165,7 +987,7 @@
           },
           {
             "providerId": 7,
-            "value": "+230"
+            "value": "+235"
           },
           {
             "providerId": 8,
@@ -1173,15 +995,15 @@
           },
           {
             "providerId": 6,
-            "value": "1.34"
+            "value": "1.32"
           },
           {
             "providerId": 3,
-            "value": "3.29"
+            "value": "3.27"
           },
           {
             "providerId": 10,
-            "value": "4.60"
+            "value": "4.70"
           }
         ]
       },
@@ -1200,7 +1022,7 @@
           },
           {
             "providerId": 7,
-            "value": "-285"
+            "value": "-295"
           },
           {
             "providerId": 8,
@@ -1208,7 +1030,7 @@
           },
           {
             "providerId": 6,
-            "value": "3.29"
+            "value": "3.34"
           },
           {
             "providerId": 3,
@@ -1216,7 +1038,7 @@
           },
           {
             "providerId": 10,
-            "value": "1.63"
+            "value": "1.60"
           }
         ]
       },
@@ -1373,23 +1195,23 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
         "odds": [
           {
+            "providerId": 6,
+            "value": "1.52"
+          },
+          {
             "providerId": 8,
             "value": "-197"
-          },
-          {
-            "providerId": 3,
-            "value": "1.51"
-          },
-          {
-            "providerId": 9,
-            "value": "-198"
           },
           {
             "providerId": 7,
             "value": "-194"
           },
           {
-            "providerId": 6,
+            "providerId": 9,
+            "value": "-198"
+          },
+          {
+            "providerId": 3,
             "value": "1.51"
           },
           {
@@ -1408,28 +1230,28 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
         "odds": [
           {
+            "providerId": 6,
+            "value": "2.54"
+          },
+          {
             "providerId": 8,
             "value": "+160"
-          },
-          {
-            "providerId": 3,
-            "value": "2.59"
-          },
-          {
-            "providerId": 9,
-            "value": "+164"
           },
           {
             "providerId": 7,
             "value": "+160"
           },
           {
-            "providerId": 6,
-            "value": "2.55"
+            "providerId": 9,
+            "value": "+164"
+          },
+          {
+            "providerId": 3,
+            "value": "2.58"
           },
           {
             "providerId": 10,
-            "value": "3.55"
+            "value": "3.50"
           }
         ]
       },
@@ -1589,7 +1411,7 @@
           },
           {
             "providerId": 9,
-            "value": "+164"
+            "value": "+170"
           },
           {
             "providerId": 7,
@@ -1597,7 +1419,7 @@
           },
           {
             "providerId": 8,
-            "value": "+167"
+            "value": "+169"
           },
           {
             "providerId": 6,
@@ -1624,7 +1446,7 @@
           },
           {
             "providerId": 9,
-            "value": "-198"
+            "value": "-205"
           },
           {
             "providerId": 7,
@@ -1632,7 +1454,7 @@
           },
           {
             "providerId": 8,
-            "value": "-207"
+            "value": "-209"
           },
           {
             "providerId": 6,
@@ -7930,6 +7752,616 @@
       "id": "2",
       "displayName": "Buffalo Sabres",
       "injuries": [
+        {
+          "id": "602294",
+          "longComment": "day-to-day",
+          "shortComment": "day-to-day",
+          "status": "Day-To-Day",
+          "date": "2026-12-05T00:11Z",
+          "athlete": {
+            "firstName": "Mattias",
+            "lastName": "Samuelsson",
+            "displayName": "Mattias Samuelsson",
+            "shortName": "M. Samuelsson",
+            "links": [
+              {
+                "language": "en-US",
+                "rel": [
+                  "playercard",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/4378656",
+                "text": "Player Card",
+                "shortText": "Player Card",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/stats/_/id/4378656/mattias-samuelsson",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4378656&section=stats",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "splits",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/splits/_/id/4378656/mattias-samuelsson",
+                "text": "Splits",
+                "shortText": "Splits",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/gamelog/_/id/4378656/mattias-samuelsson",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4378656&section=gamelog",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/news/_/id/4378656/mattias-samuelsson",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4378656&section=news",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/bio/_/id/4378656/mattias-samuelsson",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4378656&section=bio",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/4378656/mattias-samuelsson",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4378656",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              }
+            ],
+            "headshot": {
+              "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4378656.png",
+              "alt": "Mattias Samuelsson"
+            },
+            "position": {
+              "id": "4",
+              "name": "Defense",
+              "displayName": "Defense",
+              "abbreviation": "D",
+              "leaf": true
+            },
+            "team": {
+              "id": "2",
+              "uid": "s:70~l:90~t:2",
+              "slug": "buffalo-sabres",
+              "name": "Sabres",
+              "abbreviation": "BUF",
+              "displayName": "Buffalo Sabres",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2024-07-02T15:51Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/buf.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-07-02T15:46Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard"
+                  ],
+                  "lastUpdated": "2024-07-02T15:51Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/buf.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-07-02T15:46Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/primary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/primary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/primary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/primary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/primary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/primary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/secondary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/secondary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/secondary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/secondary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/secondary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/06b99a18-3096-3b1f-d339-adab9ac51614/logos/secondary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                }
+              ],
+              "links": [
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/_/name/buf/buffalo-sabres",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "mobile",
+                    "team"
+                  ],
+                  "href": "https://m.espn.com/nhl/clubhouse?teamId=2",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/roster/_/name/buf/buffalo-sabres",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:2&section=roster",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/stats/_/name/buf/buffalo-sabres",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:2&section=stats",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/schedule/_/name/buf",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:2&section=scores",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "photos",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/photos/_/name/buf",
+                  "text": "photos",
+                  "shortText": "photos",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "tickets",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.vividseats.com/buffalo-sabres-tickets--sports-nhl-hockey/performer/129?wsUser=717",
+                  "text": "Tickets",
+                  "shortText": "Tickets",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "transactions",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/transactions/_/name/buf",
+                  "text": "Transactions",
+                  "shortText": "Transactions",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "injuries",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/injuries/_/name/buf",
+                  "text": "Injuries",
+                  "shortText": "Injuries",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/line-combo/_/name/buf",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:2&section=depthchart",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                }
+              ]
+            },
+            "notes": {
+              "items": [
+                {
+                  "id": "602294",
+                  "type": "news",
+                  "date": "2026-12-05T00:11Z",
+                  "headline": "day-to-day",
+                  "text": "day-to-day",
+                  "source": "RotoWire",
+                  "injury": {
+                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/4378656/injuries/602294?lang=en&region=us"
+                  }
+                },
+                {
+                  "id": "602162",
+                  "type": "news",
+                  "date": "2026-12-04T06:18Z",
+                  "headline": "Samuelsson scored two goals on four shots in Thursday's 4-0 win over the Flames.",
+                  "text": "Samuelsson earned his first multi-point effort since Oct. 15 versus the Maple Leafs. The defenseman didn't go more than two games without a point during November, chipping in decent offense from the blue line. He's up to five goals, 11 assists, 43 shots on net, 33 hits, 50 blocked shots, 27 PIM and a plus-9 rating over 28 appearances. He's playing at a pace similar to the one that yielded a career-best 41 points in 78 regular-season outings in 2025-26.",
+                  "source": "RotoWire"
+                }
+              ]
+            },
+            "status": {
+              "id": "1",
+              "name": "Active",
+              "type": "active",
+              "abbreviation": "Active"
+            }
+          },
+          "source": {
+            "id": "1",
+            "description": "basic/manual",
+            "state": "basic"
+          },
+          "type": {
+            "id": "6",
+            "name": "INJURY_STATUS_DAYTODAY",
+            "description": "day-to-day",
+            "abbreviation": "DD"
+          },
+          "details": {
+            "fantasyStatus": {
+              "description": "Day-To-Day",
+              "abbreviation": "Day-To-Day"
+            },
+            "type": "Undisclosed",
+            "returnDate": "2026-12-04"
+          }
+        },
         {
           "id": "601392",
           "longComment": "Ostlund's absence will have a ripple effect around the lineup, as he's been seeing top-six minutes this season. Ryan McLeod got the first chance to fill the void Friday, but Josh Norris could also get some looks in Ostlund's second-line spot. Don't expect Ostlund to be back before the start of January, given this update to his timeline.",
@@ -51386,6 +51818,651 @@
       "id": "19",
       "displayName": "St. Louis Blues",
       "injuries": [
+        {
+          "id": "602293",
+          "longComment": "out",
+          "shortComment": "out",
+          "status": "Out",
+          "date": "2026-12-04T23:50Z",
+          "athlete": {
+            "firstName": "Pavel",
+            "lastName": "Buchnevich",
+            "displayName": "Pavel Buchnevich",
+            "shortName": "P. Buchnevich",
+            "links": [
+              {
+                "language": "en-US",
+                "rel": [
+                  "playercard",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/3042081",
+                "text": "Player Card",
+                "shortText": "Player Card",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/stats/_/id/3042081/pavel-buchnevich",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3042081&section=stats",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "splits",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/splits/_/id/3042081/pavel-buchnevich",
+                "text": "Splits",
+                "shortText": "Splits",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/gamelog/_/id/3042081/pavel-buchnevich",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3042081&section=gamelog",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/news/_/id/3042081/pavel-buchnevich",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3042081&section=news",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/bio/_/id/3042081/pavel-buchnevich",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3042081&section=bio",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/3042081/pavel-buchnevich",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3042081",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              }
+            ],
+            "headshot": {
+              "href": "https://a.espncdn.com/i/headshots/nhl/players/full/3042081.png",
+              "alt": "Pavel Buchnevich"
+            },
+            "position": {
+              "id": "2",
+              "name": "Left Wing",
+              "displayName": "Left Wing",
+              "abbreviation": "LW",
+              "leaf": true
+            },
+            "team": {
+              "id": "19",
+              "uid": "s:70~l:90~t:19",
+              "slug": "st-louis-blues",
+              "name": "Blues",
+              "abbreviation": "STL",
+              "displayName": "St. Louis Blues",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2025-09-25T18:13Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/stl.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2025-09-25T18:11Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard"
+                  ],
+                  "lastUpdated": "2025-09-25T18:13Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/stl.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard",
+                    "dark"
+                  ],
+                  "lastUpdated": "2025-09-25T18:12Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/9d2d39d0-ed26-32e1-dcdf-d48e2cef3c90/logos/primary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/9d2d39d0-ed26-32e1-dcdf-d48e2cef3c90/logos/primary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/9d2d39d0-ed26-32e1-dcdf-d48e2cef3c90/logos/primary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/9d2d39d0-ed26-32e1-dcdf-d48e2cef3c90/logos/primary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/9d2d39d0-ed26-32e1-dcdf-d48e2cef3c90/logos/primary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/9d2d39d0-ed26-32e1-dcdf-d48e2cef3c90/logos/primary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/9d2d39d0-ed26-32e1-dcdf-d48e2cef3c90/logos/secondary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/9d2d39d0-ed26-32e1-dcdf-d48e2cef3c90/logos/secondary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/9d2d39d0-ed26-32e1-dcdf-d48e2cef3c90/logos/secondary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/9d2d39d0-ed26-32e1-dcdf-d48e2cef3c90/logos/secondary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/9d2d39d0-ed26-32e1-dcdf-d48e2cef3c90/logos/secondary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/9d2d39d0-ed26-32e1-dcdf-d48e2cef3c90/logos/secondary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                }
+              ],
+              "links": [
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/_/name/stl/st-louis-blues",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "mobile",
+                    "team"
+                  ],
+                  "href": "https://m.espn.com/nhl/clubhouse?teamId=19",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/roster/_/name/stl/st-louis-blues",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:19&section=roster",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/stats/_/name/stl/st-louis-blues",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:19&section=stats",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/schedule/_/name/stl",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:19&section=scores",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "photos",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/photos/_/name/stl",
+                  "text": "photos",
+                  "shortText": "photos",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "tickets",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.vividseats.com/st-louis-blues-tickets--sports-nhl-hockey/performer/806?wsUser=717",
+                  "text": "Tickets",
+                  "shortText": "Tickets",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "transactions",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/transactions/_/name/stl",
+                  "text": "Transactions",
+                  "shortText": "Transactions",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "injuries",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/injuries/_/name/stl",
+                  "text": "Injuries",
+                  "shortText": "Injuries",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/line-combo/_/name/stl",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:19&section=depthchart",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                }
+              ]
+            },
+            "notes": {
+              "items": [
+                {
+                  "id": "602293",
+                  "type": "news",
+                  "date": "2026-12-04T23:50Z",
+                  "headline": "out",
+                  "text": "out",
+                  "source": "RotoWire",
+                  "injury": {
+                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3042081/injuries/602293?lang=en&region=us"
+                  }
+                },
+                {
+                  "id": "602037",
+                  "type": "news",
+                  "date": "2026-12-03T00:39Z",
+                  "headline": "Buchnevich (chest) is expected to play Wednesday versus the Penguins, Lou Korac of NHL.com reports.",
+                  "text": "Buchnevich was shaken up at practice Wednesday, but he's recovered well enough to partake in the game. The 31-year-old forward is slated to center the third line, which is where he's been playing lately. He has four goals and three assists over his last six outings.",
+                  "source": "RotoWire"
+                },
+                {
+                  "id": "602007",
+                  "type": "news",
+                  "date": "2026-12-02T17:28Z",
+                  "headline": "day-to-day",
+                  "text": "day-to-day",
+                  "source": "RotoWire",
+                  "injury": {
+                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3042081/injuries/602007?lang=en&region=us"
+                  }
+                },
+                {
+                  "id": "601674",
+                  "type": "news",
+                  "date": "2026-11-29T14:52Z",
+                  "headline": "Buchnevich scored a goal on his lone shot and accumulated 10 PIM in Saturday's 4-1 loss to the Capitals.",
+                  "text": "Buchnevich registered his seventh goal of the campaign, but the Blues couldn't generate additional offense as their six-game point streak ended. The Russian forward has been very good lately, and he's now on a six-game point streak of his own. Over that stretch, he has four goals, three assists, 12 PIM, six shots on goal, eight hits and three blocked shots, while posting a plus-8 rating.",
+                  "source": "RotoWire"
+                },
+                {
+                  "id": "601406",
+                  "type": "news",
+                  "date": "2026-11-28T05:16Z",
+                  "headline": "Buchnevich (upper body) picked up two assists in a 5-3 win over the Stars on Friday.",
+                  "text": "Buchnevich missed one game to the injury, and he picked up right where he left off -- with points on the score board. He has put up points in five consecutive games (three goals, three assists). Buchnevich had been held pointless in six straight prior to the run. His production has been on a steady decline since his career peak of 76 points in 2020-21, and he's on pace for 40-45 this season. Buchnevich's fantasy value is limited, but his role on the power play could change that if he starts to produce. He has gone 15 games without a power-play point.",
+                  "source": "RotoWire"
+                },
+                {
+                  "id": "601303",
+                  "type": "news",
+                  "date": "2026-11-27T18:08Z",
+                  "headline": "Buchnevich (upper body) is slated to play Friday versus Dallas, per Lou Korac of NHL.com.",
+                  "text": "Buchnevich missed Wednesday's game against the Islanders because of the injury. He has six goals and 11 points in 23 appearances in 2026-27. Connor McMichael (lower body) is also set to make his return Friday, while Nathan Walker and Ross Johnston are projected to be healthy scratches.",
+                  "source": "RotoWire"
+                }
+              ]
+            },
+            "status": {
+              "id": "1",
+              "name": "Active",
+              "type": "active",
+              "abbreviation": "Active"
+            }
+          },
+          "source": {
+            "id": "1",
+            "description": "basic/manual",
+            "state": "basic"
+          },
+          "type": {
+            "id": "4",
+            "name": "INJURY_STATUS_OUT",
+            "description": "out",
+            "abbreviation": "O"
+          },
+          "details": {
+            "fantasyStatus": {
+              "description": "OUT",
+              "abbreviation": "OUT"
+            },
+            "type": "Upper Body",
+            "returnDate": "2026-12-06"
+          }
+        },
         {
           "id": "595648",
           "longComment": "Krug's move to long-term injured reserve was partially a financial decision, as it allows the Blues to exceed the salary cap by $4 million. The 35-year-old blueliner hasn't played since the 2023-24 campaign, but he hasn't officially ruled out a return. Regardless of when he decides to hang up his skates, the 13-year NHL veteran will be remembered as an excellent two-way player, as he currently sits at 483 points, 621 hits and 832 blocked shots across 778 regular-season outings.",
