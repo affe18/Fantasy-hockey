@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:45:00.711934+00:00",
+  "updatedAt": "2026-12-05T05:45:12.475044+00:00",
   "season": "current",
   "sourceStatus": {
     "nhlStats": false,
@@ -612,7 +612,7 @@
           "sequenceNumber": 405
         }
       ],
-      "gameState": "FINAL",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 7,
@@ -635,6 +635,10 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
       },
       "gameCenterLink": "/gamecenter/buf-vs-van/2026/12/04/2026020462",
+      "threeMinRecap": "/video/buf-at-van-recap-6409303615112",
+      "threeMinRecapFr": "/fr/video/buf-vs-van-04-12-2026-resume-6409305514112",
+      "condensedGame": "/video/buf-at-van-condensed-game-6409304197112",
+      "condensedGameFr": "/fr/video/match-condense-sabres-canucks-04-12-2026-6409305383112",
       "clock": {
         "timeRemaining": "00:00",
         "secondsRemaining": 0,
@@ -1118,8 +1122,11 @@
           "awayScore": 6,
           "homeScore": 4,
           "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/buf-van-benson-scores-empty-net-goal-6409303223112",
           "highlightClipSharingUrlFr": "https://nhl.com/fr/video/buf-van-benson-buf-marque-un-but-dans-un-filet-desert-6409302128112",
+          "highlightClip": 6409303223112,
           "highlightClipFr": 6409302128112,
+          "discreteClip": 6409304160112,
           "discreteClipFr": 6409302985112
         }
       ]
@@ -1165,7 +1172,7 @@
           "sequenceNumber": 654
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "FINAL",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 55,
@@ -1173,8 +1180,8 @@
           "default": "Kraken"
         },
         "abbrev": "SEA",
-        "score": 3,
-        "sog": 12,
+        "score": 4,
+        "sog": 16,
         "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
       },
       "homeTeam": {
@@ -1183,24 +1190,27 @@
           "default": "Ducks"
         },
         "abbrev": "ANA",
-        "score": 5,
-        "sog": 20,
+        "score": 7,
+        "sog": 27,
         "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
       },
       "gameCenterLink": "/gamecenter/sea-vs-ana/2026/12/04/2026020463",
       "clock": {
-        "timeRemaining": "16:30",
-        "secondsRemaining": 990,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
         "running": false,
-        "inIntermission": true
+        "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "America/Los_Angeles",
-      "period": 2,
+      "period": 3,
       "periodDescriptor": {
-        "number": 2,
+        "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "REG"
       },
       "goals": [
         {
@@ -1567,6 +1577,133 @@
           "highlightClipFr": 6409302687112,
           "discreteClip": 6409303176112,
           "discreteClipFr": 6409302976112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "03:36",
+          "playerId": 8479324,
+          "name": {
+            "default": "R. Lindgren"
+          },
+          "firstName": {
+            "default": "Ryan"
+          },
+          "lastName": {
+            "default": "Lindgren"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482866,
+              "name": {
+                "default": "V. Ottavainen"
+              },
+              "assistsToDate": 1
+            },
+            {
+              "playerId": 8484241,
+              "name": {
+                "default": "M. Wood"
+              },
+              "assistsToDate": 7
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8479324.png",
+          "teamAbbrev": "SEA",
+          "goalsToDate": 1,
+          "awayScore": 4,
+          "homeScore": 5,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/sea-ana-lindgren-scores-goal-against-lukas-dostal-6409306691112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sea-ana-lindgren-marque-un-but-contre-lukas-dostal-6409304253112",
+          "highlightClip": 6409306691112,
+          "highlightClipFr": 6409304253112,
+          "discreteClip": 6409306285112,
+          "discreteClipFr": 6409305696112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "09:21",
+          "playerId": 8481538,
+          "name": {
+            "default": "J. Caulfield"
+          },
+          "firstName": {
+            "default": "Judd"
+          },
+          "lastName": {
+            "default": "Caulfield"
+          },
+          "goalModifier": "none",
+          "assists": [],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8481538.png",
+          "teamAbbrev": "ANA",
+          "goalsToDate": 6,
+          "awayScore": 4,
+          "homeScore": 6,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/sea-ana-caulfield-scores-goal-against-joey-daccord-6409306119112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sea-ana-caulfield-marque-un-but-contre-joey-daccord-6409306205112",
+          "highlightClip": 6409306119112,
+          "highlightClipFr": 6409306205112,
+          "discreteClip": 6409305542112,
+          "discreteClipFr": 6409304347112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "15:03",
+          "playerId": 8475798,
+          "name": {
+            "default": "M. Granlund"
+          },
+          "firstName": {
+            "default": "Mikael"
+          },
+          "lastName": {
+            "default": "Granlund"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8483445,
+              "name": {
+                "default": "C. Gauthier"
+              },
+              "assistsToDate": 10
+            },
+            {
+              "playerId": 8481605,
+              "name": {
+                "default": "J. LaCombe"
+              },
+              "assistsToDate": 30
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8475798.png",
+          "teamAbbrev": "ANA",
+          "goalsToDate": 9,
+          "awayScore": 4,
+          "homeScore": 7,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/sea-ana-granlund-scores-ppg-against-joey-daccord-6409307196112",
+          "highlightClip": 6409307196112,
+          "discreteClip": 6409306721112,
+          "discreteClipFr": 6409306622112
         }
       ]
     }
@@ -2174,7 +2311,7 @@
           "sequenceNumber": 405
         }
       ],
-      "gameState": "FINAL",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 7,
@@ -2197,6 +2334,10 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
       },
       "gameCenterLink": "/gamecenter/buf-vs-van/2026/12/04/2026020462",
+      "threeMinRecap": "/video/buf-at-van-recap-6409303615112",
+      "threeMinRecapFr": "/fr/video/buf-vs-van-04-12-2026-resume-6409305514112",
+      "condensedGame": "/video/buf-at-van-condensed-game-6409304197112",
+      "condensedGameFr": "/fr/video/match-condense-sabres-canucks-04-12-2026-6409305383112",
       "clock": {
         "timeRemaining": "00:00",
         "secondsRemaining": 0,
@@ -2680,8 +2821,11 @@
           "awayScore": 6,
           "homeScore": 4,
           "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/buf-van-benson-scores-empty-net-goal-6409303223112",
           "highlightClipSharingUrlFr": "https://nhl.com/fr/video/buf-van-benson-buf-marque-un-but-dans-un-filet-desert-6409302128112",
+          "highlightClip": 6409303223112,
           "highlightClipFr": 6409302128112,
+          "discreteClip": 6409304160112,
           "discreteClipFr": 6409302985112
         }
       ]
@@ -2727,7 +2871,7 @@
           "sequenceNumber": 654
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "FINAL",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 55,
@@ -2735,8 +2879,8 @@
           "default": "Kraken"
         },
         "abbrev": "SEA",
-        "score": 3,
-        "sog": 12,
+        "score": 4,
+        "sog": 16,
         "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
       },
       "homeTeam": {
@@ -2745,24 +2889,27 @@
           "default": "Ducks"
         },
         "abbrev": "ANA",
-        "score": 5,
-        "sog": 20,
+        "score": 7,
+        "sog": 27,
         "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
       },
       "gameCenterLink": "/gamecenter/sea-vs-ana/2026/12/04/2026020463",
       "clock": {
-        "timeRemaining": "16:30",
-        "secondsRemaining": 990,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
         "running": false,
-        "inIntermission": true
+        "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "America/Los_Angeles",
-      "period": 2,
+      "period": 3,
       "periodDescriptor": {
-        "number": 2,
+        "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "REG"
       },
       "goals": [
         {
@@ -3129,6 +3276,133 @@
           "highlightClipFr": 6409302687112,
           "discreteClip": 6409303176112,
           "discreteClipFr": 6409302976112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "03:36",
+          "playerId": 8479324,
+          "name": {
+            "default": "R. Lindgren"
+          },
+          "firstName": {
+            "default": "Ryan"
+          },
+          "lastName": {
+            "default": "Lindgren"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482866,
+              "name": {
+                "default": "V. Ottavainen"
+              },
+              "assistsToDate": 1
+            },
+            {
+              "playerId": 8484241,
+              "name": {
+                "default": "M. Wood"
+              },
+              "assistsToDate": 7
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8479324.png",
+          "teamAbbrev": "SEA",
+          "goalsToDate": 1,
+          "awayScore": 4,
+          "homeScore": 5,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/sea-ana-lindgren-scores-goal-against-lukas-dostal-6409306691112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sea-ana-lindgren-marque-un-but-contre-lukas-dostal-6409304253112",
+          "highlightClip": 6409306691112,
+          "highlightClipFr": 6409304253112,
+          "discreteClip": 6409306285112,
+          "discreteClipFr": 6409305696112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "09:21",
+          "playerId": 8481538,
+          "name": {
+            "default": "J. Caulfield"
+          },
+          "firstName": {
+            "default": "Judd"
+          },
+          "lastName": {
+            "default": "Caulfield"
+          },
+          "goalModifier": "none",
+          "assists": [],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8481538.png",
+          "teamAbbrev": "ANA",
+          "goalsToDate": 6,
+          "awayScore": 4,
+          "homeScore": 6,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/sea-ana-caulfield-scores-goal-against-joey-daccord-6409306119112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sea-ana-caulfield-marque-un-but-contre-joey-daccord-6409306205112",
+          "highlightClip": 6409306119112,
+          "highlightClipFr": 6409306205112,
+          "discreteClip": 6409305542112,
+          "discreteClipFr": 6409304347112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "15:03",
+          "playerId": 8475798,
+          "name": {
+            "default": "M. Granlund"
+          },
+          "firstName": {
+            "default": "Mikael"
+          },
+          "lastName": {
+            "default": "Granlund"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8483445,
+              "name": {
+                "default": "C. Gauthier"
+              },
+              "assistsToDate": 10
+            },
+            {
+              "playerId": 8481605,
+              "name": {
+                "default": "J. LaCombe"
+              },
+              "assistsToDate": 30
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8475798.png",
+          "teamAbbrev": "ANA",
+          "goalsToDate": 9,
+          "awayScore": 4,
+          "homeScore": 7,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/sea-ana-granlund-scores-ppg-against-joey-daccord-6409307196112",
+          "highlightClip": 6409307196112,
+          "discreteClip": 6409306721112,
+          "discreteClipFr": 6409306622112
         }
       ]
     }
@@ -4468,7 +4742,7 @@
       "l10RegulationWins": 4,
       "l10Ties": 0,
       "l10Wins": 5,
-      "leagueHomeSequence": 21,
+      "leagueHomeSequence": 22,
       "leagueL10Sequence": 17,
       "leagueRoadSequence": 8,
       "leagueSequence": 15,
@@ -4560,7 +4834,7 @@
       "l10RegulationWins": 1,
       "l10Ties": 0,
       "l10Wins": 2,
-      "leagueHomeSequence": 24,
+      "leagueHomeSequence": 25,
       "leagueL10Sequence": 32,
       "leagueRoadSequence": 6,
       "leagueSequence": 16,
@@ -4880,7 +5154,7 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/BUF_dark.svg",
       "ties": 0,
-      "waiversSequence": 13,
+      "waiversSequence": 14,
       "wildcardSequence": 4,
       "winPctg": 0.448276,
       "wins": 13
@@ -4900,12 +5174,12 @@
       "divisionRoadSequence": 7,
       "divisionSequence": 3,
       "gameTypeId": 2,
-      "gamesPlayed": 26,
-      "goalDifferential": -5,
-      "goalDifferentialPctg": -0.192308,
-      "goalAgainst": 88,
-      "goalFor": 83,
-      "goalsForPctg": 3.192308,
+      "gamesPlayed": 27,
+      "goalDifferential": -8,
+      "goalDifferentialPctg": -0.296296,
+      "goalAgainst": 95,
+      "goalFor": 87,
+      "goalsForPctg": 3.222222,
       "homeGamesPlayed": 15,
       "homeGoalDifferential": -1,
       "homeGoalsAgainst": 47,
@@ -4919,8 +5193,8 @@
       "homeWins": 8,
       "l10GamesPlayed": 10,
       "l10GoalDifferential": -5,
-      "l10GoalsAgainst": 31,
-      "l10GoalsFor": 26,
+      "l10GoalsAgainst": 34,
+      "l10GoalsFor": 29,
       "l10Losses": 5,
       "l10OtLosses": 1,
       "l10Points": 9,
@@ -4932,22 +5206,22 @@
       "leagueL10Sequence": 21,
       "leagueRoadSequence": 26,
       "leagueSequence": 20,
-      "losses": 11,
+      "losses": 12,
       "otLosses": 2,
       "placeName": {
         "default": "Seattle"
       },
-      "pointPctg": 0.538462,
+      "pointPctg": 0.518519,
       "points": 28,
-      "regulationPlusOtWinPctg": 0.423077,
+      "regulationPlusOtWinPctg": 0.407407,
       "regulationPlusOtWins": 11,
-      "regulationWinPctg": 0.384615,
+      "regulationWinPctg": 0.37037,
       "regulationWins": 10,
-      "roadGamesPlayed": 11,
-      "roadGoalDifferential": -4,
-      "roadGoalsAgainst": 41,
-      "roadGoalsFor": 37,
-      "roadLosses": 5,
+      "roadGamesPlayed": 12,
+      "roadGoalDifferential": -7,
+      "roadGoalsAgainst": 48,
+      "roadGoalsFor": 41,
+      "roadLosses": 6,
       "roadOtLosses": 1,
       "roadPoints": 11,
       "roadRegulationPlusOtWins": 4,
@@ -4957,7 +5231,7 @@
       "seasonId": 20262027,
       "shootoutLosses": 0,
       "shootoutWins": 2,
-      "streakCode": "W",
+      "streakCode": "L",
       "streakCount": 1,
       "teamName": {
         "default": "Seattle Kraken",
@@ -4972,9 +5246,101 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/SEA_dark.svg",
       "ties": 0,
-      "waiversSequence": 14,
+      "waiversSequence": 13,
       "wildcardSequence": 0,
-      "winPctg": 0.5,
+      "winPctg": 0.481481,
+      "wins": 13
+    },
+    {
+      "conferenceAbbrev": "W",
+      "conferenceHomeSequence": 13,
+      "conferenceL10Sequence": 14,
+      "conferenceName": "Western",
+      "conferenceRoadSequence": 10,
+      "conferenceSequence": 11,
+      "date": "2026-12-04",
+      "divisionAbbrev": "P",
+      "divisionHomeSequence": 5,
+      "divisionL10Sequence": 6,
+      "divisionName": "Pacific",
+      "divisionRoadSequence": 4,
+      "divisionSequence": 4,
+      "gameTypeId": 2,
+      "gamesPlayed": 30,
+      "goalDifferential": 0,
+      "goalDifferentialPctg": 0.0,
+      "goalAgainst": 114,
+      "goalFor": 114,
+      "goalsForPctg": 3.8,
+      "homeGamesPlayed": 15,
+      "homeGoalDifferential": 4,
+      "homeGoalsAgainst": 58,
+      "homeGoalsFor": 62,
+      "homeLosses": 7,
+      "homeOtLosses": 2,
+      "homePoints": 14,
+      "homeRegulationPlusOtWins": 6,
+      "homeRegulationWins": 5,
+      "homeTies": 0,
+      "homeWins": 6,
+      "l10GamesPlayed": 10,
+      "l10GoalDifferential": 3,
+      "l10GoalsAgainst": 38,
+      "l10GoalsFor": 41,
+      "l10Losses": 6,
+      "l10OtLosses": 1,
+      "l10Points": 7,
+      "l10RegulationPlusOtWins": 3,
+      "l10RegulationWins": 3,
+      "l10Ties": 0,
+      "l10Wins": 3,
+      "leagueHomeSequence": 21,
+      "leagueL10Sequence": 27,
+      "leagueRoadSequence": 19,
+      "leagueSequence": 21,
+      "losses": 15,
+      "otLosses": 2,
+      "placeName": {
+        "default": "Anaheim"
+      },
+      "pointPctg": 0.466667,
+      "points": 28,
+      "regulationPlusOtWinPctg": 0.433333,
+      "regulationPlusOtWins": 13,
+      "regulationWinPctg": 0.4,
+      "regulationWins": 12,
+      "roadGamesPlayed": 15,
+      "roadGoalDifferential": -4,
+      "roadGoalsAgainst": 56,
+      "roadGoalsFor": 52,
+      "roadLosses": 8,
+      "roadOtLosses": 0,
+      "roadPoints": 14,
+      "roadRegulationPlusOtWins": 7,
+      "roadRegulationWins": 7,
+      "roadTies": 0,
+      "roadWins": 7,
+      "seasonId": 20262027,
+      "shootoutLosses": 0,
+      "shootoutWins": 0,
+      "streakCode": "W",
+      "streakCount": 1,
+      "teamName": {
+        "default": "Anaheim Ducks",
+        "fr": "Ducks d'Anaheim"
+      },
+      "teamCommonName": {
+        "default": "Ducks"
+      },
+      "teamAbbrev": {
+        "default": "ANA"
+      },
+      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
+      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/ANA_dark.svg",
+      "ties": 0,
+      "waiversSequence": 11,
+      "wildcardSequence": 5,
+      "winPctg": 0.433333,
       "wins": 13
     },
     {
@@ -4983,14 +5349,14 @@
       "conferenceL10Sequence": 13,
       "conferenceName": "Western",
       "conferenceRoadSequence": 12,
-      "conferenceSequence": 11,
+      "conferenceSequence": 12,
       "date": "2026-12-04",
       "divisionAbbrev": "P",
       "divisionHomeSequence": 4,
       "divisionL10Sequence": 5,
       "divisionName": "Pacific",
       "divisionRoadSequence": 6,
-      "divisionSequence": 4,
+      "divisionSequence": 5,
       "gameTypeId": 2,
       "gamesPlayed": 32,
       "goalDifferential": -39,
@@ -5023,7 +5389,7 @@
       "leagueHomeSequence": 19,
       "leagueL10Sequence": 23,
       "leagueRoadSequence": 23,
-      "leagueSequence": 21,
+      "leagueSequence": 22,
       "losses": 17,
       "otLosses": 2,
       "placeName": {
@@ -5065,7 +5431,7 @@
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/SJS_dark.svg",
       "ties": 0,
       "waiversSequence": 8,
-      "wildcardSequence": 5,
+      "wildcardSequence": 6,
       "winPctg": 0.40625,
       "wins": 13
     },
@@ -5113,9 +5479,9 @@
       "l10Ties": 0,
       "l10Wins": 3,
       "leagueHomeSequence": 14,
-      "leagueL10Sequence": 30,
+      "leagueL10Sequence": 31,
       "leagueRoadSequence": 32,
-      "leagueSequence": 22,
+      "leagueSequence": 23,
       "losses": 13,
       "otLosses": 0,
       "placeName": {
@@ -5164,106 +5530,14 @@
     {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 14,
-      "conferenceL10Sequence": 16,
-      "conferenceName": "Western",
-      "conferenceRoadSequence": 10,
-      "conferenceSequence": 12,
-      "date": "2026-12-04",
-      "divisionAbbrev": "P",
-      "divisionHomeSequence": 6,
-      "divisionL10Sequence": 8,
-      "divisionName": "Pacific",
-      "divisionRoadSequence": 4,
-      "divisionSequence": 5,
-      "gameTypeId": 2,
-      "gamesPlayed": 29,
-      "goalDifferential": -3,
-      "goalDifferentialPctg": -0.103448,
-      "goalAgainst": 110,
-      "goalFor": 107,
-      "goalsForPctg": 3.689655,
-      "homeGamesPlayed": 14,
-      "homeGoalDifferential": 1,
-      "homeGoalsAgainst": 54,
-      "homeGoalsFor": 55,
-      "homeLosses": 7,
-      "homeOtLosses": 2,
-      "homePoints": 12,
-      "homeRegulationPlusOtWins": 5,
-      "homeRegulationWins": 4,
-      "homeTies": 0,
-      "homeWins": 5,
-      "l10GamesPlayed": 10,
-      "l10GoalDifferential": -4,
-      "l10GoalsAgainst": 40,
-      "l10GoalsFor": 36,
-      "l10Losses": 7,
-      "l10OtLosses": 1,
-      "l10Points": 5,
-      "l10RegulationPlusOtWins": 2,
-      "l10RegulationWins": 2,
-      "l10Ties": 0,
-      "l10Wins": 2,
-      "leagueHomeSequence": 26,
-      "leagueL10Sequence": 31,
-      "leagueRoadSequence": 19,
-      "leagueSequence": 23,
-      "losses": 15,
-      "otLosses": 2,
-      "placeName": {
-        "default": "Anaheim"
-      },
-      "pointPctg": 0.448276,
-      "points": 26,
-      "regulationPlusOtWinPctg": 0.413793,
-      "regulationPlusOtWins": 12,
-      "regulationWinPctg": 0.37931,
-      "regulationWins": 11,
-      "roadGamesPlayed": 15,
-      "roadGoalDifferential": -4,
-      "roadGoalsAgainst": 56,
-      "roadGoalsFor": 52,
-      "roadLosses": 8,
-      "roadOtLosses": 0,
-      "roadPoints": 14,
-      "roadRegulationPlusOtWins": 7,
-      "roadRegulationWins": 7,
-      "roadTies": 0,
-      "roadWins": 7,
-      "seasonId": 20262027,
-      "shootoutLosses": 0,
-      "shootoutWins": 0,
-      "streakCode": "OT",
-      "streakCount": 1,
-      "teamName": {
-        "default": "Anaheim Ducks",
-        "fr": "Ducks d'Anaheim"
-      },
-      "teamCommonName": {
-        "default": "Ducks"
-      },
-      "teamAbbrev": {
-        "default": "ANA"
-      },
-      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/ANA_dark.svg",
-      "ties": 0,
-      "waiversSequence": 10,
-      "wildcardSequence": 6,
-      "winPctg": 0.413793,
-      "wins": 12
-    },
-    {
-      "conferenceAbbrev": "W",
-      "conferenceHomeSequence": 13,
-      "conferenceL10Sequence": 14,
+      "conferenceL10Sequence": 15,
       "conferenceName": "Western",
       "conferenceRoadSequence": 11,
       "conferenceSequence": 13,
       "date": "2026-12-04",
       "divisionAbbrev": "P",
-      "divisionHomeSequence": 5,
-      "divisionL10Sequence": 6,
+      "divisionHomeSequence": 6,
+      "divisionL10Sequence": 7,
       "divisionName": "Pacific",
       "divisionRoadSequence": 5,
       "divisionSequence": 6,
@@ -5296,8 +5570,8 @@
       "l10RegulationWins": 3,
       "l10Ties": 0,
       "l10Wins": 3,
-      "leagueHomeSequence": 22,
-      "leagueL10Sequence": 27,
+      "leagueHomeSequence": 23,
+      "leagueL10Sequence": 28,
       "leagueRoadSequence": 21,
       "leagueSequence": 24,
       "losses": 16,
@@ -5572,7 +5846,7 @@
       "l10RegulationWins": 4,
       "l10Ties": 0,
       "l10Wins": 5,
-      "leagueHomeSequence": 25,
+      "leagueHomeSequence": 26,
       "leagueL10Sequence": 20,
       "leagueRoadSequence": 22,
       "leagueSequence": 27,
@@ -5709,7 +5983,7 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/LAK_dark.svg",
       "ties": 0,
-      "waiversSequence": 11,
+      "waiversSequence": 10,
       "wildcardSequence": 9,
       "winPctg": 0.423077,
       "wins": 11
@@ -5757,7 +6031,7 @@
       "l10RegulationWins": 4,
       "l10Ties": 0,
       "l10Wins": 4,
-      "leagueHomeSequence": 23,
+      "leagueHomeSequence": 24,
       "leagueL10Sequence": 22,
       "leagueRoadSequence": 28,
       "leagueSequence": 29,
@@ -5850,7 +6124,7 @@
       "l10Ties": 0,
       "l10Wins": 3,
       "leagueHomeSequence": 29,
-      "leagueL10Sequence": 29,
+      "leagueL10Sequence": 30,
       "leagueRoadSequence": 24,
       "leagueSequence": 30,
       "losses": 15,
@@ -5993,14 +6267,14 @@
     {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 16,
-      "conferenceL10Sequence": 15,
+      "conferenceL10Sequence": 16,
       "conferenceName": "Western",
       "conferenceRoadSequence": 15,
       "conferenceSequence": 16,
       "date": "2026-12-04",
       "divisionAbbrev": "P",
       "divisionHomeSequence": 8,
-      "divisionL10Sequence": 7,
+      "divisionL10Sequence": 8,
       "divisionName": "Pacific",
       "divisionRoadSequence": 8,
       "divisionSequence": 8,
@@ -6034,7 +6308,7 @@
       "l10Ties": 0,
       "l10Wins": 3,
       "leagueHomeSequence": 32,
-      "leagueL10Sequence": 28,
+      "leagueL10Sequence": 29,
       "leagueRoadSequence": 29,
       "leagueSequence": 32,
       "losses": 23,
@@ -6085,6 +6359,20 @@
   ],
   "news": [
     {
+      "headline": "Buffalo Sabres vs. Vancouver Canucks: Game Highlights",
+      "description": "Buffalo Sabres vs. Vancouver Canucks: Game Highlights",
+      "published": "2026-12-05T04:58:48Z",
+      "url": "https://www.espn.com/video/clip/_/id/50689745/game-highlights",
+      "source": "ESPN"
+    },
+    {
+      "headline": "Zach Benson has 2 goals and 2 assists in the Sabres' 6-4 victory over the Canucks",
+      "description": "— Zach Benson had two goals and two assists in the Buffalo Sabres' 6-4 victory over the struggling Vancouver Canucks on Friday night.",
+      "published": "2026-12-05T04:55:33Z",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892857",
+      "source": "ESPN"
+    },
+    {
       "headline": "Snuggerud, Hofer spark the Blues in a 3-0 win over the Blackhawks",
       "description": "— Jimmy Snuggerud had two goals and an assist, Joel Hofer made 19 saves for his third shutout of the season and 11th overall and the St. Louis Blues beat the Chicago Blackhawks 3-0 on Friday night.",
       "published": "2026-12-05T03:46:42Z",
@@ -6110,20 +6398,6 @@
       "description": "— Mason Marchment scored twice and had a fight and the San Jose Sharks rebounded from a blowout loss to beat the New York Islanders 3-2 on Friday night.",
       "published": "2026-12-05T02:44:48Z",
       "url": "http://www.espn.com/nhl/recap?gameId=401892855",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Predators send Ilya Lyubushkin to Jets in exchange for Nino Niederreiter",
-      "description": "Defenseman Ilya Lyubushkin is headed to the Jets after the Predators traded him Friday for forward Nino Niederreiter to the Predators.",
-      "published": "2026-12-05T00:52:07Z",
-      "url": "https://www.espn.com/nhl/story/_/id/50687875/jets-acquire-ilya-lyubushkin-send-nino-niederreiter-predators",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Winners and losers of the Red Wings matching Simon Edvinsson's offer sheet",
-      "description": "The defenseman is now expected to suit up for Detroit on the two-year deal -- but there are many aftershocks.",
-      "published": "2026-12-04T13:04:07Z",
-      "url": "https://www.espn.com/nhl/story/_/id/50683712/nhl-2026-27-red-wings-simon-edvinsson-offer-sheet-seattle-kraker-winners-losers",
       "source": "ESPN"
     }
   ],
@@ -36583,10 +36857,10 @@
               ]
             },
             "status": {
-              "id": "1",
-              "name": "Active",
-              "type": "active",
-              "abbreviation": "Active"
+              "id": "3",
+              "name": "Injured",
+              "type": "injured",
+              "abbreviation": "IL"
             }
           },
           "source": {
@@ -37187,10 +37461,10 @@
               ]
             },
             "status": {
-              "id": "1",
-              "name": "Active",
-              "type": "active",
-              "abbreviation": "Active"
+              "id": "3",
+              "name": "Injured",
+              "type": "injured",
+              "abbreviation": "IL"
             }
           },
           "source": {
