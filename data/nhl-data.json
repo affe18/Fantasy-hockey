@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:24:07.834014+00:00",
+  "updatedAt": "2026-12-06T22:21:57.008850+00:00",
   "season": "current",
   "sourceStatus": {
     "nhlStats": false,
@@ -70,7 +70,7 @@
           "sequenceNumber": 406
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "CRIT",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 28,
@@ -79,7 +79,7 @@
         },
         "abbrev": "SJS",
         "score": 2,
-        "sog": 15,
+        "sog": 29,
         "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
       },
       "homeTeam": {
@@ -88,22 +88,22 @@
           "default": "Penguins"
         },
         "abbrev": "PIT",
-        "score": 1,
-        "sog": 18,
+        "score": 2,
+        "sog": 30,
         "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
       },
       "gameCenterLink": "/gamecenter/sjs-vs-pit/2026/12/06/2026020476",
       "clock": {
-        "timeRemaining": "08:07",
-        "secondsRemaining": 487,
-        "running": true,
+        "timeRemaining": "04:59",
+        "secondsRemaining": 299,
+        "running": false,
         "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "US/Eastern",
-      "period": 2,
+      "period": 3,
       "periodDescriptor": {
-        "number": 2,
+        "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
       },
@@ -244,7 +244,61 @@
           "goalsToDate": 10,
           "awayScore": 2,
           "homeScore": 1,
-          "strength": "pp"
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-pit-stenberg-scores-ppg-against-sergey-murashov-6409357224112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/ivar-stenberg-with-a-powerplay-goal-vs-les-penguins-de-pittsburgh-6409356249112",
+          "highlightClip": 6409357224112,
+          "highlightClipFr": 6409356249112,
+          "discreteClip": 6409356065112,
+          "discreteClipFr": 6409355966112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "07:37",
+          "playerId": 8471675,
+          "name": {
+            "default": "S. Crosby"
+          },
+          "firstName": {
+            "default": "Sidney"
+          },
+          "lastName": {
+            "default": "Crosby"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8471215,
+              "name": {
+                "default": "E. Malkin"
+              },
+              "assistsToDate": 18
+            },
+            {
+              "playerId": 8474578,
+              "name": {
+                "default": "E. Karlsson"
+              },
+              "assistsToDate": 22
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8471675.png",
+          "teamAbbrev": "PIT",
+          "goalsToDate": 8,
+          "awayScore": 2,
+          "homeScore": 2,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-pit-crosby-scores-ppg-against-yaroslav-askarov-6409358529112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-pit-crosby-marque-un-but-en-a-n-contre-yaroslav-askarov-6409359020112",
+          "highlightClip": 6409358529112,
+          "highlightClipFr": 6409359020112,
+          "discreteClip": 6409358233112,
+          "discreteClipFr": 6409359708112
         }
       ]
     },
@@ -293,7 +347,7 @@
           "sequenceNumber": 657
         }
       ],
-      "gameState": "FUT",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 18,
@@ -301,34 +355,9 @@
           "default": "Predators"
         },
         "abbrev": "NSH",
-        "record": "15-8-6",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-        "odds": [
-          {
-            "providerId": 9,
-            "value": "+124"
-          },
-          {
-            "providerId": 7,
-            "value": "+116"
-          },
-          {
-            "providerId": 8,
-            "value": "+125"
-          },
-          {
-            "providerId": 6,
-            "value": "1.68"
-          },
-          {
-            "providerId": 3,
-            "value": "2.22"
-          },
-          {
-            "providerId": 10,
-            "value": "2.90"
-          }
-        ]
+        "score": 0,
+        "sog": 4,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
       },
       "homeTeam": {
         "id": 19,
@@ -336,40 +365,25 @@
           "default": "Blues"
         },
         "abbrev": "STL",
-        "record": "15-11-3",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-        "odds": [
-          {
-            "providerId": 9,
-            "value": "-148"
-          },
-          {
-            "providerId": 7,
-            "value": "-140"
-          },
-          {
-            "providerId": 8,
-            "value": "-152"
-          },
-          {
-            "providerId": 6,
-            "value": "2.18"
-          },
-          {
-            "providerId": 3,
-            "value": "1.68"
-          },
-          {
-            "providerId": 10,
-            "value": "2.17"
-          }
-        ]
+        "score": 0,
+        "sog": 3,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
       },
       "gameCenterLink": "/gamecenter/nsh-vs-stl/2026/12/06/2026020477",
+      "clock": {
+        "timeRemaining": "13:30",
+        "secondsRemaining": 810,
+        "running": true,
+        "inIntermission": false
+      },
       "neutralSite": false,
       "venueTimezone": "US/Central",
-      "ticketsLink": "https://www.ticketmaster.com/event/060064EECE401BCD?brand=nhl&wt.mc_id=NHL_LEAGUE_STL_SCORES_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_STL&utm_content=SCORES_PG_GM17",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/060064EECE401BCD?brand=nhl&wt.mc_id=NHL_LEAGUE_STL_SCORES_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_STL&utm_content=SCORES_PG_GM17",
+      "period": 1,
+      "periodDescriptor": {
+        "number": 1,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
       "teamLeaders": [
         {
           "id": 8474564,
@@ -461,7 +475,8 @@
           "category": "wins",
           "value": 12
         }
-      ]
+      ],
+      "goals": []
     },
     {
       "id": 2026020478,
@@ -514,15 +529,11 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
         "odds": [
           {
-            "providerId": 8,
-            "value": "-102"
-          },
-          {
             "providerId": 6,
-            "value": "1.85"
+            "value": "1.81"
           },
           {
-            "providerId": 9,
+            "providerId": 8,
             "value": "-102"
           },
           {
@@ -532,6 +543,10 @@
           {
             "providerId": 3,
             "value": "2.04"
+          },
+          {
+            "providerId": 9,
+            "value": "-102"
           },
           {
             "providerId": 10,
@@ -549,16 +564,12 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
         "odds": [
           {
+            "providerId": 6,
+            "value": "2.00"
+          },
+          {
             "providerId": 8,
             "value": "-120"
-          },
-          {
-            "providerId": 6,
-            "value": "1.95"
-          },
-          {
-            "providerId": 9,
-            "value": "-118"
           },
           {
             "providerId": 7,
@@ -567,6 +578,10 @@
           {
             "providerId": 3,
             "value": "1.81"
+          },
+          {
+            "providerId": 9,
+            "value": "-118"
           },
           {
             "providerId": 10,
@@ -716,24 +731,24 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
         "odds": [
           {
-            "providerId": 6,
-            "value": "1.45"
-          },
-          {
-            "providerId": 3,
-            "value": "1.46"
-          },
-          {
             "providerId": 9,
             "value": "-218"
           },
           {
             "providerId": 7,
-            "value": "-225"
+            "value": "-220"
           },
           {
             "providerId": 8,
-            "value": "-227"
+            "value": "-226"
+          },
+          {
+            "providerId": 6,
+            "value": "1.47"
+          },
+          {
+            "providerId": 3,
+            "value": "1.46"
           },
           {
             "providerId": 10,
@@ -751,14 +766,6 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
         "odds": [
           {
-            "providerId": 6,
-            "value": "2.75"
-          },
-          {
-            "providerId": 3,
-            "value": "2.75"
-          },
-          {
             "providerId": 9,
             "value": "+180"
           },
@@ -768,7 +775,15 @@
           },
           {
             "providerId": 8,
-            "value": "+182"
+            "value": "+180"
+          },
+          {
+            "providerId": 6,
+            "value": "2.70"
+          },
+          {
+            "providerId": 3,
+            "value": "2.75"
           },
           {
             "providerId": 10,
@@ -913,10 +928,6 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
         "odds": [
           {
-            "providerId": 6,
-            "value": "2.14"
-          },
-          {
             "providerId": 8,
             "value": "+123"
           },
@@ -931,6 +942,10 @@
           {
             "providerId": 7,
             "value": "+122"
+          },
+          {
+            "providerId": 6,
+            "value": "2.18"
           },
           {
             "providerId": 10,
@@ -948,10 +963,6 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
         "odds": [
           {
-            "providerId": 6,
-            "value": "1.71"
-          },
-          {
             "providerId": 8,
             "value": "-150"
           },
@@ -966,6 +977,10 @@
           {
             "providerId": 7,
             "value": "-146"
+          },
+          {
+            "providerId": 6,
+            "value": "1.68"
           },
           {
             "providerId": 10,
@@ -1143,24 +1158,24 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
         "odds": [
           {
-            "providerId": 8,
-            "value": "-171"
-          },
-          {
-            "providerId": 7,
-            "value": "-170"
-          },
-          {
-            "providerId": 9,
-            "value": "-166"
+            "providerId": 6,
+            "value": "1.60"
           },
           {
             "providerId": 3,
             "value": "1.59"
           },
           {
-            "providerId": 6,
-            "value": "1.61"
+            "providerId": 9,
+            "value": "-166"
+          },
+          {
+            "providerId": 7,
+            "value": "-170"
+          },
+          {
+            "providerId": 8,
+            "value": "-171"
           },
           {
             "providerId": 10,
@@ -1178,7 +1193,15 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
         "odds": [
           {
-            "providerId": 8,
+            "providerId": 6,
+            "value": "2.32"
+          },
+          {
+            "providerId": 3,
+            "value": "2.39"
+          },
+          {
+            "providerId": 9,
             "value": "+140"
           },
           {
@@ -1186,16 +1209,8 @@
             "value": "+140"
           },
           {
-            "providerId": 9,
+            "providerId": 8,
             "value": "+140"
-          },
-          {
-            "providerId": 3,
-            "value": "2.39"
-          },
-          {
-            "providerId": 6,
-            "value": "2.32"
           },
           {
             "providerId": 10,
@@ -1363,7 +1378,7 @@
           "sequenceNumber": 406
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "CRIT",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 28,
@@ -1372,7 +1387,7 @@
         },
         "abbrev": "SJS",
         "score": 2,
-        "sog": 15,
+        "sog": 29,
         "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
       },
       "homeTeam": {
@@ -1381,22 +1396,22 @@
           "default": "Penguins"
         },
         "abbrev": "PIT",
-        "score": 1,
-        "sog": 18,
+        "score": 2,
+        "sog": 30,
         "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
       },
       "gameCenterLink": "/gamecenter/sjs-vs-pit/2026/12/06/2026020476",
       "clock": {
-        "timeRemaining": "08:07",
-        "secondsRemaining": 487,
-        "running": true,
+        "timeRemaining": "04:59",
+        "secondsRemaining": 299,
+        "running": false,
         "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "US/Eastern",
-      "period": 2,
+      "period": 3,
       "periodDescriptor": {
-        "number": 2,
+        "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
       },
@@ -1537,7 +1552,61 @@
           "goalsToDate": 10,
           "awayScore": 2,
           "homeScore": 1,
-          "strength": "pp"
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-pit-stenberg-scores-ppg-against-sergey-murashov-6409357224112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/ivar-stenberg-with-a-powerplay-goal-vs-les-penguins-de-pittsburgh-6409356249112",
+          "highlightClip": 6409357224112,
+          "highlightClipFr": 6409356249112,
+          "discreteClip": 6409356065112,
+          "discreteClipFr": 6409355966112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "07:37",
+          "playerId": 8471675,
+          "name": {
+            "default": "S. Crosby"
+          },
+          "firstName": {
+            "default": "Sidney"
+          },
+          "lastName": {
+            "default": "Crosby"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8471215,
+              "name": {
+                "default": "E. Malkin"
+              },
+              "assistsToDate": 18
+            },
+            {
+              "playerId": 8474578,
+              "name": {
+                "default": "E. Karlsson"
+              },
+              "assistsToDate": 22
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8471675.png",
+          "teamAbbrev": "PIT",
+          "goalsToDate": 8,
+          "awayScore": 2,
+          "homeScore": 2,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-pit-crosby-scores-ppg-against-yaroslav-askarov-6409358529112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-pit-crosby-marque-un-but-en-a-n-contre-yaroslav-askarov-6409359020112",
+          "highlightClip": 6409358529112,
+          "highlightClipFr": 6409359020112,
+          "discreteClip": 6409358233112,
+          "discreteClipFr": 6409359708112
         }
       ]
     },
@@ -1586,7 +1655,7 @@
           "sequenceNumber": 657
         }
       ],
-      "gameState": "FUT",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 18,
@@ -1594,34 +1663,9 @@
           "default": "Predators"
         },
         "abbrev": "NSH",
-        "record": "15-8-6",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-        "odds": [
-          {
-            "providerId": 9,
-            "value": "+124"
-          },
-          {
-            "providerId": 7,
-            "value": "+116"
-          },
-          {
-            "providerId": 8,
-            "value": "+125"
-          },
-          {
-            "providerId": 6,
-            "value": "1.68"
-          },
-          {
-            "providerId": 3,
-            "value": "2.22"
-          },
-          {
-            "providerId": 10,
-            "value": "2.90"
-          }
-        ]
+        "score": 0,
+        "sog": 4,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
       },
       "homeTeam": {
         "id": 19,
@@ -1629,40 +1673,25 @@
           "default": "Blues"
         },
         "abbrev": "STL",
-        "record": "15-11-3",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-        "odds": [
-          {
-            "providerId": 9,
-            "value": "-148"
-          },
-          {
-            "providerId": 7,
-            "value": "-140"
-          },
-          {
-            "providerId": 8,
-            "value": "-152"
-          },
-          {
-            "providerId": 6,
-            "value": "2.18"
-          },
-          {
-            "providerId": 3,
-            "value": "1.68"
-          },
-          {
-            "providerId": 10,
-            "value": "2.17"
-          }
-        ]
+        "score": 0,
+        "sog": 3,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
       },
       "gameCenterLink": "/gamecenter/nsh-vs-stl/2026/12/06/2026020477",
+      "clock": {
+        "timeRemaining": "13:30",
+        "secondsRemaining": 810,
+        "running": true,
+        "inIntermission": false
+      },
       "neutralSite": false,
       "venueTimezone": "US/Central",
-      "ticketsLink": "https://www.ticketmaster.com/event/060064EECE401BCD?brand=nhl&wt.mc_id=NHL_LEAGUE_STL_SCORES_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_STL&utm_content=SCORES_PG_GM17",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/060064EECE401BCD?brand=nhl&wt.mc_id=NHL_LEAGUE_STL_SCORES_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_STL&utm_content=SCORES_PG_GM17",
+      "period": 1,
+      "periodDescriptor": {
+        "number": 1,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
       "teamLeaders": [
         {
           "id": 8474564,
@@ -1754,7 +1783,8 @@
           "category": "wins",
           "value": 12
         }
-      ]
+      ],
+      "goals": []
     },
     {
       "id": 2026020478,
@@ -1807,15 +1837,11 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
         "odds": [
           {
-            "providerId": 8,
-            "value": "-102"
-          },
-          {
             "providerId": 6,
-            "value": "1.85"
+            "value": "1.81"
           },
           {
-            "providerId": 9,
+            "providerId": 8,
             "value": "-102"
           },
           {
@@ -1825,6 +1851,10 @@
           {
             "providerId": 3,
             "value": "2.04"
+          },
+          {
+            "providerId": 9,
+            "value": "-102"
           },
           {
             "providerId": 10,
@@ -1842,16 +1872,12 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
         "odds": [
           {
+            "providerId": 6,
+            "value": "2.00"
+          },
+          {
             "providerId": 8,
             "value": "-120"
-          },
-          {
-            "providerId": 6,
-            "value": "1.95"
-          },
-          {
-            "providerId": 9,
-            "value": "-118"
           },
           {
             "providerId": 7,
@@ -1860,6 +1886,10 @@
           {
             "providerId": 3,
             "value": "1.81"
+          },
+          {
+            "providerId": 9,
+            "value": "-118"
           },
           {
             "providerId": 10,
@@ -2009,24 +2039,24 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
         "odds": [
           {
-            "providerId": 6,
-            "value": "1.45"
-          },
-          {
-            "providerId": 3,
-            "value": "1.46"
-          },
-          {
             "providerId": 9,
             "value": "-218"
           },
           {
             "providerId": 7,
-            "value": "-225"
+            "value": "-220"
           },
           {
             "providerId": 8,
-            "value": "-227"
+            "value": "-226"
+          },
+          {
+            "providerId": 6,
+            "value": "1.47"
+          },
+          {
+            "providerId": 3,
+            "value": "1.46"
           },
           {
             "providerId": 10,
@@ -2044,14 +2074,6 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
         "odds": [
           {
-            "providerId": 6,
-            "value": "2.75"
-          },
-          {
-            "providerId": 3,
-            "value": "2.75"
-          },
-          {
             "providerId": 9,
             "value": "+180"
           },
@@ -2061,7 +2083,15 @@
           },
           {
             "providerId": 8,
-            "value": "+182"
+            "value": "+180"
+          },
+          {
+            "providerId": 6,
+            "value": "2.70"
+          },
+          {
+            "providerId": 3,
+            "value": "2.75"
           },
           {
             "providerId": 10,
@@ -2206,10 +2236,6 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
         "odds": [
           {
-            "providerId": 6,
-            "value": "2.14"
-          },
-          {
             "providerId": 8,
             "value": "+123"
           },
@@ -2224,6 +2250,10 @@
           {
             "providerId": 7,
             "value": "+122"
+          },
+          {
+            "providerId": 6,
+            "value": "2.18"
           },
           {
             "providerId": 10,
@@ -2241,10 +2271,6 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
         "odds": [
           {
-            "providerId": 6,
-            "value": "1.71"
-          },
-          {
             "providerId": 8,
             "value": "-150"
           },
@@ -2259,6 +2285,10 @@
           {
             "providerId": 7,
             "value": "-146"
+          },
+          {
+            "providerId": 6,
+            "value": "1.68"
           },
           {
             "providerId": 10,
@@ -2436,24 +2466,24 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
         "odds": [
           {
-            "providerId": 8,
-            "value": "-171"
-          },
-          {
-            "providerId": 7,
-            "value": "-170"
-          },
-          {
-            "providerId": 9,
-            "value": "-166"
+            "providerId": 6,
+            "value": "1.60"
           },
           {
             "providerId": 3,
             "value": "1.59"
           },
           {
-            "providerId": 6,
-            "value": "1.61"
+            "providerId": 9,
+            "value": "-166"
+          },
+          {
+            "providerId": 7,
+            "value": "-170"
+          },
+          {
+            "providerId": 8,
+            "value": "-171"
           },
           {
             "providerId": 10,
@@ -2471,7 +2501,15 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
         "odds": [
           {
-            "providerId": 8,
+            "providerId": 6,
+            "value": "2.32"
+          },
+          {
+            "providerId": 3,
+            "value": "2.39"
+          },
+          {
+            "providerId": 9,
             "value": "+140"
           },
           {
@@ -2479,16 +2517,8 @@
             "value": "+140"
           },
           {
-            "providerId": 9,
+            "providerId": 8,
             "value": "+140"
-          },
-          {
-            "providerId": 3,
-            "value": "2.39"
-          },
-          {
-            "providerId": 6,
-            "value": "2.32"
           },
           {
             "providerId": 10,
@@ -45707,7 +45737,8 @@
               "description": "OUT",
               "abbreviation": "OUT"
             },
-            "type": "Upper Body",
+            "type": "Jaw",
+            "detail": "Fracture",
             "returnDate": "2026-12-12"
           }
         },
