@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:56:27.475799+00:00",
+  "updatedAt": "2026-12-06T05:03:18.805753+00:00",
   "season": "current",
   "sourceStatus": {
     "nhlStats": false,
@@ -3798,7 +3798,7 @@
           "sequenceNumber": 436
         }
       ],
-      "gameState": "FINAL",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 4,
@@ -3822,6 +3822,8 @@
       },
       "gameCenterLink": "/gamecenter/phi-vs-min/2026/12/05/2026020473",
       "threeMinRecap": "/video/phi-at-min-recap-6409335542112",
+      "threeMinRecapFr": "/fr/video/phi-vs-min-05-12-2026-resume-6409337021112",
+      "condensedGame": "/video/phi-at-min-condensed-game-6409336238112",
       "clock": {
         "timeRemaining": "00:00",
         "secondsRemaining": 0,
@@ -4031,8 +4033,8 @@
           "default": "Mammoth"
         },
         "abbrev": "UTA",
-        "score": 0,
-        "sog": 5,
+        "score": 1,
+        "sog": 15,
         "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
       },
       "homeTeam": {
@@ -4041,40 +4043,24 @@
           "default": "Kings"
         },
         "abbrev": "LAK",
-        "score": 3,
-        "sog": 16,
+        "score": 4,
+        "sog": 30,
         "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
       },
       "gameCenterLink": "/gamecenter/uta-vs-lak/2026/12/05/2026020474",
       "clock": {
-        "timeRemaining": "09:54",
-        "secondsRemaining": 594,
+        "timeRemaining": "02:38",
+        "secondsRemaining": 158,
         "running": false,
         "inIntermission": true
       },
       "neutralSite": false,
       "venueTimezone": "America/Los_Angeles",
-      "period": 1,
+      "period": 2,
       "periodDescriptor": {
-        "number": 1,
+        "number": 2,
         "periodType": "REG",
         "maxRegulationPeriods": 3
-      },
-      "situation": {
-        "homeTeam": {
-          "abbrev": "LAK",
-          "strength": 4
-        },
-        "awayTeam": {
-          "abbrev": "UTA",
-          "situationDescriptions": [
-            "PP"
-          ],
-          "strength": 5
-        },
-        "situationCode": "1541",
-        "timeRemaining": "01:09",
-        "secondsRemaining": 69
       },
       "goals": [
         {
@@ -4214,9 +4200,108 @@
           "awayScore": 0,
           "homeScore": 3,
           "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/uta-lak-lee-scores-goal-against-karel-vejmelka-6409335850112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/uta-lak-lee-marque-un-but-contre-karel-vejmelka-6409335543112",
           "highlightClip": 6409335850112,
           "highlightClipFr": 6409335543112,
+          "discreteClip": 6409337497112,
           "discreteClipFr": 6409336053112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "09:12",
+          "playerId": 8477960,
+          "name": {
+            "default": "A. Kempe"
+          },
+          "firstName": {
+            "default": "Adrian"
+          },
+          "lastName": {
+            "default": "Kempe"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8477942,
+              "name": {
+                "default": "K. Fiala"
+              },
+              "assistsToDate": 5
+            },
+            {
+              "playerId": 8478550,
+              "name": {
+                "default": "A. Panarin"
+              },
+              "assistsToDate": 17
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8477960.png",
+          "teamAbbrev": "LAK",
+          "goalsToDate": 8,
+          "awayScore": 0,
+          "homeScore": 4,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/uta-lak-kempe-scores-ppg-against-karel-vejmelka-6409337653112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/uta-lak-kempe-marque-un-but-en-a-n-contre-karel-vejmelka-6409338506112",
+          "highlightClip": 6409337653112,
+          "highlightClipFr": 6409338506112,
+          "discreteClip": 6409337646112,
+          "discreteClipFr": 6409337647112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "16:50",
+          "playerId": 8481708,
+          "name": {
+            "default": "Z. Jones"
+          },
+          "firstName": {
+            "default": "Zac"
+          },
+          "lastName": {
+            "default": "Jones"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8478831,
+              "name": {
+                "default": "K. Stenlund"
+              },
+              "assistsToDate": 8
+            },
+            {
+              "playerId": 8477346,
+              "name": {
+                "default": "M. Weegar"
+              },
+              "assistsToDate": 8
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8481708.png",
+          "teamAbbrev": "UTA",
+          "goalsToDate": 3,
+          "awayScore": 1,
+          "homeScore": 4,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/uta-lak-jones-scores-goal-against-anton-forsberg-6409338123112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/uta-lak-jones-marque-un-but-contre-anton-forsberg-6409336958112",
+          "highlightClip": 6409338123112,
+          "highlightClipFr": 6409336958112,
+          "discreteClip": 6409338819112,
+          "discreteClipFr": 6409338916112
         }
       ]
     },
@@ -4271,8 +4356,8 @@
           "default": "Stars"
         },
         "abbrev": "DAL",
-        "score": 2,
-        "sog": 14,
+        "score": 4,
+        "sog": 20,
         "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
       },
       "homeTeam": {
@@ -4281,24 +4366,40 @@
           "default": "Canucks"
         },
         "abbrev": "VAN",
-        "score": 0,
-        "sog": 3,
+        "score": 1,
+        "sog": 9,
         "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
       },
       "gameCenterLink": "/gamecenter/dal-vs-van/2026/12/05/2026020475",
       "clock": {
-        "timeRemaining": "04:52",
-        "secondsRemaining": 292,
-        "running": false,
-        "inIntermission": true
+        "timeRemaining": "18:45",
+        "secondsRemaining": 1125,
+        "running": true,
+        "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "America/Vancouver",
-      "period": 1,
+      "period": 3,
       "periodDescriptor": {
-        "number": 1,
+        "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
+      },
+      "situation": {
+        "homeTeam": {
+          "abbrev": "VAN",
+          "strength": 4
+        },
+        "awayTeam": {
+          "abbrev": "DAL",
+          "situationDescriptions": [
+            "PP"
+          ],
+          "strength": 5
+        },
+        "situationCode": "1541",
+        "timeRemaining": "01:26",
+        "secondsRemaining": 86
       },
       "goals": [
         {
@@ -4389,6 +4490,158 @@
           "highlightClipFr": 6409336044112,
           "discreteClip": 6409337107112,
           "discreteClipFr": 6409337004112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "01:57",
+          "playerId": 8483499,
+          "name": {
+            "default": "L. Ohgren",
+            "cs": "L. Öhgren",
+            "fi": "L. Öhgren",
+            "sk": "L. Öhgren",
+            "sv": "L. Öhgren"
+          },
+          "firstName": {
+            "default": "Liam"
+          },
+          "lastName": {
+            "default": "Ohgren",
+            "cs": "Öhgren",
+            "fi": "Öhgren",
+            "sk": "Öhgren",
+            "sv": "Öhgren"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482079,
+              "name": {
+                "default": "M. Rossi"
+              },
+              "assistsToDate": 6
+            },
+            {
+              "playerId": 8479425,
+              "name": {
+                "default": "F. Hronek"
+              },
+              "assistsToDate": 19
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483499.png",
+          "teamAbbrev": "VAN",
+          "goalsToDate": 9,
+          "awayScore": 2,
+          "homeScore": 1,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/dal-van-ohgren-scores-ppg-against-jake-oettinger-6409336662112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/dal-van-ohgren-marque-un-but-en-a-n-contre-jake-oettinger-6409337041112",
+          "highlightClip": 6409336662112,
+          "highlightClipFr": 6409337041112,
+          "discreteClip": 6409337253112,
+          "discreteClipFr": 6409336250112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "10:48",
+          "playerId": 8478420,
+          "name": {
+            "default": "M. Rantanen"
+          },
+          "firstName": {
+            "default": "Mikko"
+          },
+          "lastName": {
+            "default": "Rantanen"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8481581,
+              "name": {
+                "default": "T. Harley"
+              },
+              "assistsToDate": 14
+            },
+            {
+              "playerId": 8482740,
+              "name": {
+                "default": "W. Johnston"
+              },
+              "assistsToDate": 18
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8478420.png",
+          "teamAbbrev": "DAL",
+          "goalsToDate": 14,
+          "awayScore": 3,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/dal-van-rantanen-scores-goal-against-kevin-lankinen-6409337063112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/dal-van-rantanen-marque-un-but-contre-kevin-lankinen-6409338208112",
+          "highlightClip": 6409337063112,
+          "highlightClipFr": 6409338208112,
+          "discreteClip": 6409336071112,
+          "discreteClipFr": 6409337454112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "15:22",
+          "playerId": 8484829,
+          "name": {
+            "default": "J. Hryckowian"
+          },
+          "firstName": {
+            "default": "Justin"
+          },
+          "lastName": {
+            "default": "Hryckowian"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8480027,
+              "name": {
+                "default": "J. Robertson"
+              },
+              "assistsToDate": 22
+            },
+            {
+              "playerId": 8478420,
+              "name": {
+                "default": "M. Rantanen"
+              },
+              "assistsToDate": 22
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8484829.png",
+          "teamAbbrev": "DAL",
+          "goalsToDate": 3,
+          "awayScore": 4,
+          "homeScore": 1,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/dal-van-hryckowian-scores-ppg-against-kevin-lankinen-6409338717112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/dal-van-hryckowian-marque-un-but-en-a-n-contre-kevin-lankinen-6409337731112",
+          "highlightClip": 6409338717112,
+          "highlightClipFr": 6409337731112,
+          "discreteClip": 6409338424112,
+          "discreteClipFr": 6409337161112
         }
       ]
     }
@@ -8182,7 +8435,7 @@
           "sequenceNumber": 436
         }
       ],
-      "gameState": "FINAL",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 4,
@@ -8206,6 +8459,8 @@
       },
       "gameCenterLink": "/gamecenter/phi-vs-min/2026/12/05/2026020473",
       "threeMinRecap": "/video/phi-at-min-recap-6409335542112",
+      "threeMinRecapFr": "/fr/video/phi-vs-min-05-12-2026-resume-6409337021112",
+      "condensedGame": "/video/phi-at-min-condensed-game-6409336238112",
       "clock": {
         "timeRemaining": "00:00",
         "secondsRemaining": 0,
@@ -8415,8 +8670,8 @@
           "default": "Mammoth"
         },
         "abbrev": "UTA",
-        "score": 0,
-        "sog": 5,
+        "score": 1,
+        "sog": 15,
         "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
       },
       "homeTeam": {
@@ -8425,40 +8680,24 @@
           "default": "Kings"
         },
         "abbrev": "LAK",
-        "score": 3,
-        "sog": 16,
+        "score": 4,
+        "sog": 30,
         "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
       },
       "gameCenterLink": "/gamecenter/uta-vs-lak/2026/12/05/2026020474",
       "clock": {
-        "timeRemaining": "09:54",
-        "secondsRemaining": 594,
+        "timeRemaining": "02:38",
+        "secondsRemaining": 158,
         "running": false,
         "inIntermission": true
       },
       "neutralSite": false,
       "venueTimezone": "America/Los_Angeles",
-      "period": 1,
+      "period": 2,
       "periodDescriptor": {
-        "number": 1,
+        "number": 2,
         "periodType": "REG",
         "maxRegulationPeriods": 3
-      },
-      "situation": {
-        "homeTeam": {
-          "abbrev": "LAK",
-          "strength": 4
-        },
-        "awayTeam": {
-          "abbrev": "UTA",
-          "situationDescriptions": [
-            "PP"
-          ],
-          "strength": 5
-        },
-        "situationCode": "1541",
-        "timeRemaining": "01:09",
-        "secondsRemaining": 69
       },
       "goals": [
         {
@@ -8598,9 +8837,108 @@
           "awayScore": 0,
           "homeScore": 3,
           "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/uta-lak-lee-scores-goal-against-karel-vejmelka-6409335850112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/uta-lak-lee-marque-un-but-contre-karel-vejmelka-6409335543112",
           "highlightClip": 6409335850112,
           "highlightClipFr": 6409335543112,
+          "discreteClip": 6409337497112,
           "discreteClipFr": 6409336053112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "09:12",
+          "playerId": 8477960,
+          "name": {
+            "default": "A. Kempe"
+          },
+          "firstName": {
+            "default": "Adrian"
+          },
+          "lastName": {
+            "default": "Kempe"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8477942,
+              "name": {
+                "default": "K. Fiala"
+              },
+              "assistsToDate": 5
+            },
+            {
+              "playerId": 8478550,
+              "name": {
+                "default": "A. Panarin"
+              },
+              "assistsToDate": 17
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8477960.png",
+          "teamAbbrev": "LAK",
+          "goalsToDate": 8,
+          "awayScore": 0,
+          "homeScore": 4,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/uta-lak-kempe-scores-ppg-against-karel-vejmelka-6409337653112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/uta-lak-kempe-marque-un-but-en-a-n-contre-karel-vejmelka-6409338506112",
+          "highlightClip": 6409337653112,
+          "highlightClipFr": 6409338506112,
+          "discreteClip": 6409337646112,
+          "discreteClipFr": 6409337647112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "16:50",
+          "playerId": 8481708,
+          "name": {
+            "default": "Z. Jones"
+          },
+          "firstName": {
+            "default": "Zac"
+          },
+          "lastName": {
+            "default": "Jones"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8478831,
+              "name": {
+                "default": "K. Stenlund"
+              },
+              "assistsToDate": 8
+            },
+            {
+              "playerId": 8477346,
+              "name": {
+                "default": "M. Weegar"
+              },
+              "assistsToDate": 8
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8481708.png",
+          "teamAbbrev": "UTA",
+          "goalsToDate": 3,
+          "awayScore": 1,
+          "homeScore": 4,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/uta-lak-jones-scores-goal-against-anton-forsberg-6409338123112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/uta-lak-jones-marque-un-but-contre-anton-forsberg-6409336958112",
+          "highlightClip": 6409338123112,
+          "highlightClipFr": 6409336958112,
+          "discreteClip": 6409338819112,
+          "discreteClipFr": 6409338916112
         }
       ]
     },
@@ -8655,8 +8993,8 @@
           "default": "Stars"
         },
         "abbrev": "DAL",
-        "score": 2,
-        "sog": 14,
+        "score": 4,
+        "sog": 20,
         "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
       },
       "homeTeam": {
@@ -8665,24 +9003,40 @@
           "default": "Canucks"
         },
         "abbrev": "VAN",
-        "score": 0,
-        "sog": 3,
+        "score": 1,
+        "sog": 9,
         "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
       },
       "gameCenterLink": "/gamecenter/dal-vs-van/2026/12/05/2026020475",
       "clock": {
-        "timeRemaining": "04:52",
-        "secondsRemaining": 292,
-        "running": false,
-        "inIntermission": true
+        "timeRemaining": "18:45",
+        "secondsRemaining": 1125,
+        "running": true,
+        "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "America/Vancouver",
-      "period": 1,
+      "period": 3,
       "periodDescriptor": {
-        "number": 1,
+        "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
+      },
+      "situation": {
+        "homeTeam": {
+          "abbrev": "VAN",
+          "strength": 4
+        },
+        "awayTeam": {
+          "abbrev": "DAL",
+          "situationDescriptions": [
+            "PP"
+          ],
+          "strength": 5
+        },
+        "situationCode": "1541",
+        "timeRemaining": "01:26",
+        "secondsRemaining": 86
       },
       "goals": [
         {
@@ -8773,6 +9127,158 @@
           "highlightClipFr": 6409336044112,
           "discreteClip": 6409337107112,
           "discreteClipFr": 6409337004112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "01:57",
+          "playerId": 8483499,
+          "name": {
+            "default": "L. Ohgren",
+            "cs": "L. Öhgren",
+            "fi": "L. Öhgren",
+            "sk": "L. Öhgren",
+            "sv": "L. Öhgren"
+          },
+          "firstName": {
+            "default": "Liam"
+          },
+          "lastName": {
+            "default": "Ohgren",
+            "cs": "Öhgren",
+            "fi": "Öhgren",
+            "sk": "Öhgren",
+            "sv": "Öhgren"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482079,
+              "name": {
+                "default": "M. Rossi"
+              },
+              "assistsToDate": 6
+            },
+            {
+              "playerId": 8479425,
+              "name": {
+                "default": "F. Hronek"
+              },
+              "assistsToDate": 19
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483499.png",
+          "teamAbbrev": "VAN",
+          "goalsToDate": 9,
+          "awayScore": 2,
+          "homeScore": 1,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/dal-van-ohgren-scores-ppg-against-jake-oettinger-6409336662112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/dal-van-ohgren-marque-un-but-en-a-n-contre-jake-oettinger-6409337041112",
+          "highlightClip": 6409336662112,
+          "highlightClipFr": 6409337041112,
+          "discreteClip": 6409337253112,
+          "discreteClipFr": 6409336250112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "10:48",
+          "playerId": 8478420,
+          "name": {
+            "default": "M. Rantanen"
+          },
+          "firstName": {
+            "default": "Mikko"
+          },
+          "lastName": {
+            "default": "Rantanen"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8481581,
+              "name": {
+                "default": "T. Harley"
+              },
+              "assistsToDate": 14
+            },
+            {
+              "playerId": 8482740,
+              "name": {
+                "default": "W. Johnston"
+              },
+              "assistsToDate": 18
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8478420.png",
+          "teamAbbrev": "DAL",
+          "goalsToDate": 14,
+          "awayScore": 3,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/dal-van-rantanen-scores-goal-against-kevin-lankinen-6409337063112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/dal-van-rantanen-marque-un-but-contre-kevin-lankinen-6409338208112",
+          "highlightClip": 6409337063112,
+          "highlightClipFr": 6409338208112,
+          "discreteClip": 6409336071112,
+          "discreteClipFr": 6409337454112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "15:22",
+          "playerId": 8484829,
+          "name": {
+            "default": "J. Hryckowian"
+          },
+          "firstName": {
+            "default": "Justin"
+          },
+          "lastName": {
+            "default": "Hryckowian"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8480027,
+              "name": {
+                "default": "J. Robertson"
+              },
+              "assistsToDate": 22
+            },
+            {
+              "playerId": 8478420,
+              "name": {
+                "default": "M. Rantanen"
+              },
+              "assistsToDate": 22
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8484829.png",
+          "teamAbbrev": "DAL",
+          "goalsToDate": 3,
+          "awayScore": 4,
+          "homeScore": 1,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/dal-van-hryckowian-scores-ppg-against-kevin-lankinen-6409338717112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/dal-van-hryckowian-marque-un-but-en-a-n-contre-kevin-lankinen-6409337731112",
+          "highlightClip": 6409338717112,
+          "highlightClipFr": 6409337731112,
+          "discreteClip": 6409338424112,
+          "discreteClipFr": 6409337161112
         }
       ]
     }
@@ -11729,6 +12235,20 @@
   ],
   "news": [
     {
+      "headline": "Rangers sign Vladimir Tarasenko to bolster injury-depleted lineup",
+      "description": "The injury-ravaged New York Rangers signed veteran forward and two-time Stanley Cup champion Vladimir Tarasenko on Saturday.",
+      "published": "2026-12-06T04:29:47Z",
+      "url": "https://www.espn.com/nhl/story/_/id/50699606/rangers-sign-tarasenko-bolster-injury-depleted-lineup",
+      "source": "ESPN"
+    },
+    {
+      "headline": "Toronto Maple Leafs rookie Gavin McKenna misses 1st game with upper-body injury",
+      "description": "Toronto Maple Leafs rookie forward Gavin McKenna, 18, this year's No. 1 pick, missed a game for the first time this season Saturday night, as his club dropped a 4-3 decision to the Carolina Hurricanes at Lenovo Center.",
+      "published": "2026-12-06T04:19:58Z",
+      "url": "https://www.espn.com/nhl/story/_/id/50699525/gavin-mckenna-misses-first-nhl-game-maple-leafs-fall",
+      "source": "ESPN"
+    },
+    {
       "headline": "Philadelphia Flyers vs. Minnesota Wild: Game Highlights",
       "description": "Philadelphia Flyers vs. Minnesota Wild: Game Highlights",
       "published": "2026-12-06T03:46:24Z",
@@ -11754,20 +12274,6 @@
       "description": "— Shayne Gostisbehere scored a power-play goal 1:49 into overtime to lift the Carolina Hurricanes past the Toronto Maple Leafs 4-3 on Saturday night.",
       "published": "2026-12-06T03:27:33Z",
       "url": "http://www.espn.com/nhl/recap?gameId=401892866",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Senators top Lightning 4-0 as Linus Ullmark posts his first shutout of the season",
-      "description": "— Linus Ullmark made 27 saves for his first shutout of the season as the Ottawa Senators beat the Tampa Bay Lightning 4-0 on Saturday night.",
-      "published": "2026-12-06T03:16:32Z",
-      "url": "http://www.espn.com/nhl/recap?gameId=401892864",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Toronto Maple Leafs vs. Carolina Hurricanes: Game Highlights",
-      "description": "Toronto Maple Leafs vs. Carolina Hurricanes: Game Highlights",
-      "published": "2026-12-06T03:07:06Z",
-      "url": "https://www.espn.com/video/clip/_/id/50698994/game-highlights",
       "source": "ESPN"
     }
   ],
