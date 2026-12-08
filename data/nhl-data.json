@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:30:30.827925+00:00",
+  "updatedAt": "2026-12-08T03:44:43.076880+00:00",
   "season": "current",
   "sourceStatus": {
     "nhlStats": false,
@@ -294,7 +294,7 @@
           "sequenceNumber": 435
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 29,
@@ -302,8 +302,8 @@
           "default": "Blue Jackets"
         },
         "abbrev": "CBJ",
-        "score": 2,
-        "sog": 18,
+        "score": 3,
+        "sog": 21,
         "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
       },
       "homeTeam": {
@@ -312,24 +312,31 @@
           "default": "Lightning"
         },
         "abbrev": "TBL",
-        "score": 1,
-        "sog": 26,
+        "score": 2,
+        "sog": 37,
         "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
       },
       "gameCenterLink": "/gamecenter/cbj-vs-tbl/2026/12/07/2026020483",
+      "threeMinRecap": "/video/cbj-at-tbl-recap-6409409510112",
+      "threeMinRecapFr": "/fr/video/cbj-vs-tbl-07-12-2026-resume-6409407567112",
+      "condensedGame": "/video/cbj-at-tbl-condensed-game-6409407668112",
+      "condensedGameFr": "/fr/video/match-condense-blue-jackets-lightning-07-12-2026-6409408547112",
       "clock": {
-        "timeRemaining": "07:10",
-        "secondsRemaining": 430,
-        "running": true,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
+        "running": false,
         "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "US/Eastern",
-      "period": 3,
+      "period": 5,
       "periodDescriptor": {
-        "number": 3,
-        "periodType": "REG",
+        "number": 5,
+        "periodType": "SO",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "SO"
       },
       "goals": [
         {
@@ -455,6 +462,99 @@
           "goalsToDate": 6,
           "awayScore": 2,
           "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/cbj-tbl-mikheyev-scores-goal-against-jet-greaves-6409407296112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cbj-tbl-mikheyev-marque-un-but-contre-jet-greaves-6409407133112",
+          "highlightClip": 6409407296112,
+          "highlightClipFr": 6409407133112,
+          "discreteClip": 6409407699112,
+          "discreteClipFr": 6409406524112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "12:59",
+          "playerId": 8481624,
+          "name": {
+            "default": "I. Mikheyev",
+            "cs": "I. Michejev",
+            "fi": "I. Mihejev",
+            "sk": "I. Michejev"
+          },
+          "firstName": {
+            "default": "Ilya",
+            "cs": "Ilja",
+            "fi": "Ilja",
+            "sk": "Iľja"
+          },
+          "lastName": {
+            "default": "Mikheyev",
+            "cs": "Michejev",
+            "fi": "Mihejev",
+            "sk": "Michejev"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8480426,
+              "name": {
+                "default": "C. D'Astous"
+              },
+              "assistsToDate": 11
+            },
+            {
+              "playerId": 8476883,
+              "name": {
+                "default": "A. Vasilevskiy",
+                "cs": "A. Vasilevskij",
+                "fi": "A. Vasilevski",
+                "sk": "A. Vasilevskij"
+              },
+              "assistsToDate": 1
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481624.png",
+          "teamAbbrev": "TBL",
+          "goalsToDate": 7,
+          "goalInGame": 2,
+          "awayScore": 2,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/cbj-tbl-mikheyev-scores-goal-against-jet-greaves-6409407027112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cbj-tbl-mikheyev-marque-un-but-contre-jet-greaves-6409406060112",
+          "highlightClip": 6409407027112,
+          "highlightClipFr": 6409406060112,
+          "discreteClip": 6409407231112,
+          "discreteClipFr": 6409406754112
+        },
+        {
+          "period": 5,
+          "periodDescriptor": {
+            "number": 5,
+            "periodType": "SO",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "00:00",
+          "playerId": 8482660,
+          "name": {
+            "default": "K. Johnson"
+          },
+          "firstName": {
+            "default": "Kent"
+          },
+          "lastName": {
+            "default": "Johnson"
+          },
+          "goalModifier": "none",
+          "assists": [],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482660.png",
+          "teamAbbrev": "CBJ",
+          "awayScore": 3,
+          "homeScore": 2,
           "strength": "ev"
         }
       ]
@@ -497,7 +597,7 @@
           "sequenceNumber": 430
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 1,
@@ -505,8 +605,8 @@
           "default": "Devils"
         },
         "abbrev": "NJD",
-        "score": 8,
-        "sog": 34,
+        "score": 9,
+        "sog": 40,
         "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
       },
       "homeTeam": {
@@ -516,13 +616,16 @@
         },
         "abbrev": "NYR",
         "score": 2,
-        "sog": 19,
+        "sog": 23,
         "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
       },
       "gameCenterLink": "/gamecenter/njd-vs-nyr/2026/12/07/2026020484",
+      "threeMinRecap": "/video/njd-at-nyr-recap-6409408128112",
+      "threeMinRecapFr": "/fr/video/njd-vs-nyr-07-12-2026-resume-6409407928112",
+      "condensedGame": "/video/njd-at-nyr-condensed-game-6409408703112",
       "clock": {
-        "timeRemaining": "08:51",
-        "secondsRemaining": 531,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
         "running": false,
         "inIntermission": false
       },
@@ -533,6 +636,9 @@
         "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "REG"
       },
       "goals": [
         {
@@ -817,9 +923,9 @@
           "homeScore": 1,
           "strength": "pp",
           "highlightClipSharingUrl": "https://nhl.com/video/njd-nyr-brown-scores-ppg-against-joonas-korpisalo-6409404435112",
-          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-nyr-brown-marque-un-but-en-a-n-contre-joonas-korpisalo-6409405506112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-nyr-brown-marque-un-but-en-a-n-contre-joonas-korpisalo-6409406541112",
           "highlightClip": 6409404435112,
-          "highlightClipFr": 6409405506112,
+          "highlightClipFr": 6409406541112,
           "discreteClip": 6409405984112,
           "discreteClipFr": 6409404819112
         },
@@ -1015,6 +1121,48 @@
           "highlightClipFr": 6409406926112,
           "discreteClip": 6409406615112,
           "discreteClipFr": 6409406044112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "11:36",
+          "playerId": 8482684,
+          "name": {
+            "default": "L. Hughes"
+          },
+          "firstName": {
+            "default": "Luke"
+          },
+          "lastName": {
+            "default": "Hughes"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482146,
+              "name": {
+                "default": "L. Evangelista"
+              },
+              "assistsToDate": 15
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8482684.png",
+          "teamAbbrev": "NJD",
+          "goalsToDate": 11,
+          "goalInGame": 2,
+          "awayScore": 9,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/njd-nyr-hughes-scores-goal-against-dylan-garand-6409407815112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-nyr-hughes-marque-un-but-contre-dylan-garand-6409408015112",
+          "highlightClip": 6409407815112,
+          "highlightClipFr": 6409408015112,
+          "discreteClip": 6409407238112,
+          "discreteClipFr": 6409406539112
         }
       ]
     },
@@ -1068,8 +1216,8 @@
           "default": "Capitals"
         },
         "abbrev": "WSH",
-        "score": 0,
-        "sog": 3,
+        "score": 2,
+        "sog": 15,
         "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
       },
       "homeTeam": {
@@ -1079,117 +1227,122 @@
         },
         "abbrev": "VAN",
         "score": 0,
-        "sog": 1,
+        "sog": 13,
         "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
       },
       "gameCenterLink": "/gamecenter/wsh-vs-van/2026/12/07/2026020485",
       "clock": {
-        "timeRemaining": "09:08",
-        "secondsRemaining": 548,
-        "running": true,
-        "inIntermission": false
+        "timeRemaining": "16:48",
+        "secondsRemaining": 1008,
+        "running": false,
+        "inIntermission": true
       },
       "neutralSite": false,
       "venueTimezone": "America/Vancouver",
-      "period": 1,
+      "period": 2,
       "periodDescriptor": {
-        "number": 1,
+        "number": 2,
         "periodType": "REG",
         "maxRegulationPeriods": 3
       },
-      "teamLeaders": [
+      "goals": [
         {
-          "id": 8477949,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "03:57",
+          "playerId": 8484186,
+          "name": {
+            "default": "R. Leonard"
+          },
           "firstName": {
-            "default": "Alex"
+            "default": "Ryan"
           },
           "lastName": {
-            "default": "Tuch"
+            "default": "Leonard"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8477949.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8484873,
+              "name": {
+                "default": "C. Hutson"
+              },
+              "assistsToDate": 17
+            },
+            {
+              "playerId": 8477949,
+              "name": {
+                "default": "A. Tuch"
+              },
+              "assistsToDate": 8
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484186.png",
           "teamAbbrev": "WSH",
-          "sweaterNumber": 89,
-          "position": "R",
-          "category": "goals",
-          "value": 16
+          "goalsToDate": 12,
+          "awayScore": 1,
+          "homeScore": 0,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/wsh-van-leonard-scores-ppg-against-leevi-merilainen-6409407960112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wsh-van-leonard-marque-un-but-en-a-n-contre-leevi-merilainen-6409408534112",
+          "highlightClip": 6409407960112,
+          "highlightClipFr": 6409408534112,
+          "discreteClip": 6409408157112,
+          "discreteClipFr": 6409407464112
         },
         {
-          "id": 8483476,
-          "firstName": {
-            "default": "Jonathan"
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
           },
-          "lastName": {
-            "default": "Lekkerimäki"
+          "timeInPeriod": "10:37",
+          "playerId": 8484873,
+          "name": {
+            "default": "C. Hutson"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483476.png",
-          "teamAbbrev": "VAN",
-          "sweaterNumber": 88,
-          "position": "R",
-          "category": "goals",
-          "value": 10
-        },
-        {
-          "id": 8484873,
           "firstName": {
             "default": "Cole"
           },
           "lastName": {
             "default": "Hutson"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484873.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8484999,
+              "name": {
+                "default": "I. Protas"
+              },
+              "assistsToDate": 11
+            },
+            {
+              "playerId": 8484186,
+              "name": {
+                "default": "R. Leonard"
+              },
+              "assistsToDate": 15
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484873.png",
           "teamAbbrev": "WSH",
-          "sweaterNumber": 44,
-          "position": "D",
-          "category": "assists",
-          "value": 16
-        },
-        {
-          "id": 8478444,
-          "firstName": {
-            "default": "Brock"
-          },
-          "lastName": {
-            "default": "Boeser"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8478444.png",
-          "teamAbbrev": "VAN",
-          "sweaterNumber": 6,
-          "position": "R",
-          "category": "assists",
-          "value": 22
-        },
-        {
-          "id": 8480313,
-          "firstName": {
-            "default": "Logan"
-          },
-          "lastName": {
-            "default": "Thompson"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8480313.png",
-          "teamAbbrev": "WSH",
-          "sweaterNumber": 48,
-          "position": "G",
-          "category": "wins",
-          "value": 10
-        },
-        {
-          "id": 8482447,
-          "firstName": {
-            "default": "Leevi"
-          },
-          "lastName": {
-            "default": "Meriläinen"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8482447.png",
-          "teamAbbrev": "VAN",
-          "sweaterNumber": 31,
-          "position": "G",
-          "category": "wins",
-          "value": 4
+          "goalsToDate": 11,
+          "awayScore": 2,
+          "homeScore": 0,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/wsh-van-hutson-scores-ppg-against-leevi-merilainen-6409409640112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wsh-van-hutson-marque-un-but-en-a-n-contre-leevi-merilainen-6409409521112",
+          "highlightClip": 6409409640112,
+          "highlightClipFr": 6409409521112,
+          "discreteClip": 6409407681112,
+          "discreteClipFr": 6409408936112
         }
-      ],
-      "goals": []
+      ]
     }
   ],
   "scores": [
@@ -1477,7 +1630,7 @@
           "sequenceNumber": 435
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 29,
@@ -1485,8 +1638,8 @@
           "default": "Blue Jackets"
         },
         "abbrev": "CBJ",
-        "score": 2,
-        "sog": 18,
+        "score": 3,
+        "sog": 21,
         "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
       },
       "homeTeam": {
@@ -1495,24 +1648,31 @@
           "default": "Lightning"
         },
         "abbrev": "TBL",
-        "score": 1,
-        "sog": 26,
+        "score": 2,
+        "sog": 37,
         "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
       },
       "gameCenterLink": "/gamecenter/cbj-vs-tbl/2026/12/07/2026020483",
+      "threeMinRecap": "/video/cbj-at-tbl-recap-6409409510112",
+      "threeMinRecapFr": "/fr/video/cbj-vs-tbl-07-12-2026-resume-6409407567112",
+      "condensedGame": "/video/cbj-at-tbl-condensed-game-6409407668112",
+      "condensedGameFr": "/fr/video/match-condense-blue-jackets-lightning-07-12-2026-6409408547112",
       "clock": {
-        "timeRemaining": "07:10",
-        "secondsRemaining": 430,
-        "running": true,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
+        "running": false,
         "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "US/Eastern",
-      "period": 3,
+      "period": 5,
       "periodDescriptor": {
-        "number": 3,
-        "periodType": "REG",
+        "number": 5,
+        "periodType": "SO",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "SO"
       },
       "goals": [
         {
@@ -1638,6 +1798,99 @@
           "goalsToDate": 6,
           "awayScore": 2,
           "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/cbj-tbl-mikheyev-scores-goal-against-jet-greaves-6409407296112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cbj-tbl-mikheyev-marque-un-but-contre-jet-greaves-6409407133112",
+          "highlightClip": 6409407296112,
+          "highlightClipFr": 6409407133112,
+          "discreteClip": 6409407699112,
+          "discreteClipFr": 6409406524112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "12:59",
+          "playerId": 8481624,
+          "name": {
+            "default": "I. Mikheyev",
+            "cs": "I. Michejev",
+            "fi": "I. Mihejev",
+            "sk": "I. Michejev"
+          },
+          "firstName": {
+            "default": "Ilya",
+            "cs": "Ilja",
+            "fi": "Ilja",
+            "sk": "Iľja"
+          },
+          "lastName": {
+            "default": "Mikheyev",
+            "cs": "Michejev",
+            "fi": "Mihejev",
+            "sk": "Michejev"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8480426,
+              "name": {
+                "default": "C. D'Astous"
+              },
+              "assistsToDate": 11
+            },
+            {
+              "playerId": 8476883,
+              "name": {
+                "default": "A. Vasilevskiy",
+                "cs": "A. Vasilevskij",
+                "fi": "A. Vasilevski",
+                "sk": "A. Vasilevskij"
+              },
+              "assistsToDate": 1
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481624.png",
+          "teamAbbrev": "TBL",
+          "goalsToDate": 7,
+          "goalInGame": 2,
+          "awayScore": 2,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/cbj-tbl-mikheyev-scores-goal-against-jet-greaves-6409407027112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cbj-tbl-mikheyev-marque-un-but-contre-jet-greaves-6409406060112",
+          "highlightClip": 6409407027112,
+          "highlightClipFr": 6409406060112,
+          "discreteClip": 6409407231112,
+          "discreteClipFr": 6409406754112
+        },
+        {
+          "period": 5,
+          "periodDescriptor": {
+            "number": 5,
+            "periodType": "SO",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "00:00",
+          "playerId": 8482660,
+          "name": {
+            "default": "K. Johnson"
+          },
+          "firstName": {
+            "default": "Kent"
+          },
+          "lastName": {
+            "default": "Johnson"
+          },
+          "goalModifier": "none",
+          "assists": [],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482660.png",
+          "teamAbbrev": "CBJ",
+          "awayScore": 3,
+          "homeScore": 2,
           "strength": "ev"
         }
       ]
@@ -1680,7 +1933,7 @@
           "sequenceNumber": 430
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 1,
@@ -1688,8 +1941,8 @@
           "default": "Devils"
         },
         "abbrev": "NJD",
-        "score": 8,
-        "sog": 34,
+        "score": 9,
+        "sog": 40,
         "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
       },
       "homeTeam": {
@@ -1699,13 +1952,16 @@
         },
         "abbrev": "NYR",
         "score": 2,
-        "sog": 19,
+        "sog": 23,
         "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
       },
       "gameCenterLink": "/gamecenter/njd-vs-nyr/2026/12/07/2026020484",
+      "threeMinRecap": "/video/njd-at-nyr-recap-6409408128112",
+      "threeMinRecapFr": "/fr/video/njd-vs-nyr-07-12-2026-resume-6409407928112",
+      "condensedGame": "/video/njd-at-nyr-condensed-game-6409408703112",
       "clock": {
-        "timeRemaining": "08:51",
-        "secondsRemaining": 531,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
         "running": false,
         "inIntermission": false
       },
@@ -1716,6 +1972,9 @@
         "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "REG"
       },
       "goals": [
         {
@@ -2000,9 +2259,9 @@
           "homeScore": 1,
           "strength": "pp",
           "highlightClipSharingUrl": "https://nhl.com/video/njd-nyr-brown-scores-ppg-against-joonas-korpisalo-6409404435112",
-          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-nyr-brown-marque-un-but-en-a-n-contre-joonas-korpisalo-6409405506112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-nyr-brown-marque-un-but-en-a-n-contre-joonas-korpisalo-6409406541112",
           "highlightClip": 6409404435112,
-          "highlightClipFr": 6409405506112,
+          "highlightClipFr": 6409406541112,
           "discreteClip": 6409405984112,
           "discreteClipFr": 6409404819112
         },
@@ -2198,6 +2457,48 @@
           "highlightClipFr": 6409406926112,
           "discreteClip": 6409406615112,
           "discreteClipFr": 6409406044112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "11:36",
+          "playerId": 8482684,
+          "name": {
+            "default": "L. Hughes"
+          },
+          "firstName": {
+            "default": "Luke"
+          },
+          "lastName": {
+            "default": "Hughes"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482146,
+              "name": {
+                "default": "L. Evangelista"
+              },
+              "assistsToDate": 15
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8482684.png",
+          "teamAbbrev": "NJD",
+          "goalsToDate": 11,
+          "goalInGame": 2,
+          "awayScore": 9,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/njd-nyr-hughes-scores-goal-against-dylan-garand-6409407815112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/njd-nyr-hughes-marque-un-but-contre-dylan-garand-6409408015112",
+          "highlightClip": 6409407815112,
+          "highlightClipFr": 6409408015112,
+          "discreteClip": 6409407238112,
+          "discreteClipFr": 6409406539112
         }
       ]
     },
@@ -2251,8 +2552,8 @@
           "default": "Capitals"
         },
         "abbrev": "WSH",
-        "score": 0,
-        "sog": 3,
+        "score": 2,
+        "sog": 15,
         "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
       },
       "homeTeam": {
@@ -2262,117 +2563,122 @@
         },
         "abbrev": "VAN",
         "score": 0,
-        "sog": 1,
+        "sog": 13,
         "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
       },
       "gameCenterLink": "/gamecenter/wsh-vs-van/2026/12/07/2026020485",
       "clock": {
-        "timeRemaining": "09:08",
-        "secondsRemaining": 548,
-        "running": true,
-        "inIntermission": false
+        "timeRemaining": "16:48",
+        "secondsRemaining": 1008,
+        "running": false,
+        "inIntermission": true
       },
       "neutralSite": false,
       "venueTimezone": "America/Vancouver",
-      "period": 1,
+      "period": 2,
       "periodDescriptor": {
-        "number": 1,
+        "number": 2,
         "periodType": "REG",
         "maxRegulationPeriods": 3
       },
-      "teamLeaders": [
+      "goals": [
         {
-          "id": 8477949,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "03:57",
+          "playerId": 8484186,
+          "name": {
+            "default": "R. Leonard"
+          },
           "firstName": {
-            "default": "Alex"
+            "default": "Ryan"
           },
           "lastName": {
-            "default": "Tuch"
+            "default": "Leonard"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8477949.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8484873,
+              "name": {
+                "default": "C. Hutson"
+              },
+              "assistsToDate": 17
+            },
+            {
+              "playerId": 8477949,
+              "name": {
+                "default": "A. Tuch"
+              },
+              "assistsToDate": 8
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484186.png",
           "teamAbbrev": "WSH",
-          "sweaterNumber": 89,
-          "position": "R",
-          "category": "goals",
-          "value": 16
+          "goalsToDate": 12,
+          "awayScore": 1,
+          "homeScore": 0,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/wsh-van-leonard-scores-ppg-against-leevi-merilainen-6409407960112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wsh-van-leonard-marque-un-but-en-a-n-contre-leevi-merilainen-6409408534112",
+          "highlightClip": 6409407960112,
+          "highlightClipFr": 6409408534112,
+          "discreteClip": 6409408157112,
+          "discreteClipFr": 6409407464112
         },
         {
-          "id": 8483476,
-          "firstName": {
-            "default": "Jonathan"
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
           },
-          "lastName": {
-            "default": "Lekkerimäki"
+          "timeInPeriod": "10:37",
+          "playerId": 8484873,
+          "name": {
+            "default": "C. Hutson"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483476.png",
-          "teamAbbrev": "VAN",
-          "sweaterNumber": 88,
-          "position": "R",
-          "category": "goals",
-          "value": 10
-        },
-        {
-          "id": 8484873,
           "firstName": {
             "default": "Cole"
           },
           "lastName": {
             "default": "Hutson"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484873.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8484999,
+              "name": {
+                "default": "I. Protas"
+              },
+              "assistsToDate": 11
+            },
+            {
+              "playerId": 8484186,
+              "name": {
+                "default": "R. Leonard"
+              },
+              "assistsToDate": 15
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484873.png",
           "teamAbbrev": "WSH",
-          "sweaterNumber": 44,
-          "position": "D",
-          "category": "assists",
-          "value": 16
-        },
-        {
-          "id": 8478444,
-          "firstName": {
-            "default": "Brock"
-          },
-          "lastName": {
-            "default": "Boeser"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8478444.png",
-          "teamAbbrev": "VAN",
-          "sweaterNumber": 6,
-          "position": "R",
-          "category": "assists",
-          "value": 22
-        },
-        {
-          "id": 8480313,
-          "firstName": {
-            "default": "Logan"
-          },
-          "lastName": {
-            "default": "Thompson"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8480313.png",
-          "teamAbbrev": "WSH",
-          "sweaterNumber": 48,
-          "position": "G",
-          "category": "wins",
-          "value": 10
-        },
-        {
-          "id": 8482447,
-          "firstName": {
-            "default": "Leevi"
-          },
-          "lastName": {
-            "default": "Meriläinen"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8482447.png",
-          "teamAbbrev": "VAN",
-          "sweaterNumber": 31,
-          "position": "G",
-          "category": "wins",
-          "value": 4
+          "goalsToDate": 11,
+          "awayScore": 2,
+          "homeScore": 0,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/wsh-van-hutson-scores-ppg-against-leevi-merilainen-6409409640112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/wsh-van-hutson-marque-un-but-en-a-n-contre-leevi-merilainen-6409409521112",
+          "highlightClip": 6409409640112,
+          "highlightClipFr": 6409409521112,
+          "discreteClip": 6409407681112,
+          "discreteClipFr": 6409408936112
         }
-      ],
-      "goals": []
+      ]
     }
   ],
   "standings": [
@@ -2562,6 +2868,98 @@
       "wins": 22
     },
     {
+      "conferenceAbbrev": "E",
+      "conferenceHomeSequence": 1,
+      "conferenceL10Sequence": 2,
+      "conferenceName": "Eastern",
+      "conferenceRoadSequence": 6,
+      "conferenceSequence": 2,
+      "date": "2026-12-07",
+      "divisionAbbrev": "M",
+      "divisionHomeSequence": 1,
+      "divisionL10Sequence": 2,
+      "divisionName": "Metropolitan",
+      "divisionRoadSequence": 2,
+      "divisionSequence": 2,
+      "gameTypeId": 2,
+      "gamesPlayed": 31,
+      "goalDifferential": 37,
+      "goalDifferentialPctg": 1.193548,
+      "goalAgainst": 90,
+      "goalFor": 127,
+      "goalsForPctg": 4.096774,
+      "homeGamesPlayed": 16,
+      "homeGoalDifferential": 22,
+      "homeGoalsAgainst": 38,
+      "homeGoalsFor": 60,
+      "homeLosses": 3,
+      "homeOtLosses": 0,
+      "homePoints": 26,
+      "homeRegulationPlusOtWins": 12,
+      "homeRegulationWins": 10,
+      "homeTies": 0,
+      "homeWins": 13,
+      "l10GamesPlayed": 10,
+      "l10GoalDifferential": 18,
+      "l10GoalsAgainst": 29,
+      "l10GoalsFor": 47,
+      "l10Losses": 2,
+      "l10OtLosses": 0,
+      "l10Points": 16,
+      "l10RegulationPlusOtWins": 7,
+      "l10RegulationWins": 7,
+      "l10Ties": 0,
+      "l10Wins": 8,
+      "leagueHomeSequence": 1,
+      "leagueL10Sequence": 3,
+      "leagueRoadSequence": 9,
+      "leagueSequence": 3,
+      "losses": 8,
+      "otLosses": 0,
+      "placeName": {
+        "default": "New Jersey"
+      },
+      "pointPctg": 0.741935,
+      "points": 46,
+      "regulationPlusOtWinPctg": 0.677419,
+      "regulationPlusOtWins": 21,
+      "regulationWinPctg": 0.548387,
+      "regulationWins": 17,
+      "roadGamesPlayed": 15,
+      "roadGoalDifferential": 15,
+      "roadGoalsAgainst": 52,
+      "roadGoalsFor": 67,
+      "roadLosses": 5,
+      "roadOtLosses": 0,
+      "roadPoints": 20,
+      "roadRegulationPlusOtWins": 9,
+      "roadRegulationWins": 7,
+      "roadTies": 0,
+      "roadWins": 10,
+      "seasonId": 20262027,
+      "shootoutLosses": 0,
+      "shootoutWins": 2,
+      "streakCode": "W",
+      "streakCount": 8,
+      "teamName": {
+        "default": "New Jersey Devils",
+        "fr": "Devils du New Jersey"
+      },
+      "teamCommonName": {
+        "default": "Devils"
+      },
+      "teamAbbrev": {
+        "default": "NJD"
+      },
+      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/NJD_dark.svg",
+      "ties": 0,
+      "waiversSequence": 30,
+      "wildcardSequence": 0,
+      "winPctg": 0.741935,
+      "wins": 23
+    },
+    {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 5,
       "conferenceL10Sequence": 10,
@@ -2605,9 +3003,9 @@
       "l10Ties": 0,
       "l10Wins": 5,
       "leagueHomeSequence": 11,
-      "leagueL10Sequence": 17,
+      "leagueL10Sequence": 16,
       "leagueRoadSequence": 2,
-      "leagueSequence": 3,
+      "leagueSequence": 4,
       "losses": 7,
       "otLosses": 4,
       "placeName": {
@@ -2652,98 +3050,6 @@
       "wildcardSequence": 0,
       "winPctg": 0.65625,
       "wins": 21
-    },
-    {
-      "conferenceAbbrev": "E",
-      "conferenceHomeSequence": 1,
-      "conferenceL10Sequence": 2,
-      "conferenceName": "Eastern",
-      "conferenceRoadSequence": 7,
-      "conferenceSequence": 2,
-      "date": "2026-12-07",
-      "divisionAbbrev": "M",
-      "divisionHomeSequence": 1,
-      "divisionL10Sequence": 2,
-      "divisionName": "Metropolitan",
-      "divisionRoadSequence": 3,
-      "divisionSequence": 2,
-      "gameTypeId": 2,
-      "gamesPlayed": 30,
-      "goalDifferential": 30,
-      "goalDifferentialPctg": 1.0,
-      "goalAgainst": 88,
-      "goalFor": 118,
-      "goalsForPctg": 3.933333,
-      "homeGamesPlayed": 16,
-      "homeGoalDifferential": 22,
-      "homeGoalsAgainst": 38,
-      "homeGoalsFor": 60,
-      "homeLosses": 3,
-      "homeOtLosses": 0,
-      "homePoints": 26,
-      "homeRegulationPlusOtWins": 12,
-      "homeRegulationWins": 10,
-      "homeTies": 0,
-      "homeWins": 13,
-      "l10GamesPlayed": 10,
-      "l10GoalDifferential": 14,
-      "l10GoalsAgainst": 31,
-      "l10GoalsFor": 45,
-      "l10Losses": 2,
-      "l10OtLosses": 0,
-      "l10Points": 16,
-      "l10RegulationPlusOtWins": 7,
-      "l10RegulationWins": 7,
-      "l10Ties": 0,
-      "l10Wins": 8,
-      "leagueHomeSequence": 1,
-      "leagueL10Sequence": 3,
-      "leagueRoadSequence": 12,
-      "leagueSequence": 4,
-      "losses": 8,
-      "otLosses": 0,
-      "placeName": {
-        "default": "New Jersey"
-      },
-      "pointPctg": 0.733333,
-      "points": 44,
-      "regulationPlusOtWinPctg": 0.666667,
-      "regulationPlusOtWins": 20,
-      "regulationWinPctg": 0.533333,
-      "regulationWins": 16,
-      "roadGamesPlayed": 14,
-      "roadGoalDifferential": 8,
-      "roadGoalsAgainst": 50,
-      "roadGoalsFor": 58,
-      "roadLosses": 5,
-      "roadOtLosses": 0,
-      "roadPoints": 18,
-      "roadRegulationPlusOtWins": 8,
-      "roadRegulationWins": 6,
-      "roadTies": 0,
-      "roadWins": 9,
-      "seasonId": 20262027,
-      "shootoutLosses": 0,
-      "shootoutWins": 2,
-      "streakCode": "W",
-      "streakCount": 7,
-      "teamName": {
-        "default": "New Jersey Devils",
-        "fr": "Devils du New Jersey"
-      },
-      "teamCommonName": {
-        "default": "Devils"
-      },
-      "teamAbbrev": {
-        "default": "NJD"
-      },
-      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/NJD_dark.svg",
-      "ties": 0,
-      "waiversSequence": 30,
-      "wildcardSequence": 0,
-      "winPctg": 0.733333,
-      "wins": 22
     },
     {
       "conferenceAbbrev": "W",
@@ -2974,8 +3280,8 @@
       "l10Ties": 0,
       "l10Wins": 5,
       "leagueHomeSequence": 4,
-      "leagueL10Sequence": 10,
-      "leagueRoadSequence": 9,
+      "leagueL10Sequence": 11,
+      "leagueRoadSequence": 10,
       "leagueSequence": 7,
       "losses": 7,
       "otLosses": 6,
@@ -3067,7 +3373,7 @@
       "l10Wins": 7,
       "leagueHomeSequence": 10,
       "leagueL10Sequence": 7,
-      "leagueRoadSequence": 11,
+      "leagueRoadSequence": 12,
       "leagueSequence": 8,
       "losses": 9,
       "otLosses": 2,
@@ -3116,18 +3422,110 @@
     },
     {
       "conferenceAbbrev": "E",
+      "conferenceHomeSequence": 6,
+      "conferenceL10Sequence": 9,
+      "conferenceName": "Eastern",
+      "conferenceRoadSequence": 8,
+      "conferenceSequence": 4,
+      "date": "2026-12-07",
+      "divisionAbbrev": "A",
+      "divisionHomeSequence": 3,
+      "divisionL10Sequence": 4,
+      "divisionName": "Atlantic",
+      "divisionRoadSequence": 5,
+      "divisionSequence": 2,
+      "gameTypeId": 2,
+      "gamesPlayed": 29,
+      "goalDifferential": 7,
+      "goalDifferentialPctg": 0.241379,
+      "goalAgainst": 86,
+      "goalFor": 93,
+      "goalsForPctg": 3.206897,
+      "homeGamesPlayed": 15,
+      "homeGoalDifferential": 8,
+      "homeGoalsAgainst": 39,
+      "homeGoalsFor": 47,
+      "homeLosses": 4,
+      "homeOtLosses": 1,
+      "homePoints": 21,
+      "homeRegulationPlusOtWins": 10,
+      "homeRegulationWins": 9,
+      "homeTies": 0,
+      "homeWins": 10,
+      "l10GamesPlayed": 10,
+      "l10GoalDifferential": -10,
+      "l10GoalsAgainst": 29,
+      "l10GoalsFor": 19,
+      "l10Losses": 5,
+      "l10OtLosses": 1,
+      "l10Points": 9,
+      "l10RegulationPlusOtWins": 4,
+      "l10RegulationWins": 4,
+      "l10Ties": 0,
+      "l10Wins": 4,
+      "leagueHomeSequence": 9,
+      "leagueL10Sequence": 21,
+      "leagueRoadSequence": 17,
+      "leagueSequence": 9,
+      "losses": 9,
+      "otLosses": 3,
+      "placeName": {
+        "default": "Tampa Bay"
+      },
+      "pointPctg": 0.637931,
+      "points": 37,
+      "regulationPlusOtWinPctg": 0.586207,
+      "regulationPlusOtWins": 17,
+      "regulationWinPctg": 0.517241,
+      "regulationWins": 15,
+      "roadGamesPlayed": 14,
+      "roadGoalDifferential": -1,
+      "roadGoalsAgainst": 47,
+      "roadGoalsFor": 46,
+      "roadLosses": 5,
+      "roadOtLosses": 2,
+      "roadPoints": 16,
+      "roadRegulationPlusOtWins": 7,
+      "roadRegulationWins": 6,
+      "roadTies": 0,
+      "roadWins": 7,
+      "seasonId": 20262027,
+      "shootoutLosses": 2,
+      "shootoutWins": 0,
+      "streakCode": "OT",
+      "streakCount": 1,
+      "teamName": {
+        "default": "Tampa Bay Lightning",
+        "fr": "Lightning de Tampa Bay"
+      },
+      "teamCommonName": {
+        "default": "Lightning"
+      },
+      "teamAbbrev": {
+        "default": "TBL"
+      },
+      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/TBL_dark.svg",
+      "ties": 0,
+      "waiversSequence": 24,
+      "wildcardSequence": 0,
+      "winPctg": 0.586207,
+      "wins": 17
+    },
+    {
+      "conferenceAbbrev": "E",
       "conferenceHomeSequence": 10,
       "conferenceL10Sequence": 4,
       "conferenceName": "Eastern",
       "conferenceRoadSequence": 2,
-      "conferenceSequence": 4,
+      "conferenceSequence": 5,
       "date": "2026-12-07",
       "divisionAbbrev": "A",
       "divisionHomeSequence": 5,
       "divisionL10Sequence": 2,
       "divisionName": "Atlantic",
       "divisionRoadSequence": 1,
-      "divisionSequence": 2,
+      "divisionSequence": 3,
       "gameTypeId": 2,
       "gamesPlayed": 30,
       "goalDifferential": 9,
@@ -3160,7 +3558,7 @@
       "leagueHomeSequence": 23,
       "leagueL10Sequence": 9,
       "leagueRoadSequence": 4,
-      "leagueSequence": 9,
+      "leagueSequence": 10,
       "losses": 10,
       "otLosses": 3,
       "placeName": {
@@ -3251,9 +3649,9 @@
       "l10Ties": 0,
       "l10Wins": 4,
       "leagueHomeSequence": 13,
-      "leagueL10Sequence": 19,
+      "leagueL10Sequence": 17,
       "leagueRoadSequence": 13,
-      "leagueSequence": 10,
+      "leagueSequence": 11,
       "losses": 8,
       "otLosses": 7,
       "placeName": {
@@ -3301,102 +3699,10 @@
     },
     {
       "conferenceAbbrev": "E",
-      "conferenceHomeSequence": 6,
-      "conferenceL10Sequence": 8,
-      "conferenceName": "Eastern",
-      "conferenceRoadSequence": 8,
-      "conferenceSequence": 5,
-      "date": "2026-12-07",
-      "divisionAbbrev": "A",
-      "divisionHomeSequence": 3,
-      "divisionL10Sequence": 4,
-      "divisionName": "Atlantic",
-      "divisionRoadSequence": 5,
-      "divisionSequence": 3,
-      "gameTypeId": 2,
-      "gamesPlayed": 28,
-      "goalDifferential": 8,
-      "goalDifferentialPctg": 0.285714,
-      "goalAgainst": 83,
-      "goalFor": 91,
-      "goalsForPctg": 3.25,
-      "homeGamesPlayed": 14,
-      "homeGoalDifferential": 9,
-      "homeGoalsAgainst": 36,
-      "homeGoalsFor": 45,
-      "homeLosses": 4,
-      "homeOtLosses": 0,
-      "homePoints": 20,
-      "homeRegulationPlusOtWins": 10,
-      "homeRegulationWins": 9,
-      "homeTies": 0,
-      "homeWins": 10,
-      "l10GamesPlayed": 10,
-      "l10GoalDifferential": -7,
-      "l10GoalsAgainst": 27,
-      "l10GoalsFor": 20,
-      "l10Losses": 5,
-      "l10OtLosses": 0,
-      "l10Points": 10,
-      "l10RegulationPlusOtWins": 5,
-      "l10RegulationWins": 5,
-      "l10Ties": 0,
-      "l10Wins": 5,
-      "leagueHomeSequence": 9,
-      "leagueL10Sequence": 18,
-      "leagueRoadSequence": 17,
-      "leagueSequence": 11,
-      "losses": 9,
-      "otLosses": 2,
-      "placeName": {
-        "default": "Tampa Bay"
-      },
-      "pointPctg": 0.642857,
-      "points": 36,
-      "regulationPlusOtWinPctg": 0.607143,
-      "regulationPlusOtWins": 17,
-      "regulationWinPctg": 0.535714,
-      "regulationWins": 15,
-      "roadGamesPlayed": 14,
-      "roadGoalDifferential": -1,
-      "roadGoalsAgainst": 47,
-      "roadGoalsFor": 46,
-      "roadLosses": 5,
-      "roadOtLosses": 2,
-      "roadPoints": 16,
-      "roadRegulationPlusOtWins": 7,
-      "roadRegulationWins": 6,
-      "roadTies": 0,
-      "roadWins": 7,
-      "seasonId": 20262027,
-      "shootoutLosses": 1,
-      "shootoutWins": 0,
-      "streakCode": "L",
-      "streakCount": 1,
-      "teamName": {
-        "default": "Tampa Bay Lightning",
-        "fr": "Lightning de Tampa Bay"
-      },
-      "teamCommonName": {
-        "default": "Lightning"
-      },
-      "teamAbbrev": {
-        "default": "TBL"
-      },
-      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/TBL_dark.svg",
-      "ties": 0,
-      "waiversSequence": 24,
-      "wildcardSequence": 0,
-      "winPctg": 0.607143,
-      "wins": 17
-    },
-    {
-      "conferenceAbbrev": "E",
       "conferenceHomeSequence": 5,
       "conferenceL10Sequence": 13,
       "conferenceName": "Eastern",
-      "conferenceRoadSequence": 10,
+      "conferenceRoadSequence": 11,
       "conferenceSequence": 6,
       "date": "2026-12-07",
       "divisionAbbrev": "A",
@@ -3436,7 +3742,7 @@
       "l10Wins": 4,
       "leagueHomeSequence": 8,
       "leagueL10Sequence": 25,
-      "leagueRoadSequence": 21,
+      "leagueRoadSequence": 22,
       "leagueSequence": 12,
       "losses": 10,
       "otLosses": 1,
@@ -3711,7 +4017,7 @@
       "l10Ties": 0,
       "l10Wins": 6,
       "leagueHomeSequence": 14,
-      "leagueL10Sequence": 12,
+      "leagueL10Sequence": 13,
       "leagueRoadSequence": 15,
       "leagueSequence": 15,
       "losses": 13,
@@ -3754,7 +4060,7 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg",
       "ties": 0,
-      "waiversSequence": 16,
+      "waiversSequence": 17,
       "wildcardSequence": 3,
       "winPctg": 0.5,
       "wins": 16
@@ -3762,16 +4068,16 @@
     {
       "conferenceAbbrev": "E",
       "conferenceHomeSequence": 8,
-      "conferenceL10Sequence": 9,
+      "conferenceL10Sequence": 7,
       "conferenceName": "Eastern",
-      "conferenceRoadSequence": 6,
+      "conferenceRoadSequence": 7,
       "conferenceSequence": 8,
       "date": "2026-12-07",
       "divisionAbbrev": "M",
       "divisionHomeSequence": 5,
-      "divisionL10Sequence": 5,
+      "divisionL10Sequence": 4,
       "divisionName": "Metropolitan",
-      "divisionRoadSequence": 2,
+      "divisionRoadSequence": 3,
       "divisionSequence": 3,
       "gameTypeId": 2,
       "gamesPlayed": 30,
@@ -3803,8 +4109,8 @@
       "l10Ties": 0,
       "l10Wins": 4,
       "leagueHomeSequence": 21,
-      "leagueL10Sequence": 21,
-      "leagueRoadSequence": 10,
+      "leagueL10Sequence": 19,
+      "leagueRoadSequence": 11,
       "leagueSequence": 16,
       "losses": 10,
       "otLosses": 6,
@@ -3895,7 +4201,7 @@
       "l10Ties": 0,
       "l10Wins": 4,
       "leagueHomeSequence": 18,
-      "leagueL10Sequence": 20,
+      "leagueL10Sequence": 18,
       "leagueRoadSequence": 14,
       "leagueSequence": 17,
       "losses": 13,
@@ -3946,29 +4252,29 @@
     {
       "conferenceAbbrev": "E",
       "conferenceHomeSequence": 2,
-      "conferenceL10Sequence": 6,
+      "conferenceL10Sequence": 8,
       "conferenceName": "Eastern",
       "conferenceRoadSequence": 16,
       "conferenceSequence": 9,
       "date": "2026-12-07",
       "divisionAbbrev": "M",
       "divisionHomeSequence": 2,
-      "divisionL10Sequence": 3,
+      "divisionL10Sequence": 5,
       "divisionName": "Metropolitan",
       "divisionRoadSequence": 8,
       "divisionSequence": 4,
       "gameTypeId": 2,
-      "gamesPlayed": 29,
-      "goalDifferential": 3,
-      "goalDifferentialPctg": 0.103448,
-      "goalAgainst": 82,
-      "goalFor": 85,
-      "goalsForPctg": 2.931034,
-      "homeGamesPlayed": 16,
-      "homeGoalDifferential": 17,
-      "homeGoalsAgainst": 41,
-      "homeGoalsFor": 58,
-      "homeLosses": 4,
+      "gamesPlayed": 30,
+      "goalDifferential": -4,
+      "goalDifferentialPctg": -0.133333,
+      "goalAgainst": 91,
+      "goalFor": 87,
+      "goalsForPctg": 2.9,
+      "homeGamesPlayed": 17,
+      "homeGoalDifferential": 10,
+      "homeGoalsAgainst": 50,
+      "homeGoalsFor": 60,
+      "homeLosses": 5,
       "homeOtLosses": 1,
       "homePoints": 23,
       "homeRegulationPlusOtWins": 11,
@@ -3976,30 +4282,30 @@
       "homeTies": 0,
       "homeWins": 11,
       "l10GamesPlayed": 10,
-      "l10GoalDifferential": 2,
-      "l10GoalsAgainst": 27,
-      "l10GoalsFor": 29,
-      "l10Losses": 4,
+      "l10GoalDifferential": -7,
+      "l10GoalsAgainst": 35,
+      "l10GoalsFor": 28,
+      "l10Losses": 5,
       "l10OtLosses": 1,
-      "l10Points": 11,
-      "l10RegulationPlusOtWins": 5,
-      "l10RegulationWins": 5,
+      "l10Points": 9,
+      "l10RegulationPlusOtWins": 4,
+      "l10RegulationWins": 4,
       "l10Ties": 0,
-      "l10Wins": 5,
+      "l10Wins": 4,
       "leagueHomeSequence": 2,
-      "leagueL10Sequence": 14,
+      "leagueL10Sequence": 20,
       "leagueRoadSequence": 31,
       "leagueSequence": 18,
-      "losses": 12,
+      "losses": 13,
       "otLosses": 2,
       "placeName": {
         "default": "NY Rangers"
       },
-      "pointPctg": 0.551724,
+      "pointPctg": 0.533333,
       "points": 32,
-      "regulationPlusOtWinPctg": 0.517241,
+      "regulationPlusOtWinPctg": 0.5,
       "regulationPlusOtWins": 15,
-      "regulationWinPctg": 0.517241,
+      "regulationWinPctg": 0.5,
       "regulationWins": 15,
       "roadGamesPlayed": 13,
       "roadGoalDifferential": -14,
@@ -4015,7 +4321,7 @@
       "seasonId": 20262027,
       "shootoutLosses": 0,
       "shootoutWins": 0,
-      "streakCode": "OT",
+      "streakCode": "L",
       "streakCount": 1,
       "teamName": {
         "default": "New York Rangers",
@@ -4030,15 +4336,15 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/NYR_dark.svg",
       "ties": 0,
-      "waiversSequence": 17,
+      "waiversSequence": 15,
       "wildcardSequence": 3,
-      "winPctg": 0.517241,
+      "winPctg": 0.5,
       "wins": 15
     },
     {
       "conferenceAbbrev": "E",
       "conferenceHomeSequence": 16,
-      "conferenceL10Sequence": 5,
+      "conferenceL10Sequence": 6,
       "conferenceName": "Eastern",
       "conferenceRoadSequence": 4,
       "conferenceSequence": 10,
@@ -4079,7 +4385,7 @@
       "l10Ties": 0,
       "l10Wins": 5,
       "leagueHomeSequence": 30,
-      "leagueL10Sequence": 13,
+      "leagueL10Sequence": 14,
       "leagueRoadSequence": 7,
       "leagueSequence": 19,
       "losses": 12,
@@ -4214,7 +4520,7 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/SEA_dark.svg",
       "ties": 0,
-      "waiversSequence": 15,
+      "waiversSequence": 16,
       "wildcardSequence": 0,
       "winPctg": 0.5,
       "wins": 14
@@ -4264,7 +4570,7 @@
       "l10Wins": 3,
       "leagueHomeSequence": 19,
       "leagueL10Sequence": 27,
-      "leagueRoadSequence": 19,
+      "leagueRoadSequence": 20,
       "leagueSequence": 21,
       "losses": 15,
       "otLosses": 2,
@@ -4356,7 +4662,7 @@
       "l10Wins": 3,
       "leagueHomeSequence": 20,
       "leagueL10Sequence": 29,
-      "leagueRoadSequence": 20,
+      "leagueRoadSequence": 21,
       "leagueSequence": 22,
       "losses": 17,
       "otLosses": 3,
@@ -4497,11 +4803,103 @@
     },
     {
       "conferenceAbbrev": "E",
+      "conferenceHomeSequence": 11,
+      "conferenceL10Sequence": 5,
+      "conferenceName": "Eastern",
+      "conferenceRoadSequence": 10,
+      "conferenceSequence": 12,
+      "date": "2026-12-07",
+      "divisionAbbrev": "M",
+      "divisionHomeSequence": 6,
+      "divisionL10Sequence": 3,
+      "divisionName": "Metropolitan",
+      "divisionRoadSequence": 4,
+      "divisionSequence": 6,
+      "gameTypeId": 2,
+      "gamesPlayed": 28,
+      "goalDifferential": -13,
+      "goalDifferentialPctg": -0.464286,
+      "goalAgainst": 84,
+      "goalFor": 71,
+      "goalsForPctg": 2.535714,
+      "homeGamesPlayed": 14,
+      "homeGoalDifferential": -8,
+      "homeGoalsAgainst": 42,
+      "homeGoalsFor": 34,
+      "homeLosses": 7,
+      "homeOtLosses": 1,
+      "homePoints": 13,
+      "homeRegulationPlusOtWins": 4,
+      "homeRegulationWins": 2,
+      "homeTies": 0,
+      "homeWins": 6,
+      "l10GamesPlayed": 10,
+      "l10GoalDifferential": 0,
+      "l10GoalsAgainst": 26,
+      "l10GoalsFor": 26,
+      "l10Losses": 3,
+      "l10OtLosses": 1,
+      "l10Points": 13,
+      "l10RegulationPlusOtWins": 5,
+      "l10RegulationWins": 5,
+      "l10Ties": 0,
+      "l10Wins": 6,
+      "leagueHomeSequence": 24,
+      "leagueL10Sequence": 10,
+      "leagueRoadSequence": 19,
+      "leagueSequence": 24,
+      "losses": 14,
+      "otLosses": 1,
+      "placeName": {
+        "default": "Columbus"
+      },
+      "pointPctg": 0.482143,
+      "points": 27,
+      "regulationPlusOtWinPctg": 0.357143,
+      "regulationPlusOtWins": 10,
+      "regulationWinPctg": 0.25,
+      "regulationWins": 7,
+      "roadGamesPlayed": 14,
+      "roadGoalDifferential": -5,
+      "roadGoalsAgainst": 42,
+      "roadGoalsFor": 37,
+      "roadLosses": 7,
+      "roadOtLosses": 0,
+      "roadPoints": 14,
+      "roadRegulationPlusOtWins": 6,
+      "roadRegulationWins": 5,
+      "roadTies": 0,
+      "roadWins": 7,
+      "seasonId": 20262027,
+      "shootoutLosses": 1,
+      "shootoutWins": 3,
+      "streakCode": "W",
+      "streakCount": 4,
+      "teamName": {
+        "default": "Columbus Blue Jackets",
+        "fr": "Blue Jackets de Columbus"
+      },
+      "teamCommonName": {
+        "default": "Blue Jackets"
+      },
+      "teamAbbrev": {
+        "default": "CBJ"
+      },
+      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg",
+      "ties": 0,
+      "waiversSequence": 10,
+      "wildcardSequence": 6,
+      "winPctg": 0.464286,
+      "wins": 13
+    },
+    {
+      "conferenceAbbrev": "E",
       "conferenceHomeSequence": 14,
       "conferenceL10Sequence": 10,
       "conferenceName": "Eastern",
       "conferenceRoadSequence": 9,
-      "conferenceSequence": 12,
+      "conferenceSequence": 13,
       "date": "2026-12-07",
       "divisionAbbrev": "A",
       "divisionHomeSequence": 6,
@@ -4541,7 +4939,7 @@
       "leagueHomeSequence": 28,
       "leagueL10Sequence": 22,
       "leagueRoadSequence": 18,
-      "leagueSequence": 24,
+      "leagueSequence": 25,
       "losses": 15,
       "otLosses": 5,
       "placeName": {
@@ -4583,7 +4981,7 @@
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/TOR_dark.svg",
       "ties": 0,
       "waiversSequence": 7,
-      "wildcardSequence": 6,
+      "wildcardSequence": 7,
       "winPctg": 0.354839,
       "wins": 11
     },
@@ -4633,7 +5031,7 @@
       "leagueHomeSequence": 31,
       "leagueL10Sequence": 6,
       "leagueRoadSequence": 16,
-      "leagueSequence": 25,
+      "leagueSequence": 26,
       "losses": 13,
       "otLosses": 2,
       "placeName": {
@@ -4674,7 +5072,7 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/LAK_dark.svg",
       "ties": 0,
-      "waiversSequence": 10,
+      "waiversSequence": 9,
       "wildcardSequence": 7,
       "winPctg": 0.444444,
       "wins": 12
@@ -4724,8 +5122,8 @@
       "l10Wins": 3,
       "leagueHomeSequence": 25,
       "leagueL10Sequence": 28,
-      "leagueRoadSequence": 22,
-      "leagueSequence": 26,
+      "leagueRoadSequence": 23,
+      "leagueSequence": 27,
       "losses": 17,
       "otLosses": 2,
       "placeName": {
@@ -4815,9 +5213,9 @@
       "l10Ties": 0,
       "l10Wins": 6,
       "leagueHomeSequence": 17,
-      "leagueL10Sequence": 11,
+      "leagueL10Sequence": 12,
       "leagueRoadSequence": 32,
-      "leagueSequence": 27,
+      "leagueSequence": 28,
       "losses": 17,
       "otLosses": 2,
       "placeName": {
@@ -4868,15 +5266,15 @@
       "conferenceHomeSequence": 12,
       "conferenceL10Sequence": 12,
       "conferenceName": "Eastern",
-      "conferenceRoadSequence": 11,
-      "conferenceSequence": 13,
+      "conferenceRoadSequence": 12,
+      "conferenceSequence": 14,
       "date": "2026-12-07",
       "divisionAbbrev": "M",
       "divisionHomeSequence": 7,
       "divisionL10Sequence": 7,
       "divisionName": "Metropolitan",
-      "divisionRoadSequence": 4,
-      "divisionSequence": 6,
+      "divisionRoadSequence": 5,
+      "divisionSequence": 7,
       "gameTypeId": 2,
       "gamesPlayed": 32,
       "goalDifferential": -26,
@@ -4908,8 +5306,8 @@
       "l10Wins": 4,
       "leagueHomeSequence": 26,
       "leagueL10Sequence": 24,
-      "leagueRoadSequence": 23,
-      "leagueSequence": 28,
+      "leagueRoadSequence": 24,
+      "leagueSequence": 29,
       "losses": 16,
       "otLosses": 6,
       "placeName": {
@@ -4952,101 +5350,9 @@
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/PHI_dark.svg",
       "ties": 0,
       "waiversSequence": 4,
-      "wildcardSequence": 7,
+      "wildcardSequence": 8,
       "winPctg": 0.3125,
       "wins": 10
-    },
-    {
-      "conferenceAbbrev": "E",
-      "conferenceHomeSequence": 11,
-      "conferenceL10Sequence": 7,
-      "conferenceName": "Eastern",
-      "conferenceRoadSequence": 12,
-      "conferenceSequence": 14,
-      "date": "2026-12-07",
-      "divisionAbbrev": "M",
-      "divisionHomeSequence": 6,
-      "divisionL10Sequence": 4,
-      "divisionName": "Metropolitan",
-      "divisionRoadSequence": 5,
-      "divisionSequence": 7,
-      "gameTypeId": 2,
-      "gamesPlayed": 27,
-      "goalDifferential": -14,
-      "goalDifferentialPctg": -0.518519,
-      "goalAgainst": 82,
-      "goalFor": 68,
-      "goalsForPctg": 2.518519,
-      "homeGamesPlayed": 14,
-      "homeGoalDifferential": -8,
-      "homeGoalsAgainst": 42,
-      "homeGoalsFor": 34,
-      "homeLosses": 7,
-      "homeOtLosses": 1,
-      "homePoints": 13,
-      "homeRegulationPlusOtWins": 4,
-      "homeRegulationWins": 2,
-      "homeTies": 0,
-      "homeWins": 6,
-      "l10GamesPlayed": 10,
-      "l10GoalDifferential": -2,
-      "l10GoalsAgainst": 28,
-      "l10GoalsFor": 26,
-      "l10Losses": 4,
-      "l10OtLosses": 1,
-      "l10Points": 11,
-      "l10RegulationPlusOtWins": 5,
-      "l10RegulationWins": 5,
-      "l10Ties": 0,
-      "l10Wins": 5,
-      "leagueHomeSequence": 24,
-      "leagueL10Sequence": 16,
-      "leagueRoadSequence": 24,
-      "leagueSequence": 29,
-      "losses": 14,
-      "otLosses": 1,
-      "placeName": {
-        "default": "Columbus"
-      },
-      "pointPctg": 0.462963,
-      "points": 25,
-      "regulationPlusOtWinPctg": 0.37037,
-      "regulationPlusOtWins": 10,
-      "regulationWinPctg": 0.259259,
-      "regulationWins": 7,
-      "roadGamesPlayed": 13,
-      "roadGoalDifferential": -6,
-      "roadGoalsAgainst": 40,
-      "roadGoalsFor": 34,
-      "roadLosses": 7,
-      "roadOtLosses": 0,
-      "roadPoints": 12,
-      "roadRegulationPlusOtWins": 6,
-      "roadRegulationWins": 5,
-      "roadTies": 0,
-      "roadWins": 6,
-      "seasonId": 20262027,
-      "shootoutLosses": 1,
-      "shootoutWins": 2,
-      "streakCode": "W",
-      "streakCount": 3,
-      "teamName": {
-        "default": "Columbus Blue Jackets",
-        "fr": "Blue Jackets de Columbus"
-      },
-      "teamCommonName": {
-        "default": "Blue Jackets"
-      },
-      "teamAbbrev": {
-        "default": "CBJ"
-      },
-      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg",
-      "ties": 0,
-      "waiversSequence": 9,
-      "wildcardSequence": 8,
-      "winPctg": 0.444444,
-      "wins": 12
     },
     {
       "conferenceAbbrev": "E",
@@ -5327,6 +5633,34 @@
   ],
   "news": [
     {
+      "headline": "Nico Hischier has career-best 5 points as Devils rout Rangers 9-2 for 8th straight win",
+      "description": "— Nico Hischier scored twice and set a career high with five points, Luke Evangelista had a goal and five assists, and the New Jersey Devils routed the New York Rangers 9-2 on Monday night for their eighth straight victory.",
+      "published": "2026-12-08T03:21:33Z",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892879",
+      "source": "ESPN"
+    },
+    {
+      "headline": "Kent Johnson scores in shootout, Jet Greaves makes 35 saves as Blue Jackets top Lightning 3-2",
+      "description": "— Kent Johnson scored the only goal in a shootout, Jet Greaves stopped 35 shots and the Columbus Blue Jackets won their fourth consecutive game, 3-2 over the Tampa Bay Lightning on Monday night.",
+      "published": "2026-12-08T03:18:34Z",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892878",
+      "source": "ESPN"
+    },
+    {
+      "headline": "Columbus Blue Jackets vs. Tampa Bay Lightning: Game Highlights",
+      "description": "Columbus Blue Jackets vs. Tampa Bay Lightning: Game Highlights",
+      "published": "2026-12-08T03:10:36Z",
+      "url": "https://www.espn.com/video/clip/_/id/50718927/game-highlights",
+      "source": "ESPN"
+    },
+    {
+      "headline": "New Jersey Devils vs. New York Rangers: Game Highlights",
+      "description": "New Jersey Devils vs. New York Rangers: Game Highlights",
+      "published": "2026-12-08T02:57:24Z",
+      "url": "https://www.espn.com/video/clip/_/id/50718839/game-highlights",
+      "source": "ESPN"
+    },
+    {
       "headline": "Avalanche win 8th straight with shootout victory vs. Islanders",
       "description": "Cale Makar's shootout tally helped the Colorado Avalanche win their eight straight game with a 2-1 victory over the Islanders.",
       "published": "2026-12-07T21:36:37Z",
@@ -5338,34 +5672,6 @@
       "description": "Colorado Avalanche vs. New York Islanders: Game Highlights",
       "published": "2026-12-07T21:09:02Z",
       "url": "https://www.espn.com/video/clip/_/id/50716592/game-highlights",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Avalanche win their eighth in a row by beating the Islanders 2-1 in a shootout",
-      "description": "— Nazem Kadri extended his goal-scoring streak, Ilya Nabokov made 27 saves in regulation and overtime to win his NHL debut, and the Colorado Avalanche extended their unbeaten streak to eight games by defeating the New York Islanders 2-1 in a shootout...",
-      "published": "2026-12-07T21:08:32Z",
-      "url": "http://www.espn.com/nhl/recap?gameId=401892877",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
-      "description": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
-      "published": "2026-12-07T19:00:25Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Fantasy hockey adds: Check your leagues for returning stars Edvinsson, Tarasenko",
-      "description": "Begin your fantasy hockey week with forwards, defensemen, goalies and streamers to add to your lineup.",
-      "published": "2026-12-07T17:53:37Z",
-      "url": "https://www.espn.com/fantasy/hockey/story/_/id/50715214/fantasy-hockey-picks-forwards-defense-goalies-streamers",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Simon Edvinsson says dispute with Red Wings was personal",
-      "description": "Red Wings defenseman Simon Edvinsson said a personal issue with management led to his requesting a trade. Detroit matched a Seattle offer sheet to retain him.",
-      "published": "2026-12-07T17:57:30Z",
-      "url": "https://www.espn.com/nhl/story/_/id/50715118/simon-edvinsson-says-dispute-red-wings-was-personal",
       "source": "ESPN"
     }
   ],
@@ -31596,6 +31902,616 @@
       "displayName": "New Jersey Devils",
       "injuries": [
         {
+          "id": "602720",
+          "longComment": "out",
+          "shortComment": "out",
+          "status": "Out",
+          "date": "2026-12-08T02:24Z",
+          "athlete": {
+            "firstName": "Cody",
+            "lastName": "Glass",
+            "displayName": "Cody Glass",
+            "shortName": "C. Glass",
+            "links": [
+              {
+                "language": "en-US",
+                "rel": [
+                  "playercard",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/4233568",
+                "text": "Player Card",
+                "shortText": "Player Card",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/stats/_/id/4233568/cody-glass",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4233568&section=stats",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "splits",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/splits/_/id/4233568/cody-glass",
+                "text": "Splits",
+                "shortText": "Splits",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/gamelog/_/id/4233568/cody-glass",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4233568&section=gamelog",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/news/_/id/4233568/cody-glass",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4233568&section=news",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/bio/_/id/4233568/cody-glass",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4233568&section=bio",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/4233568/cody-glass",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4233568",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              }
+            ],
+            "headshot": {
+              "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4233568.png",
+              "alt": "Cody Glass"
+            },
+            "position": {
+              "id": "1",
+              "name": "Center",
+              "displayName": "Center",
+              "abbreviation": "C",
+              "leaf": true
+            },
+            "team": {
+              "id": "11",
+              "uid": "s:70~l:90~t:11",
+              "slug": "new-jersey-devils",
+              "name": "Devils",
+              "abbreviation": "NJ",
+              "displayName": "New Jersey Devils",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2024-07-02T15:51Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nj.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-07-02T15:46Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard"
+                  ],
+                  "lastUpdated": "2024-07-02T15:51Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/nj.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-07-02T15:46Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/beb0cb35-4d9f-a5e8-9e7b-d5ca97e51d93/logos/primary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/beb0cb35-4d9f-a5e8-9e7b-d5ca97e51d93/logos/primary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/beb0cb35-4d9f-a5e8-9e7b-d5ca97e51d93/logos/primary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/beb0cb35-4d9f-a5e8-9e7b-d5ca97e51d93/logos/primary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/beb0cb35-4d9f-a5e8-9e7b-d5ca97e51d93/logos/primary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/beb0cb35-4d9f-a5e8-9e7b-d5ca97e51d93/logos/primary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/beb0cb35-4d9f-a5e8-9e7b-d5ca97e51d93/logos/secondary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/beb0cb35-4d9f-a5e8-9e7b-d5ca97e51d93/logos/secondary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/beb0cb35-4d9f-a5e8-9e7b-d5ca97e51d93/logos/secondary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/beb0cb35-4d9f-a5e8-9e7b-d5ca97e51d93/logos/secondary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/beb0cb35-4d9f-a5e8-9e7b-d5ca97e51d93/logos/secondary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/beb0cb35-4d9f-a5e8-9e7b-d5ca97e51d93/logos/secondary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                }
+              ],
+              "links": [
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/_/name/nj/new-jersey-devils",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "mobile",
+                    "team"
+                  ],
+                  "href": "https://m.espn.com/nhl/clubhouse?teamId=11",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/roster/_/name/nj/new-jersey-devils",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:11&section=roster",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/stats/_/name/nj/new-jersey-devils",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:11&section=stats",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/schedule/_/name/nj",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:11&section=scores",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "photos",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/photos/_/name/nj",
+                  "text": "photos",
+                  "shortText": "photos",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "tickets",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.vividseats.com/new-jersey-devils-tickets--sports-nhl-hockey/performer/593?wsUser=717",
+                  "text": "Tickets",
+                  "shortText": "Tickets",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "transactions",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/transactions/_/name/nj",
+                  "text": "Transactions",
+                  "shortText": "Transactions",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "injuries",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/injuries/_/name/nj",
+                  "text": "Injuries",
+                  "shortText": "Injuries",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/line-combo/_/name/nj",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:11&section=depthchart",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                }
+              ]
+            },
+            "notes": {
+              "items": [
+                {
+                  "id": "602720",
+                  "type": "news",
+                  "date": "2026-12-08T02:24Z",
+                  "headline": "out",
+                  "text": "out",
+                  "source": "RotoWire",
+                  "injury": {
+                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/4233568/injuries/602720?lang=en&region=us"
+                  }
+                },
+                {
+                  "id": "602020",
+                  "type": "news",
+                  "date": "2026-12-02T18:24Z",
+                  "headline": "Glass scored a goal and went plus-2 in Tuesday's 5-2 win over the Sharks.",
+                  "text": "Glass opened the scoring 2:24 into the game with his unassisted tally. The 27-year-old snapped an eight-game goal drought on the play, and it was his first point in five contests. He's produced three goals, five assists, 34 shots on net, 27 hits, 12 blocked shots and a plus-5 rating over 28 appearances in a bottom-six role. Barring a surge on offense, Glass doesn't need to be rostered in most fantasy formats.",
+                  "source": "RotoWire"
+                }
+              ]
+            },
+            "status": {
+              "id": "1",
+              "name": "Active",
+              "type": "active",
+              "abbreviation": "Active"
+            }
+          },
+          "source": {
+            "id": "1",
+            "description": "basic/manual",
+            "state": "basic"
+          },
+          "type": {
+            "id": "4",
+            "name": "INJURY_STATUS_OUT",
+            "description": "out",
+            "abbreviation": "O"
+          },
+          "details": {
+            "fantasyStatus": {
+              "description": "OUT",
+              "abbreviation": "OUT"
+            },
+            "type": "Lower Body",
+            "returnDate": "2026-12-09"
+          }
+        },
+        {
           "id": "602676",
           "longComment": "Pesce is still being evaluated after taking a stick to the throat in Saturday's 7-4 win over Pittsburgh. He has collected one goal, 11 points, 24 shots on net, 53 blocked shots and 11 hits in 28 appearances this season.",
           "shortComment": "Pesce (throat) won't play against the Rangers on Monday.",
@@ -36536,6 +37452,608 @@
       "id": "13",
       "displayName": "New York Rangers",
       "injuries": [
+        {
+          "id": "602721",
+          "longComment": "out",
+          "shortComment": "out",
+          "status": "Out",
+          "date": "2026-12-08T02:33Z",
+          "athlete": {
+            "firstName": "Eeli",
+            "lastName": "Tolvanen",
+            "displayName": "Eeli Tolvanen",
+            "shortName": "E. Tolvanen",
+            "links": [
+              {
+                "language": "en-US",
+                "rel": [
+                  "playercard",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/4233720",
+                "text": "Player Card",
+                "shortText": "Player Card",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/stats/_/id/4233720/eeli-tolvanen",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4233720&section=stats",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "splits",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/splits/_/id/4233720/eeli-tolvanen",
+                "text": "Splits",
+                "shortText": "Splits",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/gamelog/_/id/4233720/eeli-tolvanen",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4233720&section=gamelog",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/news/_/id/4233720/eeli-tolvanen",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4233720&section=news",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/bio/_/id/4233720/eeli-tolvanen",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4233720&section=bio",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/4233720/eeli-tolvanen",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:4233720",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              }
+            ],
+            "headshot": {
+              "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4233720.png",
+              "alt": "Eeli Tolvanen"
+            },
+            "position": {
+              "id": "3",
+              "name": "Right Wing",
+              "displayName": "Right Wing",
+              "abbreviation": "RW",
+              "leaf": true
+            },
+            "team": {
+              "id": "13",
+              "uid": "s:70~l:90~t:13",
+              "slug": "new-york-rangers",
+              "name": "Rangers",
+              "abbreviation": "NYR",
+              "displayName": "New York Rangers",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2024-07-02T15:51Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nyr.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-07-02T15:46Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard"
+                  ],
+                  "lastUpdated": "2024-07-02T15:51Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/nyr.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-07-02T15:46Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/4e807ac9-f3b7-8e3b-8549-441c1e604c17/logos/primary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/4e807ac9-f3b7-8e3b-8549-441c1e604c17/logos/primary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/4e807ac9-f3b7-8e3b-8549-441c1e604c17/logos/primary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/4e807ac9-f3b7-8e3b-8549-441c1e604c17/logos/primary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/4e807ac9-f3b7-8e3b-8549-441c1e604c17/logos/primary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/4e807ac9-f3b7-8e3b-8549-441c1e604c17/logos/primary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/4e807ac9-f3b7-8e3b-8549-441c1e604c17/logos/secondary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/4e807ac9-f3b7-8e3b-8549-441c1e604c17/logos/secondary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/4e807ac9-f3b7-8e3b-8549-441c1e604c17/logos/secondary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/4e807ac9-f3b7-8e3b-8549-441c1e604c17/logos/secondary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/4e807ac9-f3b7-8e3b-8549-441c1e604c17/logos/secondary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/4e807ac9-f3b7-8e3b-8549-441c1e604c17/logos/secondary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                }
+              ],
+              "links": [
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/_/name/nyr/new-york-rangers",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "mobile",
+                    "team"
+                  ],
+                  "href": "https://m.espn.com/nhl/clubhouse?teamId=13",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/roster/_/name/nyr/new-york-rangers",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:13&section=roster",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/stats/_/name/nyr/new-york-rangers",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:13&section=stats",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/schedule/_/name/nyr",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:13&section=scores",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "photos",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/photos/_/name/nyr",
+                  "text": "photos",
+                  "shortText": "photos",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "tickets",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.vividseats.com/new-york-rangers-tickets--sports-nhl-hockey/performer/606?wsUser=717",
+                  "text": "Tickets",
+                  "shortText": "Tickets",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "transactions",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/transactions/_/name/nyr",
+                  "text": "Transactions",
+                  "shortText": "Transactions",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "injuries",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/injuries/_/name/nyr",
+                  "text": "Injuries",
+                  "shortText": "Injuries",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/line-combo/_/name/nyr",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:13&section=depthchart",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                }
+              ]
+            },
+            "notes": {
+              "items": [
+                {
+                  "id": "602721",
+                  "type": "news",
+                  "date": "2026-12-08T02:33Z",
+                  "headline": "out",
+                  "text": "out",
+                  "source": "RotoWire",
+                  "injury": {
+                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/4233720/injuries/602721?lang=en&region=us"
+                  }
+                }
+              ]
+            },
+            "status": {
+              "id": "1",
+              "name": "Active",
+              "type": "active",
+              "abbreviation": "Active"
+            }
+          },
+          "source": {
+            "id": "1",
+            "description": "basic/manual",
+            "state": "basic"
+          },
+          "type": {
+            "id": "4",
+            "name": "INJURY_STATUS_OUT",
+            "description": "out",
+            "abbreviation": "O"
+          },
+          "details": {
+            "fantasyStatus": {
+              "description": "OUT",
+              "abbreviation": "OUT"
+            },
+            "type": "Lower Body",
+            "returnDate": "2026-12-08"
+          }
+        },
         {
           "id": "602412",
           "longComment": "Dorofeyev has already missed six of the Rangers' past seven games, and he'll be out of the lineup again Saturday versus Colorado. He has six goals and 12 points in 22 appearances this campaign. Dorofeyev will probably serve in a middle-six role once he's healthy.",
