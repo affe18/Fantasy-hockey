@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:37:03.497988+00:00",
+  "updatedAt": "2026-12-10T04:28:08.939327+00:00",
   "season": "current",
   "sourceStatus": {
     "nhlStats": false,
@@ -56,7 +56,7 @@
           }
         }
       ],
-      "gameState": "FINAL",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 17,
@@ -65,7 +65,7 @@
         },
         "abbrev": "DET",
         "score": 1,
-        "sog": 25,
+        "sog": 26,
         "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
       },
       "homeTeam": {
@@ -79,6 +79,9 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
       },
       "gameCenterLink": "/gamecenter/det-vs-njd/2026/12/09/2026020496",
+      "threeMinRecap": "/video/det-at-njd-recap-6409495105112",
+      "threeMinRecapFr": "/fr/video/det-vs-njd-09-12-2026-resume-6409495978112",
+      "condensedGame": "/video/det-at-njd-condensed-game-6409494526112",
       "clock": {
         "timeRemaining": "00:00",
         "secondsRemaining": 0,
@@ -510,7 +513,7 @@
           "sequenceNumber": 610
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 10,
@@ -519,7 +522,7 @@
         },
         "abbrev": "TOR",
         "score": 0,
-        "sog": 17,
+        "sog": 30,
         "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
       },
       "homeTeam": {
@@ -528,14 +531,18 @@
           "default": "Stars"
         },
         "abbrev": "DAL",
-        "score": 2,
-        "sog": 14,
+        "score": 3,
+        "sog": 21,
         "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
       },
       "gameCenterLink": "/gamecenter/tor-vs-dal/2026/12/09/2026020497",
+      "threeMinRecap": "/video/tor-at-dal-recap-6409495810112",
+      "threeMinRecapFr": "/fr/video/tor-vs-dal-09-12-2026-resume-6409495140112",
+      "condensedGame": "/video/tor-at-dal-condensed-game-6409496699112",
+      "condensedGameFr": "/fr/video/match-condense-maple-leafs-stars-09-12-2026-6409495046112",
       "clock": {
-        "timeRemaining": "19:02",
-        "secondsRemaining": 1142,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
         "running": false,
         "inIntermission": false
       },
@@ -546,6 +553,9 @@
         "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "REG"
       },
       "goals": [
         {
@@ -643,6 +653,54 @@
           "highlightClipFr": 6409495656112,
           "discreteClip": 6409495165112,
           "discreteClipFr": 6409494196112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "09:56",
+          "playerId": 8480027,
+          "name": {
+            "default": "J. Robertson"
+          },
+          "firstName": {
+            "default": "Jason"
+          },
+          "lastName": {
+            "default": "Robertson"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8478449,
+              "name": {
+                "default": "R. Hintz"
+              },
+              "assistsToDate": 15
+            },
+            {
+              "playerId": 8484938,
+              "name": {
+                "default": "A. Hyry"
+              },
+              "assistsToDate": 5
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480027.png",
+          "teamAbbrev": "DAL",
+          "goalsToDate": 16,
+          "awayScore": 0,
+          "homeScore": 3,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/tor-dal-robertson-scores-goal-against-sergei-bobrovsky-6409495210112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/tor-dal-robertson-marque-un-but-contre-sergei-bobrovsky-6409496277112",
+          "highlightClip": 6409495210112,
+          "highlightClipFr": 6409496277112,
+          "discreteClip": 6409494814112,
+          "discreteClipFr": 6409495209112
         }
       ]
     },
@@ -692,7 +750,7 @@
           }
         }
       ],
-      "gameState": "PRE",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 28,
@@ -700,34 +758,9 @@
           "default": "Sharks"
         },
         "abbrev": "SJS",
-        "record": "14-17-3",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-        "odds": [
-          {
-            "providerId": 3,
-            "value": "2.51"
-          },
-          {
-            "providerId": 9,
-            "value": "+160"
-          },
-          {
-            "providerId": 7,
-            "value": "+150"
-          },
-          {
-            "providerId": 8,
-            "value": "+157"
-          },
-          {
-            "providerId": 6,
-            "value": "1.54"
-          },
-          {
-            "providerId": 10,
-            "value": "3.30"
-          }
-        ]
+        "score": 1,
+        "sog": 21,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
       },
       "homeTeam": {
         "id": 26,
@@ -735,58 +768,182 @@
           "default": "Kings"
         },
         "abbrev": "LAK",
-        "record": "12-13-2",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-        "odds": [
-          {
-            "providerId": 3,
-            "value": "1.54"
-          },
-          {
-            "providerId": 9,
-            "value": "-192"
-          },
-          {
-            "providerId": 7,
-            "value": "-182"
-          },
-          {
-            "providerId": 8,
-            "value": "-194"
-          },
-          {
-            "providerId": 6,
-            "value": "2.47"
-          },
-          {
-            "providerId": 10,
-            "value": "1.90"
-          }
-        ]
+        "score": 4,
+        "sog": 20,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
       },
       "gameCenterLink": "/gamecenter/sjs-vs-lak/2026/12/09/2026020498",
+      "clock": {
+        "timeRemaining": "13:27",
+        "secondsRemaining": 807,
+        "running": false,
+        "inIntermission": true
+      },
       "neutralSite": false,
       "venueTimezone": "America/Los_Angeles",
-      "ticketsLink": "https://www.nhl.com/kings/tickets/single-game-tickets",
-      "ticketsLinkFr": "https://www.nhl.com/kings/tickets/single-game-tickets",
-      "teamLeaders": [
+      "period": 2,
+      "periodDescriptor": {
+        "number": 2,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
         {
-          "id": 8484801,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "01:46",
+          "playerId": 8486103,
+          "name": {
+            "default": "I. Stenberg"
+          },
           "firstName": {
-            "default": "Macklin"
+            "default": "Ivar"
           },
           "lastName": {
-            "default": "Celebrini"
+            "default": "Stenberg"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8475726,
+              "name": {
+                "default": "T. Toffoli"
+              },
+              "assistsToDate": 11
+            },
+            {
+              "playerId": 8484801,
+              "name": {
+                "default": "M. Celebrini"
+              },
+              "assistsToDate": 30
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8486103.png",
           "teamAbbrev": "SJS",
-          "sweaterNumber": 71,
-          "position": "C",
-          "category": "goals",
-          "value": 15
+          "goalsToDate": 12,
+          "awayScore": 1,
+          "homeScore": 0,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-lak-stenberg-scores-ppg-against-darcy-kuemper-6409494911112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-lak-stenberg-marque-un-but-en-a-n-contre-darcy-kuemper-6409495117112",
+          "highlightClip": 6409494911112,
+          "highlightClipFr": 6409495117112,
+          "discreteClip": 6409495513112,
+          "discreteClipFr": 6409495588112
         },
         {
-          "id": 8478550,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "05:33",
+          "playerId": 8482155,
+          "name": {
+            "default": "A. Laferriere"
+          },
+          "firstName": {
+            "default": "Alex"
+          },
+          "lastName": {
+            "default": "Laferriere"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8478550,
+              "name": {
+                "default": "A. Panarin"
+              },
+              "assistsToDate": 18
+            },
+            {
+              "playerId": 8482124,
+              "name": {
+                "default": "Q. Byfield"
+              },
+              "assistsToDate": 5
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482155.png",
+          "teamAbbrev": "LAK",
+          "goalsToDate": 8,
+          "awayScore": 1,
+          "homeScore": 1,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-lak-laferriere-scores-ppg-against-yaroslav-askarov-6409495902112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-lak-laferriere-marque-un-but-en-a-n-contre-yaroslav-askarov-6409496771112",
+          "highlightClip": 6409495902112,
+          "highlightClipFr": 6409496771112,
+          "discreteClip": 6409496682112,
+          "discreteClipFr": 6409496683112
+        },
+        {
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "09:13",
+          "playerId": 8482124,
+          "name": {
+            "default": "Q. Byfield"
+          },
+          "firstName": {
+            "default": "Quinton"
+          },
+          "lastName": {
+            "default": "Byfield"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8475692,
+              "name": {
+                "default": "M. Zuccarello"
+              },
+              "assistsToDate": 3
+            },
+            {
+              "playerId": 8481732,
+              "name": {
+                "default": "A. Lee"
+              },
+              "assistsToDate": 4
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482124.png",
+          "teamAbbrev": "LAK",
+          "goalsToDate": 8,
+          "awayScore": 1,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-lak-byfield-scores-goal-against-yaroslav-askarov-6409497168112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-lak-byfield-marque-un-but-contre-yaroslav-askarov-6409496407112",
+          "highlightClip": 6409497168112,
+          "highlightClipFr": 6409496407112,
+          "discreteClip": 6409495429112,
+          "discreteClipFr": 6409496102112
+        },
+        {
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "13:04",
+          "playerId": 8478550,
+          "name": {
+            "default": "A. Panarin"
+          },
           "firstName": {
             "default": "Artemi",
             "cs": "Artěmij",
@@ -795,74 +952,63 @@
           "lastName": {
             "default": "Panarin"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png",
+          "goalModifier": "none",
+          "assists": [],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png",
           "teamAbbrev": "LAK",
-          "sweaterNumber": 10,
-          "position": "L",
-          "category": "goals",
-          "value": 11
+          "goalsToDate": 12,
+          "awayScore": 1,
+          "homeScore": 3,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-lak-panarin-scores-goal-against-yaroslav-askarov-6409495326112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-lak-panarin-marque-un-but-contre-yaroslav-askarov-6409496981112",
+          "highlightClip": 6409495326112,
+          "highlightClipFr": 6409496981112,
+          "discreteClip": 6409497272112,
+          "discreteClipFr": 6409496980112
         },
         {
-          "id": 8484801,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "16:13",
+          "playerId": 8482124,
+          "name": {
+            "default": "Q. Byfield"
+          },
           "firstName": {
-            "default": "Macklin"
+            "default": "Quinton"
           },
           "lastName": {
-            "default": "Celebrini"
+            "default": "Byfield"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
-          "teamAbbrev": "SJS",
-          "sweaterNumber": 71,
-          "position": "C",
-          "category": "assists",
-          "value": 29
-        },
-        {
-          "id": 8478550,
-          "firstName": {
-            "default": "Artemi",
-            "cs": "Artěmij",
-            "sk": "Artemij"
-          },
-          "lastName": {
-            "default": "Panarin"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8477960,
+              "name": {
+                "default": "A. Kempe"
+              },
+              "assistsToDate": 12
+            },
+            {
+              "playerId": 8482155,
+              "name": {
+                "default": "A. Laferriere"
+              },
+              "assistsToDate": 15
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482124.png",
           "teamAbbrev": "LAK",
-          "sweaterNumber": 10,
-          "position": "L",
-          "category": "assists",
-          "value": 17
-        },
-        {
-          "id": 8482137,
-          "firstName": {
-            "default": "Yaroslav"
-          },
-          "lastName": {
-            "default": "Askarov"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8482137.png",
-          "teamAbbrev": "SJS",
-          "sweaterNumber": 30,
-          "position": "G",
-          "category": "wins",
-          "value": 8
-        },
-        {
-          "id": 8475311,
-          "firstName": {
-            "default": "Darcy"
-          },
-          "lastName": {
-            "default": "Kuemper"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8475311.png",
-          "teamAbbrev": "LAK",
-          "sweaterNumber": 35,
-          "position": "G",
-          "category": "wins",
-          "value": 10
+          "goalsToDate": 9,
+          "goalInGame": 2,
+          "awayScore": 1,
+          "homeScore": 4,
+          "strength": "pp"
         }
       ]
     }
@@ -914,7 +1060,7 @@
           }
         }
       ],
-      "gameState": "FINAL",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 17,
@@ -923,7 +1069,7 @@
         },
         "abbrev": "DET",
         "score": 1,
-        "sog": 25,
+        "sog": 26,
         "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
       },
       "homeTeam": {
@@ -937,6 +1083,9 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
       },
       "gameCenterLink": "/gamecenter/det-vs-njd/2026/12/09/2026020496",
+      "threeMinRecap": "/video/det-at-njd-recap-6409495105112",
+      "threeMinRecapFr": "/fr/video/det-vs-njd-09-12-2026-resume-6409495978112",
+      "condensedGame": "/video/det-at-njd-condensed-game-6409494526112",
       "clock": {
         "timeRemaining": "00:00",
         "secondsRemaining": 0,
@@ -1368,7 +1517,7 @@
           "sequenceNumber": 610
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 10,
@@ -1377,7 +1526,7 @@
         },
         "abbrev": "TOR",
         "score": 0,
-        "sog": 17,
+        "sog": 30,
         "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
       },
       "homeTeam": {
@@ -1386,14 +1535,18 @@
           "default": "Stars"
         },
         "abbrev": "DAL",
-        "score": 2,
-        "sog": 14,
+        "score": 3,
+        "sog": 21,
         "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
       },
       "gameCenterLink": "/gamecenter/tor-vs-dal/2026/12/09/2026020497",
+      "threeMinRecap": "/video/tor-at-dal-recap-6409495810112",
+      "threeMinRecapFr": "/fr/video/tor-vs-dal-09-12-2026-resume-6409495140112",
+      "condensedGame": "/video/tor-at-dal-condensed-game-6409496699112",
+      "condensedGameFr": "/fr/video/match-condense-maple-leafs-stars-09-12-2026-6409495046112",
       "clock": {
-        "timeRemaining": "19:02",
-        "secondsRemaining": 1142,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
         "running": false,
         "inIntermission": false
       },
@@ -1404,6 +1557,9 @@
         "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "REG"
       },
       "goals": [
         {
@@ -1501,6 +1657,54 @@
           "highlightClipFr": 6409495656112,
           "discreteClip": 6409495165112,
           "discreteClipFr": 6409494196112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "09:56",
+          "playerId": 8480027,
+          "name": {
+            "default": "J. Robertson"
+          },
+          "firstName": {
+            "default": "Jason"
+          },
+          "lastName": {
+            "default": "Robertson"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8478449,
+              "name": {
+                "default": "R. Hintz"
+              },
+              "assistsToDate": 15
+            },
+            {
+              "playerId": 8484938,
+              "name": {
+                "default": "A. Hyry"
+              },
+              "assistsToDate": 5
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8480027.png",
+          "teamAbbrev": "DAL",
+          "goalsToDate": 16,
+          "awayScore": 0,
+          "homeScore": 3,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/tor-dal-robertson-scores-goal-against-sergei-bobrovsky-6409495210112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/tor-dal-robertson-marque-un-but-contre-sergei-bobrovsky-6409496277112",
+          "highlightClip": 6409495210112,
+          "highlightClipFr": 6409496277112,
+          "discreteClip": 6409494814112,
+          "discreteClipFr": 6409495209112
         }
       ]
     },
@@ -1550,7 +1754,7 @@
           }
         }
       ],
-      "gameState": "PRE",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 28,
@@ -1558,34 +1762,9 @@
           "default": "Sharks"
         },
         "abbrev": "SJS",
-        "record": "14-17-3",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-        "odds": [
-          {
-            "providerId": 3,
-            "value": "2.51"
-          },
-          {
-            "providerId": 9,
-            "value": "+160"
-          },
-          {
-            "providerId": 7,
-            "value": "+150"
-          },
-          {
-            "providerId": 8,
-            "value": "+157"
-          },
-          {
-            "providerId": 6,
-            "value": "1.54"
-          },
-          {
-            "providerId": 10,
-            "value": "3.30"
-          }
-        ]
+        "score": 1,
+        "sog": 21,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
       },
       "homeTeam": {
         "id": 26,
@@ -1593,58 +1772,182 @@
           "default": "Kings"
         },
         "abbrev": "LAK",
-        "record": "12-13-2",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-        "odds": [
-          {
-            "providerId": 3,
-            "value": "1.54"
-          },
-          {
-            "providerId": 9,
-            "value": "-192"
-          },
-          {
-            "providerId": 7,
-            "value": "-182"
-          },
-          {
-            "providerId": 8,
-            "value": "-194"
-          },
-          {
-            "providerId": 6,
-            "value": "2.47"
-          },
-          {
-            "providerId": 10,
-            "value": "1.90"
-          }
-        ]
+        "score": 4,
+        "sog": 20,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
       },
       "gameCenterLink": "/gamecenter/sjs-vs-lak/2026/12/09/2026020498",
+      "clock": {
+        "timeRemaining": "13:27",
+        "secondsRemaining": 807,
+        "running": false,
+        "inIntermission": true
+      },
       "neutralSite": false,
       "venueTimezone": "America/Los_Angeles",
-      "ticketsLink": "https://www.nhl.com/kings/tickets/single-game-tickets",
-      "ticketsLinkFr": "https://www.nhl.com/kings/tickets/single-game-tickets",
-      "teamLeaders": [
+      "period": 2,
+      "periodDescriptor": {
+        "number": 2,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
         {
-          "id": 8484801,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "01:46",
+          "playerId": 8486103,
+          "name": {
+            "default": "I. Stenberg"
+          },
           "firstName": {
-            "default": "Macklin"
+            "default": "Ivar"
           },
           "lastName": {
-            "default": "Celebrini"
+            "default": "Stenberg"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8475726,
+              "name": {
+                "default": "T. Toffoli"
+              },
+              "assistsToDate": 11
+            },
+            {
+              "playerId": 8484801,
+              "name": {
+                "default": "M. Celebrini"
+              },
+              "assistsToDate": 30
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8486103.png",
           "teamAbbrev": "SJS",
-          "sweaterNumber": 71,
-          "position": "C",
-          "category": "goals",
-          "value": 15
+          "goalsToDate": 12,
+          "awayScore": 1,
+          "homeScore": 0,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-lak-stenberg-scores-ppg-against-darcy-kuemper-6409494911112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-lak-stenberg-marque-un-but-en-a-n-contre-darcy-kuemper-6409495117112",
+          "highlightClip": 6409494911112,
+          "highlightClipFr": 6409495117112,
+          "discreteClip": 6409495513112,
+          "discreteClipFr": 6409495588112
         },
         {
-          "id": 8478550,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "05:33",
+          "playerId": 8482155,
+          "name": {
+            "default": "A. Laferriere"
+          },
+          "firstName": {
+            "default": "Alex"
+          },
+          "lastName": {
+            "default": "Laferriere"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8478550,
+              "name": {
+                "default": "A. Panarin"
+              },
+              "assistsToDate": 18
+            },
+            {
+              "playerId": 8482124,
+              "name": {
+                "default": "Q. Byfield"
+              },
+              "assistsToDate": 5
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482155.png",
+          "teamAbbrev": "LAK",
+          "goalsToDate": 8,
+          "awayScore": 1,
+          "homeScore": 1,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-lak-laferriere-scores-ppg-against-yaroslav-askarov-6409495902112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-lak-laferriere-marque-un-but-en-a-n-contre-yaroslav-askarov-6409496771112",
+          "highlightClip": 6409495902112,
+          "highlightClipFr": 6409496771112,
+          "discreteClip": 6409496682112,
+          "discreteClipFr": 6409496683112
+        },
+        {
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "09:13",
+          "playerId": 8482124,
+          "name": {
+            "default": "Q. Byfield"
+          },
+          "firstName": {
+            "default": "Quinton"
+          },
+          "lastName": {
+            "default": "Byfield"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8475692,
+              "name": {
+                "default": "M. Zuccarello"
+              },
+              "assistsToDate": 3
+            },
+            {
+              "playerId": 8481732,
+              "name": {
+                "default": "A. Lee"
+              },
+              "assistsToDate": 4
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482124.png",
+          "teamAbbrev": "LAK",
+          "goalsToDate": 8,
+          "awayScore": 1,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-lak-byfield-scores-goal-against-yaroslav-askarov-6409497168112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-lak-byfield-marque-un-but-contre-yaroslav-askarov-6409496407112",
+          "highlightClip": 6409497168112,
+          "highlightClipFr": 6409496407112,
+          "discreteClip": 6409495429112,
+          "discreteClipFr": 6409496102112
+        },
+        {
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "13:04",
+          "playerId": 8478550,
+          "name": {
+            "default": "A. Panarin"
+          },
           "firstName": {
             "default": "Artemi",
             "cs": "Artěmij",
@@ -1653,74 +1956,63 @@
           "lastName": {
             "default": "Panarin"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png",
+          "goalModifier": "none",
+          "assists": [],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png",
           "teamAbbrev": "LAK",
-          "sweaterNumber": 10,
-          "position": "L",
-          "category": "goals",
-          "value": 11
+          "goalsToDate": 12,
+          "awayScore": 1,
+          "homeScore": 3,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/sjs-lak-panarin-scores-goal-against-yaroslav-askarov-6409495326112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sjs-lak-panarin-marque-un-but-contre-yaroslav-askarov-6409496981112",
+          "highlightClip": 6409495326112,
+          "highlightClipFr": 6409496981112,
+          "discreteClip": 6409497272112,
+          "discreteClipFr": 6409496980112
         },
         {
-          "id": 8484801,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "16:13",
+          "playerId": 8482124,
+          "name": {
+            "default": "Q. Byfield"
+          },
           "firstName": {
-            "default": "Macklin"
+            "default": "Quinton"
           },
           "lastName": {
-            "default": "Celebrini"
+            "default": "Byfield"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
-          "teamAbbrev": "SJS",
-          "sweaterNumber": 71,
-          "position": "C",
-          "category": "assists",
-          "value": 29
-        },
-        {
-          "id": 8478550,
-          "firstName": {
-            "default": "Artemi",
-            "cs": "Artěmij",
-            "sk": "Artemij"
-          },
-          "lastName": {
-            "default": "Panarin"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8477960,
+              "name": {
+                "default": "A. Kempe"
+              },
+              "assistsToDate": 12
+            },
+            {
+              "playerId": 8482155,
+              "name": {
+                "default": "A. Laferriere"
+              },
+              "assistsToDate": 15
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482124.png",
           "teamAbbrev": "LAK",
-          "sweaterNumber": 10,
-          "position": "L",
-          "category": "assists",
-          "value": 17
-        },
-        {
-          "id": 8482137,
-          "firstName": {
-            "default": "Yaroslav"
-          },
-          "lastName": {
-            "default": "Askarov"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8482137.png",
-          "teamAbbrev": "SJS",
-          "sweaterNumber": 30,
-          "position": "G",
-          "category": "wins",
-          "value": 8
-        },
-        {
-          "id": 8475311,
-          "firstName": {
-            "default": "Darcy"
-          },
-          "lastName": {
-            "default": "Kuemper"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8475311.png",
-          "teamAbbrev": "LAK",
-          "sweaterNumber": 35,
-          "position": "G",
-          "category": "wins",
-          "value": 10
+          "goalsToDate": 9,
+          "goalInGame": 2,
+          "awayScore": 1,
+          "homeScore": 4,
+          "strength": "pp"
         }
       ]
     }
@@ -2373,6 +2665,98 @@
       "wins": 20
     },
     {
+      "conferenceAbbrev": "W",
+      "conferenceHomeSequence": 4,
+      "conferenceL10Sequence": 4,
+      "conferenceName": "Western",
+      "conferenceRoadSequence": 5,
+      "conferenceSequence": 5,
+      "date": "2026-12-09",
+      "divisionAbbrev": "C",
+      "divisionHomeSequence": 3,
+      "divisionL10Sequence": 3,
+      "divisionName": "Central",
+      "divisionRoadSequence": 3,
+      "divisionSequence": 3,
+      "gameTypeId": 2,
+      "gamesPlayed": 30,
+      "goalDifferential": 15,
+      "goalDifferentialPctg": 0.5,
+      "goalAgainst": 76,
+      "goalFor": 91,
+      "goalsForPctg": 3.033333,
+      "homeGamesPlayed": 17,
+      "homeGoalDifferential": 4,
+      "homeGoalsAgainst": 44,
+      "homeGoalsFor": 48,
+      "homeLosses": 6,
+      "homeOtLosses": 0,
+      "homePoints": 22,
+      "homeRegulationPlusOtWins": 11,
+      "homeRegulationWins": 8,
+      "homeTies": 0,
+      "homeWins": 11,
+      "l10GamesPlayed": 10,
+      "l10GoalDifferential": 9,
+      "l10GoalsAgainst": 26,
+      "l10GoalsFor": 35,
+      "l10Losses": 3,
+      "l10OtLosses": 0,
+      "l10Points": 14,
+      "l10RegulationPlusOtWins": 6,
+      "l10RegulationWins": 5,
+      "l10Ties": 0,
+      "l10Wins": 7,
+      "leagueHomeSequence": 8,
+      "leagueL10Sequence": 7,
+      "leagueRoadSequence": 12,
+      "leagueSequence": 8,
+      "losses": 9,
+      "otLosses": 2,
+      "placeName": {
+        "default": "Dallas"
+      },
+      "pointPctg": 0.666667,
+      "points": 40,
+      "regulationPlusOtWinPctg": 0.566667,
+      "regulationPlusOtWins": 17,
+      "regulationWinPctg": 0.433333,
+      "regulationWins": 13,
+      "roadGamesPlayed": 13,
+      "roadGoalDifferential": 11,
+      "roadGoalsAgainst": 32,
+      "roadGoalsFor": 43,
+      "roadLosses": 3,
+      "roadOtLosses": 2,
+      "roadPoints": 18,
+      "roadRegulationPlusOtWins": 6,
+      "roadRegulationWins": 5,
+      "roadTies": 0,
+      "roadWins": 8,
+      "seasonId": 20262027,
+      "shootoutLosses": 2,
+      "shootoutWins": 2,
+      "streakCode": "W",
+      "streakCount": 2,
+      "teamName": {
+        "default": "Dallas Stars",
+        "fr": "Stars de Dallas"
+      },
+      "teamCommonName": {
+        "default": "Stars"
+      },
+      "teamAbbrev": {
+        "default": "DAL"
+      },
+      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
+      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/DAL_dark.svg",
+      "ties": 0,
+      "waiversSequence": 25,
+      "wildcardSequence": 0,
+      "winPctg": 0.633333,
+      "wins": 19
+    },
+    {
       "conferenceAbbrev": "E",
       "conferenceHomeSequence": 8,
       "conferenceL10Sequence": 4,
@@ -2418,7 +2802,7 @@
       "leagueHomeSequence": 20,
       "leagueL10Sequence": 9,
       "leagueRoadSequence": 4,
-      "leagueSequence": 8,
+      "leagueSequence": 9,
       "losses": 10,
       "otLosses": 3,
       "placeName": {
@@ -2466,98 +2850,6 @@
       "wins": 18
     },
     {
-      "conferenceAbbrev": "W",
-      "conferenceHomeSequence": 4,
-      "conferenceL10Sequence": 5,
-      "conferenceName": "Western",
-      "conferenceRoadSequence": 5,
-      "conferenceSequence": 5,
-      "date": "2026-12-09",
-      "divisionAbbrev": "C",
-      "divisionHomeSequence": 3,
-      "divisionL10Sequence": 3,
-      "divisionName": "Central",
-      "divisionRoadSequence": 3,
-      "divisionSequence": 3,
-      "gameTypeId": 2,
-      "gamesPlayed": 29,
-      "goalDifferential": 12,
-      "goalDifferentialPctg": 0.413793,
-      "goalAgainst": 76,
-      "goalFor": 88,
-      "goalsForPctg": 3.034483,
-      "homeGamesPlayed": 16,
-      "homeGoalDifferential": 1,
-      "homeGoalsAgainst": 44,
-      "homeGoalsFor": 45,
-      "homeLosses": 6,
-      "homeOtLosses": 0,
-      "homePoints": 20,
-      "homeRegulationPlusOtWins": 10,
-      "homeRegulationWins": 7,
-      "homeTies": 0,
-      "homeWins": 10,
-      "l10GamesPlayed": 10,
-      "l10GoalDifferential": 7,
-      "l10GoalsAgainst": 27,
-      "l10GoalsFor": 34,
-      "l10Losses": 3,
-      "l10OtLosses": 0,
-      "l10Points": 14,
-      "l10RegulationPlusOtWins": 6,
-      "l10RegulationWins": 4,
-      "l10Ties": 0,
-      "l10Wins": 7,
-      "leagueHomeSequence": 10,
-      "leagueL10Sequence": 8,
-      "leagueRoadSequence": 12,
-      "leagueSequence": 9,
-      "losses": 9,
-      "otLosses": 2,
-      "placeName": {
-        "default": "Dallas"
-      },
-      "pointPctg": 0.655172,
-      "points": 38,
-      "regulationPlusOtWinPctg": 0.551724,
-      "regulationPlusOtWins": 16,
-      "regulationWinPctg": 0.413793,
-      "regulationWins": 12,
-      "roadGamesPlayed": 13,
-      "roadGoalDifferential": 11,
-      "roadGoalsAgainst": 32,
-      "roadGoalsFor": 43,
-      "roadLosses": 3,
-      "roadOtLosses": 2,
-      "roadPoints": 18,
-      "roadRegulationPlusOtWins": 6,
-      "roadRegulationWins": 5,
-      "roadTies": 0,
-      "roadWins": 8,
-      "seasonId": 20262027,
-      "shootoutLosses": 2,
-      "shootoutWins": 2,
-      "streakCode": "W",
-      "streakCount": 1,
-      "teamName": {
-        "default": "Dallas Stars",
-        "fr": "Stars de Dallas"
-      },
-      "teamCommonName": {
-        "default": "Stars"
-      },
-      "teamAbbrev": {
-        "default": "DAL"
-      },
-      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/DAL_dark.svg",
-      "ties": 0,
-      "waiversSequence": 25,
-      "wildcardSequence": 0,
-      "winPctg": 0.62069,
-      "wins": 18
-    },
-    {
       "conferenceAbbrev": "E",
       "conferenceHomeSequence": 6,
       "conferenceL10Sequence": 10,
@@ -2600,7 +2892,7 @@
       "l10RegulationWins": 4,
       "l10Ties": 0,
       "l10Wins": 4,
-      "leagueHomeSequence": 9,
+      "leagueHomeSequence": 10,
       "leagueL10Sequence": 22,
       "leagueRoadSequence": 17,
       "leagueSequence": 10,
@@ -2876,7 +3168,7 @@
       "l10RegulationWins": 3,
       "l10Ties": 0,
       "l10Wins": 4,
-      "leagueHomeSequence": 8,
+      "leagueHomeSequence": 9,
       "leagueL10Sequence": 26,
       "leagueRoadSequence": 22,
       "leagueSequence": 13,
@@ -4044,12 +4336,12 @@
       "divisionRoadSequence": 6,
       "divisionSequence": 7,
       "gameTypeId": 2,
-      "gamesPlayed": 31,
-      "goalDifferential": -10,
-      "goalDifferentialPctg": -0.322581,
-      "goalAgainst": 104,
+      "gamesPlayed": 32,
+      "goalDifferential": -13,
+      "goalDifferentialPctg": -0.40625,
+      "goalAgainst": 107,
       "goalFor": 94,
-      "goalsForPctg": 3.032258,
+      "goalsForPctg": 2.9375,
       "homeGamesPlayed": 18,
       "homeGoalDifferential": -17,
       "homeGoalsAgainst": 60,
@@ -4062,8 +4354,8 @@
       "homeTies": 0,
       "homeWins": 5,
       "l10GamesPlayed": 10,
-      "l10GoalDifferential": -4,
-      "l10GoalsAgainst": 29,
+      "l10GoalDifferential": -6,
+      "l10GoalsAgainst": 31,
       "l10GoalsFor": 25,
       "l10Losses": 4,
       "l10OtLosses": 3,
@@ -4076,22 +4368,22 @@
       "leagueL10Sequence": 24,
       "leagueRoadSequence": 18,
       "leagueSequence": 26,
-      "losses": 15,
+      "losses": 16,
       "otLosses": 5,
       "placeName": {
         "default": "Toronto"
       },
-      "pointPctg": 0.435484,
+      "pointPctg": 0.421875,
       "points": 27,
-      "regulationPlusOtWinPctg": 0.354839,
+      "regulationPlusOtWinPctg": 0.34375,
       "regulationPlusOtWins": 11,
-      "regulationWinPctg": 0.322581,
+      "regulationWinPctg": 0.3125,
       "regulationWins": 10,
-      "roadGamesPlayed": 13,
-      "roadGoalDifferential": 7,
-      "roadGoalsAgainst": 44,
+      "roadGamesPlayed": 14,
+      "roadGoalDifferential": 4,
+      "roadGoalsAgainst": 47,
       "roadGoalsFor": 51,
-      "roadLosses": 4,
+      "roadLosses": 5,
       "roadOtLosses": 3,
       "roadPoints": 15,
       "roadRegulationPlusOtWins": 6,
@@ -4101,7 +4393,7 @@
       "seasonId": 20262027,
       "shootoutLosses": 2,
       "shootoutWins": 0,
-      "streakCode": "OT",
+      "streakCode": "L",
       "streakCount": 1,
       "teamName": {
         "default": "Toronto Maple Leafs",
@@ -4118,13 +4410,13 @@
       "ties": 0,
       "waiversSequence": 6,
       "wildcardSequence": 7,
-      "winPctg": 0.354839,
+      "winPctg": 0.34375,
       "wins": 11
     },
     {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 15,
-      "conferenceL10Sequence": 4,
+      "conferenceL10Sequence": 5,
       "conferenceName": "Western",
       "conferenceRoadSequence": 9,
       "conferenceSequence": 14,
@@ -4165,7 +4457,7 @@
       "l10Ties": 0,
       "l10Wins": 7,
       "leagueHomeSequence": 31,
-      "leagueL10Sequence": 7,
+      "leagueL10Sequence": 8,
       "leagueRoadSequence": 16,
       "leagueSequence": 27,
       "losses": 13,
@@ -4677,45 +4969,45 @@
   ],
   "news": [
     {
+      "headline": "Red Wings' Simon Edvinsson impresses in season debut despite loss",
+      "description": "Simon Edvinsson's season debut was a lone bright spots for the Red Wings in their 7-1 loss to the Devils on Wednesday night.",
+      "published": "2026-12-10T03:37:58Z",
+      "url": "https://www.espn.com/nhl/story/_/id/50737966/red-wings-edvinsson-impresses-season-debut-loss",
+      "source": "ESPN"
+    },
+    {
+      "headline": "Jake Oettinger has NHL-best 6th shutout in Stars' 3-0 win over Maple Leafs",
+      "description": "— Jake Oettinger stopped 30 shots for his NHL-leading sixth shutout of the season, his career high, and the Dallas Stars beat the Toronto Maple Leafs 3-0 on Wednesday night.",
+      "published": "2026-12-10T03:23:32Z",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892892",
+      "source": "ESPN"
+    },
+    {
+      "headline": "Toronto Maple Leafs vs. Dallas Stars: Game Highlights",
+      "description": "Toronto Maple Leafs vs. Dallas Stars: Game Highlights",
+      "published": "2026-12-10T03:18:25Z",
+      "url": "https://www.espn.com/video/clip/_/id/50737784/game-highlights",
+      "source": "ESPN"
+    },
+    {
+      "headline": "Detroit Red Wings vs. New Jersey Devils: Game Highlights",
+      "description": "Detroit Red Wings vs. New Jersey Devils: Game Highlights",
+      "published": "2026-12-10T02:43:15Z",
+      "url": "https://www.espn.com/video/clip/_/id/50737539/game-highlights",
+      "source": "ESPN"
+    },
+    {
+      "headline": "Nico Hischier has a hat trick as the Devils rout the Red Wings 7-1 for their 9th win in a row",
+      "description": "— Nico Hischier had a hat trick, Connor Hellebuyck stopped 24 of the 25 shots he faced and the New Jersey Devils won their ninth consecutive...",
+      "published": "2026-12-10T02:39:33Z",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892891",
+      "source": "ESPN"
+    },
+    {
       "headline": "Bruins' David Pastrnak back on IR two games after return",
       "description": "The Bruins placed forward David Pastrnak back on injured reserve just two games after he returned from the list.",
       "published": "2026-12-09T22:42:56Z",
       "url": "https://www.espn.com/nhl/story/_/id/50735491/bruins-david-pastrnak-back-ir-two-games-return",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
-      "description": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
-      "published": "2026-12-09T21:47:55Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
-      "source": "ESPN"
-    },
-    {
-      "headline": "The Connor McDavid Scoring Tracker: Can the Oilers' superstar break 200 points?",
-      "description": "Follow along game by game as No. 97 looks to break a benchmark that only No. 99 has done in NHL history.",
-      "published": "2026-12-09T11:17:18Z",
-      "url": "https://www.espn.com/nhl/story/_/id/50502384/nhl-2026-27-connor-mcdavid-scoring-200-points-stats-record-wayne-gretzky",
-      "source": "ESPN"
-    },
-    {
-      "headline": "NHL Tonight: Keys to Wings-Devils, Leafs-Stars, Sharks-Kings",
-      "description": "Find game previews, betting intel, broadcast information, stats and highlights here.",
-      "published": "2026-12-09T11:07:14Z",
-      "url": "https://www.espn.com/nhl/story/_/id/50723407/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Sharks visit the Kings after shootout win",
-      "description": "San Jose Sharks (14-17-3, in the Pacific Division) vs. Los Angeles Kings (12-13-2, in the Pacific Division)",
-      "published": "2026-12-09T09:11:45Z",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892893",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Blackhawks bring losing streak into game against the Jets",
-      "description": "Chicago Blackhawks (12-18-2, in the Central Division) vs. Winnipeg Jets (15-13-5, in the Central Division)",
-      "published": "2026-12-09T09:11:44Z",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892901",
       "source": "ESPN"
     }
   ],
