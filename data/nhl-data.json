@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:00:40.649120+00:00",
+  "updatedAt": "2026-12-12T01:57:10.324006+00:00",
   "season": "current",
   "sourceStatus": {
     "nhlStats": false,
@@ -59,7 +59,7 @@
           "sequenceNumber": 430
         }
       ],
-      "gameState": "PRE",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 3,
@@ -67,34 +67,9 @@
           "default": "Rangers"
         },
         "abbrev": "NYR",
-        "record": "15-14-2",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-        "odds": [
-          {
-            "providerId": 6,
-            "value": "1.78"
-          },
-          {
-            "providerId": 9,
-            "value": "+114"
-          },
-          {
-            "providerId": 7,
-            "value": "+108"
-          },
-          {
-            "providerId": 8,
-            "value": "+110"
-          },
-          {
-            "providerId": 3,
-            "value": "2.10"
-          },
-          {
-            "providerId": 10,
-            "value": "2.65"
-          }
-        ]
+        "score": 4,
+        "sog": 17,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
       },
       "homeTeam": {
         "id": 17,
@@ -102,130 +77,355 @@
           "default": "Red Wings"
         },
         "abbrev": "DET",
-        "record": "10-17-3",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-        "odds": [
-          {
-            "providerId": 6,
-            "value": "2.05"
-          },
-          {
-            "providerId": 9,
-            "value": "-135"
-          },
-          {
-            "providerId": 7,
-            "value": "-130"
-          },
-          {
-            "providerId": 8,
-            "value": "-135"
-          },
-          {
-            "providerId": 3,
-            "value": "1.76"
-          },
-          {
-            "providerId": 10,
-            "value": "2.25"
-          }
-        ]
+        "score": 3,
+        "sog": 24,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
       },
       "gameCenterLink": "/gamecenter/nyr-vs-det/2026/12/11/2026020510",
+      "clock": {
+        "timeRemaining": "04:54",
+        "secondsRemaining": 294,
+        "running": false,
+        "inIntermission": true
+      },
       "neutralSite": false,
       "venueTimezone": "America/Detroit",
-      "ticketsLink": "https://www.ticketmaster.com/event/080064EED7F7800A?brand=nhl&wt.mc_id=NHL_LEAGUE_DET_SCORES_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_DET&utm_content=SCORES_PG_GM17",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/080064EED7F7800A?brand=nhl&wt.mc_id=NHL_LEAGUE_DET_SCORES_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_DET&utm_content=SCORES_PG_GM17",
-      "teamLeaders": [
+      "period": 2,
+      "periodDescriptor": {
+        "number": 2,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
         {
-          "id": 8482109,
-          "firstName": {
-            "default": "Alexis"
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
           },
-          "lastName": {
-            "default": "Lafrenière"
+          "timeInPeriod": "03:10",
+          "playerId": 8479323,
+          "name": {
+            "default": "A. Fox"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482109.png",
-          "teamAbbrev": "NYR",
-          "sweaterNumber": 13,
-          "position": "L",
-          "category": "goals",
-          "value": 11
-        },
-        {
-          "id": 8482078,
-          "firstName": {
-            "default": "Lucas"
-          },
-          "lastName": {
-            "default": "Raymond"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482078.png",
-          "teamAbbrev": "DET",
-          "sweaterNumber": 23,
-          "position": "L",
-          "category": "goals",
-          "value": 11
-        },
-        {
-          "id": 8479323,
           "firstName": {
             "default": "Adam"
           },
           "lastName": {
             "default": "Fox"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8475765,
+              "name": {
+                "default": "V. Tarasenko"
+              },
+              "assistsToDate": 1
+            },
+            {
+              "playerId": 8482109,
+              "name": {
+                "default": "A. Lafrenière"
+              },
+              "assistsToDate": 17
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
           "teamAbbrev": "NYR",
-          "sweaterNumber": 23,
-          "position": "D",
-          "category": "assists",
-          "value": 29
+          "goalsToDate": 3,
+          "awayScore": 1,
+          "homeScore": 0,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyr-det-fox-scores-ppg-against-daniil-tarasov-6409591220112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-det-fox-marque-un-but-en-a-n-contre-daniil-tarasov-6409591216112",
+          "highlightClip": 6409591220112,
+          "highlightClipFr": 6409591216112,
+          "discreteClip": 6409591313112,
+          "discreteClipFr": 6409591412112
         },
         {
-          "id": 8482078,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "12:45",
+          "playerId": 8482157,
+          "name": {
+            "default": "W. Cuylle"
+          },
+          "firstName": {
+            "default": "Will"
+          },
+          "lastName": {
+            "default": "Cuylle"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8479323,
+              "name": {
+                "default": "A. Fox"
+              },
+              "assistsToDate": 30
+            },
+            {
+              "playerId": 8476468,
+              "name": {
+                "default": "J. Miller"
+              },
+              "assistsToDate": 19
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482157.png",
+          "teamAbbrev": "NYR",
+          "goalsToDate": 11,
+          "awayScore": 2,
+          "homeScore": 0,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyr-det-cuylle-scores-goal-against-daniil-tarasov-6409590975112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-det-cuylle-marque-un-but-contre-daniil-tarasov-6409590691112",
+          "highlightClip": 6409590975112,
+          "highlightClipFr": 6409590691112,
+          "discreteClip": 6409592143112,
+          "discreteClipFr": 6409592717112
+        },
+        {
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "17:49",
+          "playerId": 8478882,
+          "name": {
+            "default": "V. Gavrikov"
+          },
+          "firstName": {
+            "default": "Vladislav"
+          },
+          "lastName": {
+            "default": "Gavrikov"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482157,
+              "name": {
+                "default": "W. Cuylle"
+              },
+              "assistsToDate": 7
+            },
+            {
+              "playerId": 8475765,
+              "name": {
+                "default": "V. Tarasenko"
+              },
+              "assistsToDate": 2
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8478882.png",
+          "teamAbbrev": "NYR",
+          "goalsToDate": 3,
+          "awayScore": 3,
+          "homeScore": 0,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyr-det-gavrikov-scores-goal-against-daniil-tarasov-6409591958112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-det-gavrikov-marque-un-but-contre-daniil-tarasov-6409591093112",
+          "highlightClip": 6409591958112,
+          "highlightClipFr": 6409591093112,
+          "discreteClip": 6409592730112,
+          "discreteClipFr": 6409592633112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "08:15",
+          "playerId": 8476459,
+          "name": {
+            "default": "M. Zibanejad"
+          },
+          "firstName": {
+            "default": "Mika"
+          },
+          "lastName": {
+            "default": "Zibanejad"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482109,
+              "name": {
+                "default": "A. Lafrenière"
+              },
+              "assistsToDate": 18
+            },
+            {
+              "playerId": 8476468,
+              "name": {
+                "default": "J. Miller"
+              },
+              "assistsToDate": 20
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476459.png",
+          "teamAbbrev": "NYR",
+          "goalsToDate": 10,
+          "awayScore": 4,
+          "homeScore": 0,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyr-det-zibanejad-scores-ppg-against-daniil-tarasov-6409592502112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-det-zibanejad-marque-un-but-en-a-n-contre-daniil-tarasov-6409593835112",
+          "highlightClip": 6409592502112,
+          "highlightClipFr": 6409593835112,
+          "discreteClip": 6409592365112,
+          "discreteClipFr": 6409592193112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "08:48",
+          "playerId": 8482078,
+          "name": {
+            "default": "L. Raymond"
+          },
           "firstName": {
             "default": "Lucas"
           },
           "lastName": {
             "default": "Raymond"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482078.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8478042,
+              "name": {
+                "default": "V. Arvidsson"
+              },
+              "assistsToDate": 12
+            },
+            {
+              "playerId": 8482171,
+              "name": {
+                "default": "W. Wallinder"
+              },
+              "assistsToDate": 5
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482078.png",
           "teamAbbrev": "DET",
-          "sweaterNumber": 23,
-          "position": "L",
-          "category": "assists",
-          "value": 16
+          "goalsToDate": 12,
+          "awayScore": 4,
+          "homeScore": 1,
+          "strength": "ev"
         },
         {
-          "id": 8482193,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "09:34",
+          "playerId": 8477456,
+          "name": {
+            "default": "J. Compher"
+          },
           "firstName": {
-            "default": "Dylan"
+            "default": "J.T."
           },
           "lastName": {
-            "default": "Garand"
+            "default": "Compher"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482193.png",
-          "teamAbbrev": "NYR",
-          "sweaterNumber": 33,
-          "position": "G",
-          "category": "wins",
-          "value": 8
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8483464,
+              "name": {
+                "default": "M. Kasper"
+              },
+              "assistsToDate": 4
+            },
+            {
+              "playerId": 8481542,
+              "name": {
+                "default": "M. Seider"
+              },
+              "assistsToDate": 17
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8477456.png",
+          "teamAbbrev": "DET",
+          "goalsToDate": 6,
+          "awayScore": 4,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyr-det-compher-scores-goal-against-joonas-korpisalo-6409593772112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-det-compher-marque-un-but-contre-joonas-korpisalo-6409593386112",
+          "highlightClip": 6409593772112,
+          "highlightClipFr": 6409593386112,
+          "discreteClip": 6409593637112,
+          "discreteClipFr": 6409593641112
         },
         {
-          "id": 8476434,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "13:35",
+          "playerId": 8479337,
+          "name": {
+            "default": "A. DeBrincat"
+          },
           "firstName": {
-            "default": "John"
+            "default": "Alex"
           },
           "lastName": {
-            "default": "Gibson"
+            "default": "DeBrincat"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8476434.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8484471,
+              "name": {
+                "default": "E. Finnie"
+              },
+              "assistsToDate": 6
+            },
+            {
+              "playerId": 8482078,
+              "name": {
+                "default": "L. Raymond"
+              },
+              "assistsToDate": 17
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8479337.png",
           "teamAbbrev": "DET",
-          "sweaterNumber": 36,
-          "position": "G",
-          "category": "wins",
-          "value": 5
+          "goalsToDate": 10,
+          "awayScore": 4,
+          "homeScore": 3,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyr-det-debrincat-scores-ppg-against-joonas-korpisalo-6409593000112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-det-debrincat-marque-un-but-en-a-n-contre-joonas-korpisalo-6409595148112",
+          "highlightClip": 6409593000112,
+          "highlightClipFr": 6409595148112,
+          "discreteClip": 6409594470112,
+          "discreteClipFr": 6409594950112
         }
       ]
     },
@@ -261,7 +461,7 @@
           "sequenceNumber": 402
         }
       ],
-      "gameState": "PRE",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 20,
@@ -269,34 +469,9 @@
           "default": "Flames"
         },
         "abbrev": "CGY",
-        "record": "14-17-2",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-        "odds": [
-          {
-            "providerId": 3,
-            "value": "2.72"
-          },
-          {
-            "providerId": 9,
-            "value": "+180"
-          },
-          {
-            "providerId": 7,
-            "value": "+172"
-          },
-          {
-            "providerId": 8,
-            "value": "+176"
-          },
-          {
-            "providerId": 6,
-            "value": "2.68"
-          },
-          {
-            "providerId": 10,
-            "value": "3.65"
-          }
-        ]
+        "score": 0,
+        "sog": 22,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
       },
       "homeTeam": {
         "id": 4,
@@ -304,137 +479,156 @@
           "default": "Flyers"
         },
         "abbrev": "PHI",
-        "record": "10-17-6",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-        "odds": [
-          {
-            "providerId": 3,
-            "value": "1.47"
-          },
-          {
-            "providerId": 9,
-            "value": "-218"
-          },
-          {
-            "providerId": 7,
-            "value": "-210"
-          },
-          {
-            "providerId": 8,
-            "value": "-219"
-          },
-          {
-            "providerId": 6,
-            "value": "1.47"
-          },
-          {
-            "providerId": 10,
-            "value": "1.75"
-          }
-        ]
+        "score": 3,
+        "sog": 20,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
       },
       "gameCenterLink": "/gamecenter/cgy-vs-phi/2026/12/11/2026020511",
+      "clock": {
+        "timeRemaining": "01:25",
+        "secondsRemaining": 85,
+        "running": false,
+        "inIntermission": true
+      },
       "neutralSite": false,
       "venueTimezone": "US/Eastern",
-      "ticketsLink": "https://www.ticketmaster.com/event/300064EEEED3E1BE?brand=nhl&wt.mc_id=NHL_LEAGUE_PHI_SCORES_PG_GM16&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_PHI&utm_content=SCORES_PG_GM16",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/300064EEEED3E1BE?brand=nhl&wt.mc_id=NHL_LEAGUE_PHI_SCORES_PG_GM16&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_PHI&utm_content=SCORES_PG_GM16",
-      "teamLeaders": [
+      "period": 2,
+      "periodDescriptor": {
+        "number": 2,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
         {
-          "id": 8480797,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "05:00",
+          "playerId": 8480015,
+          "name": {
+            "default": "O. Tippett"
+          },
           "firstName": {
-            "default": "Joel"
+            "default": "Owen"
           },
           "lastName": {
-            "default": "Farabee"
+            "default": "Tippett"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8480797.png",
-          "teamAbbrev": "CGY",
-          "sweaterNumber": 86,
-          "position": "L",
-          "category": "goals",
-          "value": 11
-        },
-        {
-          "id": 8484387,
-          "firstName": {
-            "default": "Matvei",
-            "cs": "Matvej",
-            "sk": "Matvej"
-          },
-          "lastName": {
-            "default": "Michkov",
-            "cs": "Mičkov",
-            "fi": "Mitshkov",
-            "sk": "Mičkov"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484387.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8481122,
+              "name": {
+                "default": "S. Benoit"
+              },
+              "assistsToDate": 2
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8480015.png",
           "teamAbbrev": "PHI",
-          "sweaterNumber": 39,
-          "position": "R",
-          "category": "goals",
-          "value": 14
+          "goalsToDate": 6,
+          "awayScore": 0,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/cgy-phi-tippett-scores-goal-against-devin-cooley-6409591321112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cgy-phi-tippett-marque-un-but-contre-devin-cooley-6409589670112",
+          "highlightClip": 6409591321112,
+          "highlightClipFr": 6409589670112,
+          "discreteClip": 6409590461112,
+          "discreteClipFr": 6409590462112
         },
         {
-          "id": 8480797,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "09:19",
+          "playerId": 8482159,
+          "name": {
+            "default": "T. Foerster"
+          },
           "firstName": {
-            "default": "Joel"
+            "default": "Tyson"
           },
           "lastName": {
-            "default": "Farabee"
+            "default": "Foerster"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8480797.png",
-          "teamAbbrev": "CGY",
-          "sweaterNumber": 86,
-          "position": "L",
-          "category": "assists",
-          "value": 16
-        },
-        {
-          "id": 8482142,
-          "firstName": {
-            "default": "Jamie"
-          },
-          "lastName": {
-            "default": "Drysdale"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482142.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482142,
+              "name": {
+                "default": "J. Drysdale"
+              },
+              "assistsToDate": 16
+            },
+            {
+              "playerId": 8484142,
+              "name": {
+                "default": "D. Barkey"
+              },
+              "assistsToDate": 13
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482159.png",
           "teamAbbrev": "PHI",
-          "sweaterNumber": 9,
-          "position": "D",
-          "category": "assists",
-          "value": 15
+          "goalsToDate": 7,
+          "awayScore": 0,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/cgy-phi-foerster-scores-goal-against-devin-cooley-6409591138112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cgy-phi-foerster-marque-un-but-contre-devin-cooley-6409592021112",
+          "highlightClip": 6409591138112,
+          "highlightClipFr": 6409592021112,
+          "discreteClip": 6409590561112,
+          "discreteClipFr": 6409590165112
         },
         {
-          "id": 8481692,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "14:45",
+          "playerId": 8482159,
+          "name": {
+            "default": "T. Foerster"
+          },
           "firstName": {
-            "default": "Dustin"
+            "default": "Tyson"
           },
           "lastName": {
-            "default": "Wolf"
+            "default": "Foerster"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481692.png",
-          "teamAbbrev": "CGY",
-          "sweaterNumber": 32,
-          "position": "G",
-          "category": "wins",
-          "value": 7
-        },
-        {
-          "id": 8478435,
-          "firstName": {
-            "default": "Dan"
-          },
-          "lastName": {
-            "default": "Vladar",
-            "cs": "Vladař",
-            "sk": "Vladař"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8478435.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8483787,
+              "name": {
+                "default": "C. Knuble"
+              },
+              "assistsToDate": 2
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482159.png",
           "teamAbbrev": "PHI",
-          "sweaterNumber": 80,
-          "position": "G",
-          "category": "wins",
-          "value": 5
+          "goalsToDate": 8,
+          "goalInGame": 2,
+          "awayScore": 0,
+          "homeScore": 3,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/cgy-phi-foerster-scores-goal-against-devin-cooley-6409594368112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cgy-phi-foerster-marque-un-but-contre-devin-cooley-6409594945112",
+          "highlightClip": 6409594368112,
+          "highlightClipFr": 6409594945112,
+          "discreteClip": 6409593797112,
+          "discreteClipFr": 6409593979112
         }
       ]
     },
@@ -483,7 +677,7 @@
           "sequenceNumber": 434
         }
       ],
-      "gameState": "PRE",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 2,
@@ -491,34 +685,9 @@
           "default": "Islanders"
         },
         "abbrev": "NYI",
-        "record": "14-11-6",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-        "odds": [
-          {
-            "providerId": 3,
-            "value": "4.16"
-          },
-          {
-            "providerId": 9,
-            "value": "+310"
-          },
-          {
-            "providerId": 7,
-            "value": "+315"
-          },
-          {
-            "providerId": 8,
-            "value": "+325"
-          },
-          {
-            "providerId": 6,
-            "value": "4.20"
-          },
-          {
-            "providerId": 10,
-            "value": "6.00"
-          }
-        ]
+        "score": 2,
+        "sog": 21,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
       },
       "homeTeam": {
         "id": 12,
@@ -526,141 +695,183 @@
           "default": "Hurricanes"
         },
         "abbrev": "CAR",
-        "record": "23-4-3",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-        "odds": [
-          {
-            "providerId": 3,
-            "value": "1.24"
-          },
-          {
-            "providerId": 9,
-            "value": "-395"
-          },
-          {
-            "providerId": 7,
-            "value": "-410"
-          },
-          {
-            "providerId": 8,
-            "value": "-431"
-          },
-          {
-            "providerId": 6,
-            "value": "1.22"
-          },
-          {
-            "providerId": 10,
-            "value": "1.40"
-          }
-        ]
+        "score": 1,
+        "sog": 22,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
       },
       "gameCenterLink": "/gamecenter/nyi-vs-car/2026/12/11/2026020512",
+      "clock": {
+        "timeRemaining": "07:42",
+        "secondsRemaining": 462,
+        "running": false,
+        "inIntermission": true
+      },
       "neutralSite": false,
       "venueTimezone": "US/Eastern",
-      "ticketsLink": "https://www.ticketmaster.com/event/2D0064F4BD87D21F?brand=nhl&wt.mc_id=NHL_LEAGUE_CAR_SCORES_PG_GM15&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_CAR&utm_content=SCORES_PG_GM15",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/2D0064F4BD87D21F?brand=nhl&wt.mc_id=NHL_LEAGUE_CAR_SCORES_PG_GM15&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_CAR&utm_content=SCORES_PG_GM15",
-      "teamLeaders": [
+      "period": 2,
+      "periodDescriptor": {
+        "number": 2,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
         {
-          "id": 8481601,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "01:31",
+          "playerId": 8480830,
+          "name": {
+            "default": "A. Svechnikov",
+            "cs": "A. Svečnikov",
+            "fi": "A. Svetshnikov",
+            "sk": "A. Svečnikov"
+          },
           "firstName": {
-            "default": "Simon"
+            "default": "Andrei",
+            "cs": "Andrej",
+            "sk": "Andrej"
           },
           "lastName": {
-            "default": "Holmstrom",
-            "cs": "Holmström",
-            "fi": "Holmström",
-            "sk": "Holmström",
-            "sv": "Holmström"
+            "default": "Svechnikov",
+            "cs": "Svečnikov",
+            "fi": "Svetshnikov",
+            "sk": "Svečnikov"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8481601.png",
-          "teamAbbrev": "NYI",
-          "sweaterNumber": 92,
-          "position": "R",
-          "category": "goals",
-          "value": 11
-        },
-        {
-          "id": 8478427,
-          "firstName": {
-            "default": "Sebastian"
-          },
-          "lastName": {
-            "default": "Aho"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8478427.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482809,
+              "name": {
+                "default": "J. Blake"
+              },
+              "assistsToDate": 20
+            },
+            {
+              "playerId": 8476906,
+              "name": {
+                "default": "S. Gostisbehere"
+              },
+              "assistsToDate": 21
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480830.png",
           "teamAbbrev": "CAR",
-          "sweaterNumber": 20,
-          "position": "C",
-          "category": "goals",
-          "value": 16
+          "goalsToDate": 15,
+          "awayScore": 0,
+          "homeScore": 1,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/andrei-svechnikov-with-a-powerplay-goal-vs-new-york-islanders-6409591034112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/andrei-svechnikov-with-a-powerplay-goal-vs-les-islanders-de-new-york-6409590656112",
+          "highlightClip": 6409591034112,
+          "highlightClipFr": 6409590656112,
+          "discreteClip": 6409591115112,
+          "discreteClipFr": 6409590250112
         },
         {
-          "id": 8485366,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "08:01",
+          "playerId": 8477500,
+          "name": {
+            "default": "B. Horvat"
+          },
           "firstName": {
-            "default": "Matthew"
+            "default": "Bo"
           },
           "lastName": {
-            "default": "Schaefer"
+            "default": "Horvat"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8485366.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8477018,
+              "name": {
+                "default": "B. Hutton"
+              },
+              "assistsToDate": 4
+            },
+            {
+              "playerId": 8479378,
+              "name": {
+                "default": "L. Stanley"
+              },
+              "assistsToDate": 7
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8477500.png",
           "teamAbbrev": "NYI",
-          "sweaterNumber": 48,
-          "position": "D",
-          "category": "assists",
-          "value": 17
+          "goalsToDate": 11,
+          "awayScore": 1,
+          "homeScore": 1,
+          "strength": "sh",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyi-car-horvat-scores-shg-against-brandon-bussi-6409591548112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyi-car-horvat-marque-un-but-en-i-n-contre-brandon-bussi-6409590376112",
+          "highlightClip": 6409591548112,
+          "highlightClipFr": 6409590376112,
+          "discreteClip": 6409591058112,
+          "discreteClipFr": 6409590372112
         },
         {
-          "id": 8478427,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "19:17",
+          "playerId": 8476292,
+          "name": {
+            "default": "O. Palat",
+            "cs": "O. Palát",
+            "sk": "O. Palát"
+          },
           "firstName": {
-            "default": "Sebastian"
+            "default": "Ondrej",
+            "cs": "Ondřej",
+            "sk": "Ondřej"
           },
           "lastName": {
-            "default": "Aho"
+            "default": "Palat",
+            "cs": "Palát",
+            "sk": "Palát"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8478427.png",
-          "teamAbbrev": "CAR",
-          "sweaterNumber": 20,
-          "position": "C",
-          "category": "assists",
-          "value": 25
-        },
-        {
-          "id": 8478009,
-          "firstName": {
-            "default": "Ilya",
-            "cs": "Ilja",
-            "fi": "Ilja",
-            "sk": "Ilja"
-          },
-          "lastName": {
-            "default": "Sorokin"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8478009.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8476419,
+              "name": {
+                "default": "J. Pageau"
+              },
+              "assistsToDate": 9
+            },
+            {
+              "playerId": 8479378,
+              "name": {
+                "default": "L. Stanley"
+              },
+              "assistsToDate": 8
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8476292.png",
           "teamAbbrev": "NYI",
-          "sweaterNumber": 30,
-          "position": "G",
-          "category": "wins",
-          "value": 12
-        },
-        {
-          "id": 8481611,
-          "firstName": {
-            "default": "Pyotr",
-            "cs": "Pjotr",
-            "fi": "Pjotr",
-            "sk": "Pjotr"
-          },
-          "lastName": {
-            "default": "Kochetkov",
-            "fi": "Kotshetkov"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8481611.png",
-          "teamAbbrev": "CAR",
-          "sweaterNumber": 52,
-          "position": "G",
-          "category": "wins",
-          "value": 15
+          "goalsToDate": 5,
+          "awayScore": 2,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyi-car-palat-scores-goal-against-brandon-bussi-6409594282112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyi-car-palat-marque-un-but-contre-brandon-bussi-6409595747112",
+          "highlightClip": 6409594282112,
+          "highlightClipFr": 6409595747112,
+          "discreteClip": 6409594488112,
+          "discreteClipFr": 6409594384112
         }
       ]
     },
@@ -726,6 +937,10 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
         "odds": [
           {
+            "providerId": 3,
+            "value": "1.74"
+          },
+          {
             "providerId": 6,
             "value": "2.10"
           },
@@ -734,16 +949,12 @@
             "value": "-135"
           },
           {
-            "providerId": 3,
-            "value": "1.74"
+            "providerId": 7,
+            "value": "-134"
           },
           {
             "providerId": 8,
-            "value": "-138"
-          },
-          {
-            "providerId": 7,
-            "value": "-134"
+            "value": "-139"
           },
           {
             "providerId": 10,
@@ -761,6 +972,10 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
         "odds": [
           {
+            "providerId": 3,
+            "value": "2.13"
+          },
+          {
             "providerId": 6,
             "value": "1.74"
           },
@@ -769,16 +984,12 @@
             "value": "+114"
           },
           {
-            "providerId": 3,
-            "value": "2.13"
+            "providerId": 7,
+            "value": "+112"
           },
           {
             "providerId": 8,
             "value": "+113"
-          },
-          {
-            "providerId": 7,
-            "value": "+112"
           },
           {
             "providerId": 10,
@@ -939,7 +1150,7 @@
           "sequenceNumber": 430
         }
       ],
-      "gameState": "PRE",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 3,
@@ -947,34 +1158,9 @@
           "default": "Rangers"
         },
         "abbrev": "NYR",
-        "record": "15-14-2",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-        "odds": [
-          {
-            "providerId": 6,
-            "value": "1.78"
-          },
-          {
-            "providerId": 9,
-            "value": "+114"
-          },
-          {
-            "providerId": 7,
-            "value": "+108"
-          },
-          {
-            "providerId": 8,
-            "value": "+110"
-          },
-          {
-            "providerId": 3,
-            "value": "2.10"
-          },
-          {
-            "providerId": 10,
-            "value": "2.65"
-          }
-        ]
+        "score": 4,
+        "sog": 17,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
       },
       "homeTeam": {
         "id": 17,
@@ -982,130 +1168,355 @@
           "default": "Red Wings"
         },
         "abbrev": "DET",
-        "record": "10-17-3",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-        "odds": [
-          {
-            "providerId": 6,
-            "value": "2.05"
-          },
-          {
-            "providerId": 9,
-            "value": "-135"
-          },
-          {
-            "providerId": 7,
-            "value": "-130"
-          },
-          {
-            "providerId": 8,
-            "value": "-135"
-          },
-          {
-            "providerId": 3,
-            "value": "1.76"
-          },
-          {
-            "providerId": 10,
-            "value": "2.25"
-          }
-        ]
+        "score": 3,
+        "sog": 24,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
       },
       "gameCenterLink": "/gamecenter/nyr-vs-det/2026/12/11/2026020510",
+      "clock": {
+        "timeRemaining": "04:54",
+        "secondsRemaining": 294,
+        "running": false,
+        "inIntermission": true
+      },
       "neutralSite": false,
       "venueTimezone": "America/Detroit",
-      "ticketsLink": "https://www.ticketmaster.com/event/080064EED7F7800A?brand=nhl&wt.mc_id=NHL_LEAGUE_DET_SCORES_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_DET&utm_content=SCORES_PG_GM17",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/080064EED7F7800A?brand=nhl&wt.mc_id=NHL_LEAGUE_DET_SCORES_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_DET&utm_content=SCORES_PG_GM17",
-      "teamLeaders": [
+      "period": 2,
+      "periodDescriptor": {
+        "number": 2,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
         {
-          "id": 8482109,
-          "firstName": {
-            "default": "Alexis"
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
           },
-          "lastName": {
-            "default": "Lafrenière"
+          "timeInPeriod": "03:10",
+          "playerId": 8479323,
+          "name": {
+            "default": "A. Fox"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482109.png",
-          "teamAbbrev": "NYR",
-          "sweaterNumber": 13,
-          "position": "L",
-          "category": "goals",
-          "value": 11
-        },
-        {
-          "id": 8482078,
-          "firstName": {
-            "default": "Lucas"
-          },
-          "lastName": {
-            "default": "Raymond"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482078.png",
-          "teamAbbrev": "DET",
-          "sweaterNumber": 23,
-          "position": "L",
-          "category": "goals",
-          "value": 11
-        },
-        {
-          "id": 8479323,
           "firstName": {
             "default": "Adam"
           },
           "lastName": {
             "default": "Fox"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8475765,
+              "name": {
+                "default": "V. Tarasenko"
+              },
+              "assistsToDate": 1
+            },
+            {
+              "playerId": 8482109,
+              "name": {
+                "default": "A. Lafrenière"
+              },
+              "assistsToDate": 17
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
           "teamAbbrev": "NYR",
-          "sweaterNumber": 23,
-          "position": "D",
-          "category": "assists",
-          "value": 29
+          "goalsToDate": 3,
+          "awayScore": 1,
+          "homeScore": 0,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyr-det-fox-scores-ppg-against-daniil-tarasov-6409591220112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-det-fox-marque-un-but-en-a-n-contre-daniil-tarasov-6409591216112",
+          "highlightClip": 6409591220112,
+          "highlightClipFr": 6409591216112,
+          "discreteClip": 6409591313112,
+          "discreteClipFr": 6409591412112
         },
         {
-          "id": 8482078,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "12:45",
+          "playerId": 8482157,
+          "name": {
+            "default": "W. Cuylle"
+          },
+          "firstName": {
+            "default": "Will"
+          },
+          "lastName": {
+            "default": "Cuylle"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8479323,
+              "name": {
+                "default": "A. Fox"
+              },
+              "assistsToDate": 30
+            },
+            {
+              "playerId": 8476468,
+              "name": {
+                "default": "J. Miller"
+              },
+              "assistsToDate": 19
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482157.png",
+          "teamAbbrev": "NYR",
+          "goalsToDate": 11,
+          "awayScore": 2,
+          "homeScore": 0,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyr-det-cuylle-scores-goal-against-daniil-tarasov-6409590975112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-det-cuylle-marque-un-but-contre-daniil-tarasov-6409590691112",
+          "highlightClip": 6409590975112,
+          "highlightClipFr": 6409590691112,
+          "discreteClip": 6409592143112,
+          "discreteClipFr": 6409592717112
+        },
+        {
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "17:49",
+          "playerId": 8478882,
+          "name": {
+            "default": "V. Gavrikov"
+          },
+          "firstName": {
+            "default": "Vladislav"
+          },
+          "lastName": {
+            "default": "Gavrikov"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482157,
+              "name": {
+                "default": "W. Cuylle"
+              },
+              "assistsToDate": 7
+            },
+            {
+              "playerId": 8475765,
+              "name": {
+                "default": "V. Tarasenko"
+              },
+              "assistsToDate": 2
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8478882.png",
+          "teamAbbrev": "NYR",
+          "goalsToDate": 3,
+          "awayScore": 3,
+          "homeScore": 0,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyr-det-gavrikov-scores-goal-against-daniil-tarasov-6409591958112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-det-gavrikov-marque-un-but-contre-daniil-tarasov-6409591093112",
+          "highlightClip": 6409591958112,
+          "highlightClipFr": 6409591093112,
+          "discreteClip": 6409592730112,
+          "discreteClipFr": 6409592633112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "08:15",
+          "playerId": 8476459,
+          "name": {
+            "default": "M. Zibanejad"
+          },
+          "firstName": {
+            "default": "Mika"
+          },
+          "lastName": {
+            "default": "Zibanejad"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482109,
+              "name": {
+                "default": "A. Lafrenière"
+              },
+              "assistsToDate": 18
+            },
+            {
+              "playerId": 8476468,
+              "name": {
+                "default": "J. Miller"
+              },
+              "assistsToDate": 20
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476459.png",
+          "teamAbbrev": "NYR",
+          "goalsToDate": 10,
+          "awayScore": 4,
+          "homeScore": 0,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyr-det-zibanejad-scores-ppg-against-daniil-tarasov-6409592502112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-det-zibanejad-marque-un-but-en-a-n-contre-daniil-tarasov-6409593835112",
+          "highlightClip": 6409592502112,
+          "highlightClipFr": 6409593835112,
+          "discreteClip": 6409592365112,
+          "discreteClipFr": 6409592193112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "08:48",
+          "playerId": 8482078,
+          "name": {
+            "default": "L. Raymond"
+          },
           "firstName": {
             "default": "Lucas"
           },
           "lastName": {
             "default": "Raymond"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482078.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8478042,
+              "name": {
+                "default": "V. Arvidsson"
+              },
+              "assistsToDate": 12
+            },
+            {
+              "playerId": 8482171,
+              "name": {
+                "default": "W. Wallinder"
+              },
+              "assistsToDate": 5
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482078.png",
           "teamAbbrev": "DET",
-          "sweaterNumber": 23,
-          "position": "L",
-          "category": "assists",
-          "value": 16
+          "goalsToDate": 12,
+          "awayScore": 4,
+          "homeScore": 1,
+          "strength": "ev"
         },
         {
-          "id": 8482193,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "09:34",
+          "playerId": 8477456,
+          "name": {
+            "default": "J. Compher"
+          },
           "firstName": {
-            "default": "Dylan"
+            "default": "J.T."
           },
           "lastName": {
-            "default": "Garand"
+            "default": "Compher"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482193.png",
-          "teamAbbrev": "NYR",
-          "sweaterNumber": 33,
-          "position": "G",
-          "category": "wins",
-          "value": 8
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8483464,
+              "name": {
+                "default": "M. Kasper"
+              },
+              "assistsToDate": 4
+            },
+            {
+              "playerId": 8481542,
+              "name": {
+                "default": "M. Seider"
+              },
+              "assistsToDate": 17
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8477456.png",
+          "teamAbbrev": "DET",
+          "goalsToDate": 6,
+          "awayScore": 4,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyr-det-compher-scores-goal-against-joonas-korpisalo-6409593772112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-det-compher-marque-un-but-contre-joonas-korpisalo-6409593386112",
+          "highlightClip": 6409593772112,
+          "highlightClipFr": 6409593386112,
+          "discreteClip": 6409593637112,
+          "discreteClipFr": 6409593641112
         },
         {
-          "id": 8476434,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "13:35",
+          "playerId": 8479337,
+          "name": {
+            "default": "A. DeBrincat"
+          },
           "firstName": {
-            "default": "John"
+            "default": "Alex"
           },
           "lastName": {
-            "default": "Gibson"
+            "default": "DeBrincat"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8476434.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8484471,
+              "name": {
+                "default": "E. Finnie"
+              },
+              "assistsToDate": 6
+            },
+            {
+              "playerId": 8482078,
+              "name": {
+                "default": "L. Raymond"
+              },
+              "assistsToDate": 17
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8479337.png",
           "teamAbbrev": "DET",
-          "sweaterNumber": 36,
-          "position": "G",
-          "category": "wins",
-          "value": 5
+          "goalsToDate": 10,
+          "awayScore": 4,
+          "homeScore": 3,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyr-det-debrincat-scores-ppg-against-joonas-korpisalo-6409593000112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyr-det-debrincat-marque-un-but-en-a-n-contre-joonas-korpisalo-6409595148112",
+          "highlightClip": 6409593000112,
+          "highlightClipFr": 6409595148112,
+          "discreteClip": 6409594470112,
+          "discreteClipFr": 6409594950112
         }
       ]
     },
@@ -1141,7 +1552,7 @@
           "sequenceNumber": 402
         }
       ],
-      "gameState": "PRE",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 20,
@@ -1149,34 +1560,9 @@
           "default": "Flames"
         },
         "abbrev": "CGY",
-        "record": "14-17-2",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-        "odds": [
-          {
-            "providerId": 3,
-            "value": "2.72"
-          },
-          {
-            "providerId": 9,
-            "value": "+180"
-          },
-          {
-            "providerId": 7,
-            "value": "+172"
-          },
-          {
-            "providerId": 8,
-            "value": "+176"
-          },
-          {
-            "providerId": 6,
-            "value": "2.68"
-          },
-          {
-            "providerId": 10,
-            "value": "3.65"
-          }
-        ]
+        "score": 0,
+        "sog": 22,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
       },
       "homeTeam": {
         "id": 4,
@@ -1184,137 +1570,156 @@
           "default": "Flyers"
         },
         "abbrev": "PHI",
-        "record": "10-17-6",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-        "odds": [
-          {
-            "providerId": 3,
-            "value": "1.47"
-          },
-          {
-            "providerId": 9,
-            "value": "-218"
-          },
-          {
-            "providerId": 7,
-            "value": "-210"
-          },
-          {
-            "providerId": 8,
-            "value": "-219"
-          },
-          {
-            "providerId": 6,
-            "value": "1.47"
-          },
-          {
-            "providerId": 10,
-            "value": "1.75"
-          }
-        ]
+        "score": 3,
+        "sog": 20,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
       },
       "gameCenterLink": "/gamecenter/cgy-vs-phi/2026/12/11/2026020511",
+      "clock": {
+        "timeRemaining": "01:25",
+        "secondsRemaining": 85,
+        "running": false,
+        "inIntermission": true
+      },
       "neutralSite": false,
       "venueTimezone": "US/Eastern",
-      "ticketsLink": "https://www.ticketmaster.com/event/300064EEEED3E1BE?brand=nhl&wt.mc_id=NHL_LEAGUE_PHI_SCORES_PG_GM16&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_PHI&utm_content=SCORES_PG_GM16",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/300064EEEED3E1BE?brand=nhl&wt.mc_id=NHL_LEAGUE_PHI_SCORES_PG_GM16&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_PHI&utm_content=SCORES_PG_GM16",
-      "teamLeaders": [
+      "period": 2,
+      "periodDescriptor": {
+        "number": 2,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
         {
-          "id": 8480797,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "05:00",
+          "playerId": 8480015,
+          "name": {
+            "default": "O. Tippett"
+          },
           "firstName": {
-            "default": "Joel"
+            "default": "Owen"
           },
           "lastName": {
-            "default": "Farabee"
+            "default": "Tippett"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8480797.png",
-          "teamAbbrev": "CGY",
-          "sweaterNumber": 86,
-          "position": "L",
-          "category": "goals",
-          "value": 11
-        },
-        {
-          "id": 8484387,
-          "firstName": {
-            "default": "Matvei",
-            "cs": "Matvej",
-            "sk": "Matvej"
-          },
-          "lastName": {
-            "default": "Michkov",
-            "cs": "Mičkov",
-            "fi": "Mitshkov",
-            "sk": "Mičkov"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484387.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8481122,
+              "name": {
+                "default": "S. Benoit"
+              },
+              "assistsToDate": 2
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8480015.png",
           "teamAbbrev": "PHI",
-          "sweaterNumber": 39,
-          "position": "R",
-          "category": "goals",
-          "value": 14
+          "goalsToDate": 6,
+          "awayScore": 0,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/cgy-phi-tippett-scores-goal-against-devin-cooley-6409591321112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cgy-phi-tippett-marque-un-but-contre-devin-cooley-6409589670112",
+          "highlightClip": 6409591321112,
+          "highlightClipFr": 6409589670112,
+          "discreteClip": 6409590461112,
+          "discreteClipFr": 6409590462112
         },
         {
-          "id": 8480797,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "09:19",
+          "playerId": 8482159,
+          "name": {
+            "default": "T. Foerster"
+          },
           "firstName": {
-            "default": "Joel"
+            "default": "Tyson"
           },
           "lastName": {
-            "default": "Farabee"
+            "default": "Foerster"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8480797.png",
-          "teamAbbrev": "CGY",
-          "sweaterNumber": 86,
-          "position": "L",
-          "category": "assists",
-          "value": 16
-        },
-        {
-          "id": 8482142,
-          "firstName": {
-            "default": "Jamie"
-          },
-          "lastName": {
-            "default": "Drysdale"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482142.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482142,
+              "name": {
+                "default": "J. Drysdale"
+              },
+              "assistsToDate": 16
+            },
+            {
+              "playerId": 8484142,
+              "name": {
+                "default": "D. Barkey"
+              },
+              "assistsToDate": 13
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482159.png",
           "teamAbbrev": "PHI",
-          "sweaterNumber": 9,
-          "position": "D",
-          "category": "assists",
-          "value": 15
+          "goalsToDate": 7,
+          "awayScore": 0,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/cgy-phi-foerster-scores-goal-against-devin-cooley-6409591138112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cgy-phi-foerster-marque-un-but-contre-devin-cooley-6409592021112",
+          "highlightClip": 6409591138112,
+          "highlightClipFr": 6409592021112,
+          "discreteClip": 6409590561112,
+          "discreteClipFr": 6409590165112
         },
         {
-          "id": 8481692,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "14:45",
+          "playerId": 8482159,
+          "name": {
+            "default": "T. Foerster"
+          },
           "firstName": {
-            "default": "Dustin"
+            "default": "Tyson"
           },
           "lastName": {
-            "default": "Wolf"
+            "default": "Foerster"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481692.png",
-          "teamAbbrev": "CGY",
-          "sweaterNumber": 32,
-          "position": "G",
-          "category": "wins",
-          "value": 7
-        },
-        {
-          "id": 8478435,
-          "firstName": {
-            "default": "Dan"
-          },
-          "lastName": {
-            "default": "Vladar",
-            "cs": "Vladař",
-            "sk": "Vladař"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8478435.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8483787,
+              "name": {
+                "default": "C. Knuble"
+              },
+              "assistsToDate": 2
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482159.png",
           "teamAbbrev": "PHI",
-          "sweaterNumber": 80,
-          "position": "G",
-          "category": "wins",
-          "value": 5
+          "goalsToDate": 8,
+          "goalInGame": 2,
+          "awayScore": 0,
+          "homeScore": 3,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/cgy-phi-foerster-scores-goal-against-devin-cooley-6409594368112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cgy-phi-foerster-marque-un-but-contre-devin-cooley-6409594945112",
+          "highlightClip": 6409594368112,
+          "highlightClipFr": 6409594945112,
+          "discreteClip": 6409593797112,
+          "discreteClipFr": 6409593979112
         }
       ]
     },
@@ -1363,7 +1768,7 @@
           "sequenceNumber": 434
         }
       ],
-      "gameState": "PRE",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 2,
@@ -1371,34 +1776,9 @@
           "default": "Islanders"
         },
         "abbrev": "NYI",
-        "record": "14-11-6",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-        "odds": [
-          {
-            "providerId": 3,
-            "value": "4.16"
-          },
-          {
-            "providerId": 9,
-            "value": "+310"
-          },
-          {
-            "providerId": 7,
-            "value": "+315"
-          },
-          {
-            "providerId": 8,
-            "value": "+325"
-          },
-          {
-            "providerId": 6,
-            "value": "4.20"
-          },
-          {
-            "providerId": 10,
-            "value": "6.00"
-          }
-        ]
+        "score": 2,
+        "sog": 21,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
       },
       "homeTeam": {
         "id": 12,
@@ -1406,141 +1786,183 @@
           "default": "Hurricanes"
         },
         "abbrev": "CAR",
-        "record": "23-4-3",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-        "odds": [
-          {
-            "providerId": 3,
-            "value": "1.24"
-          },
-          {
-            "providerId": 9,
-            "value": "-395"
-          },
-          {
-            "providerId": 7,
-            "value": "-410"
-          },
-          {
-            "providerId": 8,
-            "value": "-431"
-          },
-          {
-            "providerId": 6,
-            "value": "1.22"
-          },
-          {
-            "providerId": 10,
-            "value": "1.40"
-          }
-        ]
+        "score": 1,
+        "sog": 22,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
       },
       "gameCenterLink": "/gamecenter/nyi-vs-car/2026/12/11/2026020512",
+      "clock": {
+        "timeRemaining": "07:42",
+        "secondsRemaining": 462,
+        "running": false,
+        "inIntermission": true
+      },
       "neutralSite": false,
       "venueTimezone": "US/Eastern",
-      "ticketsLink": "https://www.ticketmaster.com/event/2D0064F4BD87D21F?brand=nhl&wt.mc_id=NHL_LEAGUE_CAR_SCORES_PG_GM15&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_CAR&utm_content=SCORES_PG_GM15",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/2D0064F4BD87D21F?brand=nhl&wt.mc_id=NHL_LEAGUE_CAR_SCORES_PG_GM15&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_CAR&utm_content=SCORES_PG_GM15",
-      "teamLeaders": [
+      "period": 2,
+      "periodDescriptor": {
+        "number": 2,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
         {
-          "id": 8481601,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "01:31",
+          "playerId": 8480830,
+          "name": {
+            "default": "A. Svechnikov",
+            "cs": "A. Svečnikov",
+            "fi": "A. Svetshnikov",
+            "sk": "A. Svečnikov"
+          },
           "firstName": {
-            "default": "Simon"
+            "default": "Andrei",
+            "cs": "Andrej",
+            "sk": "Andrej"
           },
           "lastName": {
-            "default": "Holmstrom",
-            "cs": "Holmström",
-            "fi": "Holmström",
-            "sk": "Holmström",
-            "sv": "Holmström"
+            "default": "Svechnikov",
+            "cs": "Svečnikov",
+            "fi": "Svetshnikov",
+            "sk": "Svečnikov"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8481601.png",
-          "teamAbbrev": "NYI",
-          "sweaterNumber": 92,
-          "position": "R",
-          "category": "goals",
-          "value": 11
-        },
-        {
-          "id": 8478427,
-          "firstName": {
-            "default": "Sebastian"
-          },
-          "lastName": {
-            "default": "Aho"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8478427.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482809,
+              "name": {
+                "default": "J. Blake"
+              },
+              "assistsToDate": 20
+            },
+            {
+              "playerId": 8476906,
+              "name": {
+                "default": "S. Gostisbehere"
+              },
+              "assistsToDate": 21
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480830.png",
           "teamAbbrev": "CAR",
-          "sweaterNumber": 20,
-          "position": "C",
-          "category": "goals",
-          "value": 16
+          "goalsToDate": 15,
+          "awayScore": 0,
+          "homeScore": 1,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/andrei-svechnikov-with-a-powerplay-goal-vs-new-york-islanders-6409591034112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/andrei-svechnikov-with-a-powerplay-goal-vs-les-islanders-de-new-york-6409590656112",
+          "highlightClip": 6409591034112,
+          "highlightClipFr": 6409590656112,
+          "discreteClip": 6409591115112,
+          "discreteClipFr": 6409590250112
         },
         {
-          "id": 8485366,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "08:01",
+          "playerId": 8477500,
+          "name": {
+            "default": "B. Horvat"
+          },
           "firstName": {
-            "default": "Matthew"
+            "default": "Bo"
           },
           "lastName": {
-            "default": "Schaefer"
+            "default": "Horvat"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8485366.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8477018,
+              "name": {
+                "default": "B. Hutton"
+              },
+              "assistsToDate": 4
+            },
+            {
+              "playerId": 8479378,
+              "name": {
+                "default": "L. Stanley"
+              },
+              "assistsToDate": 7
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8477500.png",
           "teamAbbrev": "NYI",
-          "sweaterNumber": 48,
-          "position": "D",
-          "category": "assists",
-          "value": 17
+          "goalsToDate": 11,
+          "awayScore": 1,
+          "homeScore": 1,
+          "strength": "sh",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyi-car-horvat-scores-shg-against-brandon-bussi-6409591548112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyi-car-horvat-marque-un-but-en-i-n-contre-brandon-bussi-6409590376112",
+          "highlightClip": 6409591548112,
+          "highlightClipFr": 6409590376112,
+          "discreteClip": 6409591058112,
+          "discreteClipFr": 6409590372112
         },
         {
-          "id": 8478427,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "19:17",
+          "playerId": 8476292,
+          "name": {
+            "default": "O. Palat",
+            "cs": "O. Palát",
+            "sk": "O. Palát"
+          },
           "firstName": {
-            "default": "Sebastian"
+            "default": "Ondrej",
+            "cs": "Ondřej",
+            "sk": "Ondřej"
           },
           "lastName": {
-            "default": "Aho"
+            "default": "Palat",
+            "cs": "Palát",
+            "sk": "Palát"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8478427.png",
-          "teamAbbrev": "CAR",
-          "sweaterNumber": 20,
-          "position": "C",
-          "category": "assists",
-          "value": 25
-        },
-        {
-          "id": 8478009,
-          "firstName": {
-            "default": "Ilya",
-            "cs": "Ilja",
-            "fi": "Ilja",
-            "sk": "Ilja"
-          },
-          "lastName": {
-            "default": "Sorokin"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8478009.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8476419,
+              "name": {
+                "default": "J. Pageau"
+              },
+              "assistsToDate": 9
+            },
+            {
+              "playerId": 8479378,
+              "name": {
+                "default": "L. Stanley"
+              },
+              "assistsToDate": 8
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8476292.png",
           "teamAbbrev": "NYI",
-          "sweaterNumber": 30,
-          "position": "G",
-          "category": "wins",
-          "value": 12
-        },
-        {
-          "id": 8481611,
-          "firstName": {
-            "default": "Pyotr",
-            "cs": "Pjotr",
-            "fi": "Pjotr",
-            "sk": "Pjotr"
-          },
-          "lastName": {
-            "default": "Kochetkov",
-            "fi": "Kotshetkov"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8481611.png",
-          "teamAbbrev": "CAR",
-          "sweaterNumber": 52,
-          "position": "G",
-          "category": "wins",
-          "value": 15
+          "goalsToDate": 5,
+          "awayScore": 2,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/nyi-car-palat-scores-goal-against-brandon-bussi-6409594282112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/nyi-car-palat-marque-un-but-contre-brandon-bussi-6409595747112",
+          "highlightClip": 6409594282112,
+          "highlightClipFr": 6409595747112,
+          "discreteClip": 6409594488112,
+          "discreteClipFr": 6409594384112
         }
       ]
     },
@@ -1606,6 +2028,10 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
         "odds": [
           {
+            "providerId": 3,
+            "value": "1.74"
+          },
+          {
             "providerId": 6,
             "value": "2.10"
           },
@@ -1614,16 +2040,12 @@
             "value": "-135"
           },
           {
-            "providerId": 3,
-            "value": "1.74"
+            "providerId": 7,
+            "value": "-134"
           },
           {
             "providerId": 8,
-            "value": "-138"
-          },
-          {
-            "providerId": 7,
-            "value": "-134"
+            "value": "-139"
           },
           {
             "providerId": 10,
@@ -1641,6 +2063,10 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
         "odds": [
           {
+            "providerId": 3,
+            "value": "2.13"
+          },
+          {
             "providerId": 6,
             "value": "1.74"
           },
@@ -1649,16 +2075,12 @@
             "value": "+114"
           },
           {
-            "providerId": 3,
-            "value": "2.13"
+            "providerId": 7,
+            "value": "+112"
           },
           {
             "providerId": 8,
             "value": "+113"
-          },
-          {
-            "providerId": 7,
-            "value": "+112"
           },
           {
             "providerId": 10,
@@ -29325,604 +29747,6 @@
       ]
     },
     {
-      "id": "8",
-      "displayName": "Los Angeles Kings",
-      "injuries": [
-        {
-          "id": "600881",
-          "longComment": "Gustafsson will miss at least the next three games, starting with Monday's matchup against Montreal, after landing on injured reserve. He suffered an upper-body injury in Saturday's 4-2 loss to Ottawa. Gustafsson has two goals, nine points, 16 shots on net and 16 blocked shots in 16 appearances this season.",
-          "shortComment": "Gustafsson (upper body) was placed on injured reserve Monday, per the NHL media site.",
-          "status": "Injured Reserve",
-          "date": "2026-11-23T22:00Z",
-          "athlete": {
-            "firstName": "Erik",
-            "lastName": "Gustafsson",
-            "displayName": "Erik Gustafsson",
-            "shortName": "E. Gustafsson",
-            "links": [
-              {
-                "language": "en-US",
-                "rel": [
-                  "playercard",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/_/id/3891922",
-                "text": "Player Card",
-                "shortText": "Player Card",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "stats",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/stats/_/id/3891922/erik-gustafsson",
-                "text": "Stats",
-                "shortText": "Stats",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "stats",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3891922&section=stats",
-                "text": "Stats",
-                "shortText": "Stats",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "splits",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/splits/_/id/3891922/erik-gustafsson",
-                "text": "Splits",
-                "shortText": "Splits",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "gamelog",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/gamelog/_/id/3891922/erik-gustafsson",
-                "text": "Game Log",
-                "shortText": "Game Log",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "gamelog",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3891922&section=gamelog",
-                "text": "Game Log",
-                "shortText": "Game Log",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "news",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/news/_/id/3891922/erik-gustafsson",
-                "text": "News",
-                "shortText": "News",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "news",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3891922&section=news",
-                "text": "News",
-                "shortText": "News",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "bio",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/bio/_/id/3891922/erik-gustafsson",
-                "text": "Bio",
-                "shortText": "Bio",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "bio",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3891922&section=bio",
-                "text": "Bio",
-                "shortText": "Bio",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "overview",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/_/id/3891922/erik-gustafsson",
-                "text": "Overview",
-                "shortText": "Overview",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "overview",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3891922",
-                "text": "Overview",
-                "shortText": "Overview",
-                "isExternal": false,
-                "isPremium": false
-              }
-            ],
-            "headshot": {
-              "href": "https://a.espncdn.com/i/headshots/nhl/players/full/3891922.png",
-              "alt": "Erik Gustafsson"
-            },
-            "position": {
-              "id": "4",
-              "name": "Defense",
-              "displayName": "Defense",
-              "abbreviation": "D",
-              "leaf": true
-            },
-            "team": {
-              "id": "8",
-              "uid": "s:70~l:90~t:8",
-              "slug": "los-angeles-kings",
-              "name": "Kings",
-              "abbreviation": "LA",
-              "displayName": "Los Angeles Kings",
-              "logos": [
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "default"
-                  ],
-                  "lastUpdated": "2025-09-25T18:32Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/la.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "dark"
-                  ],
-                  "lastUpdated": "2025-09-25T18:28Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "scoreboard"
-                  ],
-                  "lastUpdated": "2025-09-25T18:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/la.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "scoreboard",
-                    "dark"
-                  ],
-                  "lastUpdated": "2025-09-25T18:28Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/primary_logo_on_white_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_white_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/primary_logo_on_black_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_black_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/primary_logo_on_primary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_primary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/primary_logo_on_secondary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_secondary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/primary_logo_black.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_black"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/primary_logo_white.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_white"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/secondary_logo_on_white_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_white_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/secondary_logo_on_black_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_black_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/secondary_logo_on_primary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_primary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/secondary_logo_on_secondary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_secondary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/secondary_logo_black.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_black"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/47ce4014-1c1f-c67f-bfe6-ec95d5f57a87/logos/secondary_logo_white.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_white"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                }
-              ],
-              "links": [
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "clubhouse",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/_/name/la/los-angeles-kings",
-                  "text": "Clubhouse",
-                  "shortText": "Clubhouse",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "clubhouse",
-                    "mobile",
-                    "team"
-                  ],
-                  "href": "https://m.espn.com/nhl/clubhouse?teamId=8",
-                  "text": "Clubhouse",
-                  "shortText": "Clubhouse",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "roster",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/roster/_/name/la/los-angeles-kings",
-                  "text": "Roster",
-                  "shortText": "Roster",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "roster",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:8&section=roster",
-                  "text": "Roster",
-                  "shortText": "Roster",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "stats",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/stats/_/name/la/los-angeles-kings",
-                  "text": "Statistics",
-                  "shortText": "Statistics",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "stats",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:8&section=stats",
-                  "text": "Statistics",
-                  "shortText": "Statistics",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "schedule",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/schedule/_/name/la",
-                  "text": "Schedule",
-                  "shortText": "Schedule",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "schedule",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:8&section=scores",
-                  "text": "Schedule",
-                  "shortText": "Schedule",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "photos",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/photos/_/name/la",
-                  "text": "photos",
-                  "shortText": "photos",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "tickets",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.vividseats.com/los-angeles-kings-tickets--sports-nhl-hockey/performer/482?wsUser=717",
-                  "text": "Tickets",
-                  "shortText": "Tickets",
-                  "isExternal": true,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "transactions",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/transactions/_/name/la",
-                  "text": "Transactions",
-                  "shortText": "Transactions",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "injuries",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/injuries/_/name/la",
-                  "text": "Injuries",
-                  "shortText": "Injuries",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "depthchart",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/line-combo/_/name/la",
-                  "text": "Line Combo",
-                  "shortText": "Line Combo",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "depthchart",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:8&section=depthchart",
-                  "text": "Line Combo",
-                  "shortText": "Line Combo",
-                  "isExternal": false,
-                  "isPremium": false
-                }
-              ]
-            },
-            "notes": {
-              "items": []
-            },
-            "status": {
-              "id": "1",
-              "name": "Active",
-              "type": "active",
-              "abbreviation": "Active"
-            }
-          },
-          "source": {
-            "id": "1",
-            "description": "basic/manual",
-            "state": "basic"
-          },
-          "type": {
-            "id": "5",
-            "name": "INJURY_STATUS_IR",
-            "description": "Injured Reserve",
-            "abbreviation": "IR"
-          },
-          "details": {
-            "fantasyStatus": {
-              "description": "IR",
-              "abbreviation": "IR"
-            },
-            "type": "Hand",
-            "detail": "Fracture",
-            "side": "Not Specified",
-            "returnDate": "2026-12-20"
-          }
-        }
-      ]
-    },
-    {
       "id": "30",
       "displayName": "Minnesota Wild",
       "injuries": [
@@ -55926,596 +55750,6 @@
             "detail": "Surgery",
             "side": "Not Specified",
             "returnDate": "2027-05-01"
-          }
-        },
-        {
-          "id": "601511",
-          "longComment": "ir",
-          "shortComment": "ir",
-          "status": "Injured Reserve",
-          "date": "2026-11-28T17:09Z",
-          "athlete": {
-            "firstName": "Philipp",
-            "lastName": "Grubauer",
-            "displayName": "Philipp Grubauer",
-            "shortName": "P. Grubauer",
-            "links": [
-              {
-                "language": "en-US",
-                "rel": [
-                  "playercard",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/_/id/5657",
-                "text": "Player Card",
-                "shortText": "Player Card",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "stats",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/stats/_/id/5657/philipp-grubauer",
-                "text": "Stats",
-                "shortText": "Stats",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "stats",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5657&section=stats",
-                "text": "Stats",
-                "shortText": "Stats",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "splits",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/splits/_/id/5657/philipp-grubauer",
-                "text": "Splits",
-                "shortText": "Splits",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "gamelog",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/gamelog/_/id/5657/philipp-grubauer",
-                "text": "Game Log",
-                "shortText": "Game Log",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "gamelog",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5657&section=gamelog",
-                "text": "Game Log",
-                "shortText": "Game Log",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "news",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/news/_/id/5657/philipp-grubauer",
-                "text": "News",
-                "shortText": "News",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "news",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5657&section=news",
-                "text": "News",
-                "shortText": "News",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "bio",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/bio/_/id/5657/philipp-grubauer",
-                "text": "Bio",
-                "shortText": "Bio",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "bio",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5657&section=bio",
-                "text": "Bio",
-                "shortText": "Bio",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "overview",
-                  "desktop",
-                  "athlete"
-                ],
-                "href": "https://www.espn.com/nhl/player/_/id/5657/philipp-grubauer",
-                "text": "Overview",
-                "shortText": "Overview",
-                "isExternal": false,
-                "isPremium": false
-              },
-              {
-                "language": "en-US",
-                "rel": [
-                  "overview",
-                  "sportscenter",
-                  "app",
-                  "athlete"
-                ],
-                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5657",
-                "text": "Overview",
-                "shortText": "Overview",
-                "isExternal": false,
-                "isPremium": false
-              }
-            ],
-            "headshot": {
-              "href": "https://a.espncdn.com/i/headshots/nhl/players/full/5657.png",
-              "alt": "Philipp Grubauer"
-            },
-            "position": {
-              "id": "5",
-              "name": "Goaltender",
-              "displayName": "Goaltender",
-              "abbreviation": "G",
-              "leaf": false
-            },
-            "team": {
-              "id": "124292",
-              "uid": "s:70~l:90~t:124292",
-              "slug": "seattle-kraken",
-              "name": "Kraken",
-              "abbreviation": "SEA",
-              "displayName": "Seattle Kraken",
-              "logos": [
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "default"
-                  ],
-                  "lastUpdated": "2024-07-02T15:51Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/sea.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "dark"
-                  ],
-                  "lastUpdated": "2024-07-02T15:46Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "scoreboard"
-                  ],
-                  "lastUpdated": "2024-07-02T15:51Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/sea.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "scoreboard",
-                    "dark"
-                  ],
-                  "lastUpdated": "2024-07-02T15:46Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/ca912ee8-d2a3-3e84-831e-1a0ca38e7c3f/logos/primary_logo_on_white_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_white_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/ca912ee8-d2a3-3e84-831e-1a0ca38e7c3f/logos/primary_logo_on_black_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_black_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/ca912ee8-d2a3-3e84-831e-1a0ca38e7c3f/logos/primary_logo_on_primary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_primary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/ca912ee8-d2a3-3e84-831e-1a0ca38e7c3f/logos/primary_logo_on_secondary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_on_secondary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/ca912ee8-d2a3-3e84-831e-1a0ca38e7c3f/logos/primary_logo_black.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_black"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/ca912ee8-d2a3-3e84-831e-1a0ca38e7c3f/logos/primary_logo_white.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "primary_logo_white"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/ca912ee8-d2a3-3e84-831e-1a0ca38e7c3f/logos/secondary_logo_on_white_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_white_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/ca912ee8-d2a3-3e84-831e-1a0ca38e7c3f/logos/secondary_logo_on_black_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_black_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/ca912ee8-d2a3-3e84-831e-1a0ca38e7c3f/logos/secondary_logo_on_primary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_primary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/ca912ee8-d2a3-3e84-831e-1a0ca38e7c3f/logos/secondary_logo_on_secondary_color.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_on_secondary_color"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/ca912ee8-d2a3-3e84-831e-1a0ca38e7c3f/logos/secondary_logo_black.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_black"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/guid/ca912ee8-d2a3-3e84-831e-1a0ca38e7c3f/logos/secondary_logo_white.png",
-                  "width": 4096,
-                  "height": 4096,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "secondary_logo_white"
-                  ],
-                  "lastUpdated": "2026-07-22T20:31Z"
-                }
-              ],
-              "links": [
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "clubhouse",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/_/name/sea/seattle-kraken",
-                  "text": "Clubhouse",
-                  "shortText": "Clubhouse",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "clubhouse",
-                    "mobile",
-                    "team"
-                  ],
-                  "href": "https://m.espn.com/nhl/clubhouse?teamId=124292",
-                  "text": "Clubhouse",
-                  "shortText": "Clubhouse",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "roster",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/roster/_/name/sea/seattle-kraken",
-                  "text": "Roster",
-                  "shortText": "Roster",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "roster",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:124292&section=roster",
-                  "text": "Roster",
-                  "shortText": "Roster",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "stats",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/stats/_/name/sea/seattle-kraken",
-                  "text": "Statistics",
-                  "shortText": "Statistics",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "stats",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:124292&section=stats",
-                  "text": "Statistics",
-                  "shortText": "Statistics",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "schedule",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/schedule/_/name/sea",
-                  "text": "Schedule",
-                  "shortText": "Schedule",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "schedule",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:124292&section=scores",
-                  "text": "Schedule",
-                  "shortText": "Schedule",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "photos",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/photos/_/name/sea",
-                  "text": "photos",
-                  "shortText": "photos",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "tickets",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.vividseats.com/seattle-kraken-tickets--sports-nhl-hockey/performer/129459?wsUser=717",
-                  "text": "Tickets",
-                  "shortText": "Tickets",
-                  "isExternal": true,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "transactions",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/transactions/_/name/sea",
-                  "text": "Transactions",
-                  "shortText": "Transactions",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "injuries",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/injuries/_/name/sea",
-                  "text": "Injuries",
-                  "shortText": "Injuries",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "depthchart",
-                    "desktop",
-                    "team"
-                  ],
-                  "href": "https://www.espn.com/nhl/team/line-combo/_/name/sea",
-                  "text": "Line Combo",
-                  "shortText": "Line Combo",
-                  "isExternal": false,
-                  "isPremium": false
-                },
-                {
-                  "language": "en-US",
-                  "rel": [
-                    "depthchart",
-                    "sportscenter",
-                    "app",
-                    "team"
-                  ],
-                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:124292&section=depthchart",
-                  "text": "Line Combo",
-                  "shortText": "Line Combo",
-                  "isExternal": false,
-                  "isPremium": false
-                }
-              ]
-            },
-            "notes": {
-              "items": []
-            },
-            "status": {
-              "id": "1",
-              "name": "Active",
-              "type": "active",
-              "abbreviation": "Active"
-            }
-          },
-          "source": {
-            "id": "1",
-            "description": "basic/manual",
-            "state": "basic"
-          },
-          "type": {
-            "id": "5",
-            "name": "INJURY_STATUS_IR",
-            "description": "Injured Reserve",
-            "abbreviation": "IR"
-          },
-          "details": {
-            "fantasyStatus": {
-              "description": "IR",
-              "abbreviation": "IR"
-            },
-            "type": "Upper Body",
-            "returnDate": "2026-12-20"
           }
         },
         {
