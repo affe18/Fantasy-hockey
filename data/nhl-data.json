@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T22:36:51.044182+00:00",
+  "updatedAt": "2026-12-13T23:40:51.253644+00:00",
   "season": "current",
   "sourceStatus": {
     "nhlStats": false,
@@ -378,7 +378,7 @@
           "sequenceNumber": 435
         }
       ],
-      "gameState": "PRE",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 29,
@@ -386,34 +386,9 @@
           "default": "Blue Jackets"
         },
         "abbrev": "CBJ",
-        "record": "14-15-1",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-        "odds": [
-          {
-            "providerId": 9,
-            "value": "+110"
-          },
-          {
-            "providerId": 7,
-            "value": "+112"
-          },
-          {
-            "providerId": 8,
-            "value": "+112"
-          },
-          {
-            "providerId": 3,
-            "value": "2.08"
-          },
-          {
-            "providerId": 6,
-            "value": "2.05"
-          },
-          {
-            "providerId": 10,
-            "value": "2.75"
-          }
-        ]
+        "score": 1,
+        "sog": 6,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
       },
       "homeTeam": {
         "id": 3,
@@ -421,130 +396,73 @@
           "default": "Rangers"
         },
         "abbrev": "NYR",
-        "record": "16-14-2",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-        "odds": [
-          {
-            "providerId": 9,
-            "value": "-130"
-          },
-          {
-            "providerId": 7,
-            "value": "-134"
-          },
-          {
-            "providerId": 8,
-            "value": "-136"
-          },
-          {
-            "providerId": 3,
-            "value": "1.78"
-          },
-          {
-            "providerId": 6,
-            "value": "1.76"
-          },
-          {
-            "providerId": 10,
-            "value": "2.30"
-          }
-        ]
+        "score": 0,
+        "sog": 5,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
       },
       "gameCenterLink": "/gamecenter/cbj-vs-nyr/2026/12/13/2026020528",
+      "clock": {
+        "timeRemaining": "06:09",
+        "secondsRemaining": 369,
+        "running": true,
+        "inIntermission": false
+      },
       "neutralSite": false,
       "venueTimezone": "America/New_York",
-      "ticketsLink": "https://www.ticketmaster.com/event/3B0064F1B1E0446A?brand=nhl&wt.mc_id=NHL_LEAGUE_NYR_SCORES_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_NYR&utm_content=SCORES_PG_GM18&CAMEFROM=CFC_RANGERS_WEB_NHL_SCORES_260803",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/3B0064F1B1E0446A?brand=nhl&wt.mc_id=NHL_LEAGUE_NYR_SCORES_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_NYR&utm_content=SCORES_PG_GM18&CAMEFROM=CFC_RANGERS_WEB_NHL_SCORES_260803",
-      "teamLeaders": [
+      "period": 1,
+      "periodDescriptor": {
+        "number": 1,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
         {
-          "id": 8482660,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "04:36",
+          "playerId": 8483432,
+          "name": {
+            "default": "L. Del Bel Belluz"
+          },
           "firstName": {
-            "default": "Kent"
+            "default": "Luca"
           },
           "lastName": {
-            "default": "Johnson"
+            "default": "Del Bel Belluz"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482660.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482720,
+              "name": {
+                "default": "M. Knies"
+              },
+              "assistsToDate": 11
+            },
+            {
+              "playerId": 8475745,
+              "name": {
+                "default": "C. Coyle"
+              },
+              "assistsToDate": 13
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8483432.png",
           "teamAbbrev": "CBJ",
-          "sweaterNumber": 91,
-          "position": "C",
-          "category": "goals",
-          "value": 10
-        },
-        {
-          "id": 8482157,
-          "firstName": {
-            "default": "Will"
-          },
-          "lastName": {
-            "default": "Cuylle"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482157.png",
-          "teamAbbrev": "NYR",
-          "sweaterNumber": 50,
-          "position": "L",
-          "category": "goals",
-          "value": 12
-        },
-        {
-          "id": 8478460,
-          "firstName": {
-            "default": "Zach"
-          },
-          "lastName": {
-            "default": "Werenski"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8478460.png",
-          "teamAbbrev": "CBJ",
-          "sweaterNumber": 8,
-          "position": "D",
-          "category": "assists",
-          "value": 20
-        },
-        {
-          "id": 8479323,
-          "firstName": {
-            "default": "Adam"
-          },
-          "lastName": {
-            "default": "Fox"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
-          "teamAbbrev": "NYR",
-          "sweaterNumber": 23,
-          "position": "D",
-          "category": "assists",
-          "value": 30
-        },
-        {
-          "id": 8475660,
-          "firstName": {
-            "default": "Cam"
-          },
-          "lastName": {
-            "default": "Talbot"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8475660.png",
-          "teamAbbrev": "CBJ",
-          "sweaterNumber": 33,
-          "position": "G",
-          "category": "wins",
-          "value": 9
-        },
-        {
-          "id": 8482193,
-          "firstName": {
-            "default": "Dylan"
-          },
-          "lastName": {
-            "default": "Garand"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482193.png",
-          "teamAbbrev": "NYR",
-          "sweaterNumber": 33,
-          "position": "G",
-          "category": "wins",
-          "value": 8
+          "goalsToDate": 4,
+          "awayScore": 1,
+          "homeScore": 0,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/cbj-nyr-del-bel-belluz-scores-ppg-against-dylan-garand-6409664485112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cbj-nyr-del-bel-belluz-marque-un-but-en-a-n-contre-dylan-garand-6409664867112",
+          "highlightClip": 6409664485112,
+          "highlightClipFr": 6409664867112,
+          "discreteClip": 6409665151112,
+          "discreteClipFr": 6409663980112
         }
       ]
     },
@@ -598,7 +516,7 @@
           "sequenceNumber": 331
         }
       ],
-      "gameState": "FUT",
+      "gameState": "PRE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 24,
@@ -609,6 +527,10 @@
         "record": "15-16-3",
         "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
         "odds": [
+          {
+            "providerId": 3,
+            "value": "2.12"
+          },
           {
             "providerId": 6,
             "value": "1.74"
@@ -626,10 +548,6 @@
             "value": "+114"
           },
           {
-            "providerId": 3,
-            "value": "2.12"
-          },
-          {
             "providerId": 10,
             "value": "2.80"
           }
@@ -645,6 +563,10 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
         "odds": [
           {
+            "providerId": 3,
+            "value": "1.75"
+          },
+          {
             "providerId": 6,
             "value": "2.10"
           },
@@ -659,10 +581,6 @@
           {
             "providerId": 9,
             "value": "-135"
-          },
-          {
-            "providerId": 3,
-            "value": "1.75"
           },
           {
             "providerId": 10,
@@ -829,20 +747,20 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
         "odds": [
           {
-            "providerId": 3,
-            "value": "1.81"
+            "providerId": 7,
+            "value": "-120"
           },
           {
             "providerId": 9,
             "value": "-125"
           },
           {
-            "providerId": 7,
-            "value": "-125"
+            "providerId": 3,
+            "value": "1.81"
           },
           {
             "providerId": 8,
-            "value": "-127"
+            "value": "-126"
           },
           {
             "providerId": 6,
@@ -850,7 +768,7 @@
           },
           {
             "providerId": 10,
-            "value": "2.30"
+            "value": "2.35"
           }
         ]
       },
@@ -864,16 +782,16 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
         "odds": [
           {
-            "providerId": 3,
-            "value": "2.03"
+            "providerId": 7,
+            "value": "+100"
           },
           {
             "providerId": 9,
             "value": "+105"
           },
           {
-            "providerId": 7,
-            "value": "+104"
+            "providerId": 3,
+            "value": "2.04"
           },
           {
             "providerId": 8,
@@ -1365,7 +1283,7 @@
           "sequenceNumber": 435
         }
       ],
-      "gameState": "PRE",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 29,
@@ -1373,34 +1291,9 @@
           "default": "Blue Jackets"
         },
         "abbrev": "CBJ",
-        "record": "14-15-1",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-        "odds": [
-          {
-            "providerId": 9,
-            "value": "+110"
-          },
-          {
-            "providerId": 7,
-            "value": "+112"
-          },
-          {
-            "providerId": 8,
-            "value": "+112"
-          },
-          {
-            "providerId": 3,
-            "value": "2.08"
-          },
-          {
-            "providerId": 6,
-            "value": "2.05"
-          },
-          {
-            "providerId": 10,
-            "value": "2.75"
-          }
-        ]
+        "score": 1,
+        "sog": 6,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
       },
       "homeTeam": {
         "id": 3,
@@ -1408,130 +1301,73 @@
           "default": "Rangers"
         },
         "abbrev": "NYR",
-        "record": "16-14-2",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-        "odds": [
-          {
-            "providerId": 9,
-            "value": "-130"
-          },
-          {
-            "providerId": 7,
-            "value": "-134"
-          },
-          {
-            "providerId": 8,
-            "value": "-136"
-          },
-          {
-            "providerId": 3,
-            "value": "1.78"
-          },
-          {
-            "providerId": 6,
-            "value": "1.76"
-          },
-          {
-            "providerId": 10,
-            "value": "2.30"
-          }
-        ]
+        "score": 0,
+        "sog": 5,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
       },
       "gameCenterLink": "/gamecenter/cbj-vs-nyr/2026/12/13/2026020528",
+      "clock": {
+        "timeRemaining": "06:09",
+        "secondsRemaining": 369,
+        "running": true,
+        "inIntermission": false
+      },
       "neutralSite": false,
       "venueTimezone": "America/New_York",
-      "ticketsLink": "https://www.ticketmaster.com/event/3B0064F1B1E0446A?brand=nhl&wt.mc_id=NHL_LEAGUE_NYR_SCORES_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_NYR&utm_content=SCORES_PG_GM18&CAMEFROM=CFC_RANGERS_WEB_NHL_SCORES_260803",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/3B0064F1B1E0446A?brand=nhl&wt.mc_id=NHL_LEAGUE_NYR_SCORES_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_NYR&utm_content=SCORES_PG_GM18&CAMEFROM=CFC_RANGERS_WEB_NHL_SCORES_260803",
-      "teamLeaders": [
+      "period": 1,
+      "periodDescriptor": {
+        "number": 1,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
         {
-          "id": 8482660,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "04:36",
+          "playerId": 8483432,
+          "name": {
+            "default": "L. Del Bel Belluz"
+          },
           "firstName": {
-            "default": "Kent"
+            "default": "Luca"
           },
           "lastName": {
-            "default": "Johnson"
+            "default": "Del Bel Belluz"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482660.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482720,
+              "name": {
+                "default": "M. Knies"
+              },
+              "assistsToDate": 11
+            },
+            {
+              "playerId": 8475745,
+              "name": {
+                "default": "C. Coyle"
+              },
+              "assistsToDate": 13
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8483432.png",
           "teamAbbrev": "CBJ",
-          "sweaterNumber": 91,
-          "position": "C",
-          "category": "goals",
-          "value": 10
-        },
-        {
-          "id": 8482157,
-          "firstName": {
-            "default": "Will"
-          },
-          "lastName": {
-            "default": "Cuylle"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482157.png",
-          "teamAbbrev": "NYR",
-          "sweaterNumber": 50,
-          "position": "L",
-          "category": "goals",
-          "value": 12
-        },
-        {
-          "id": 8478460,
-          "firstName": {
-            "default": "Zach"
-          },
-          "lastName": {
-            "default": "Werenski"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8478460.png",
-          "teamAbbrev": "CBJ",
-          "sweaterNumber": 8,
-          "position": "D",
-          "category": "assists",
-          "value": 20
-        },
-        {
-          "id": 8479323,
-          "firstName": {
-            "default": "Adam"
-          },
-          "lastName": {
-            "default": "Fox"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
-          "teamAbbrev": "NYR",
-          "sweaterNumber": 23,
-          "position": "D",
-          "category": "assists",
-          "value": 30
-        },
-        {
-          "id": 8475660,
-          "firstName": {
-            "default": "Cam"
-          },
-          "lastName": {
-            "default": "Talbot"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8475660.png",
-          "teamAbbrev": "CBJ",
-          "sweaterNumber": 33,
-          "position": "G",
-          "category": "wins",
-          "value": 9
-        },
-        {
-          "id": 8482193,
-          "firstName": {
-            "default": "Dylan"
-          },
-          "lastName": {
-            "default": "Garand"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482193.png",
-          "teamAbbrev": "NYR",
-          "sweaterNumber": 33,
-          "position": "G",
-          "category": "wins",
-          "value": 8
+          "goalsToDate": 4,
+          "awayScore": 1,
+          "homeScore": 0,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/cbj-nyr-del-bel-belluz-scores-ppg-against-dylan-garand-6409664485112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/cbj-nyr-del-bel-belluz-marque-un-but-en-a-n-contre-dylan-garand-6409664867112",
+          "highlightClip": 6409664485112,
+          "highlightClipFr": 6409664867112,
+          "discreteClip": 6409665151112,
+          "discreteClipFr": 6409663980112
         }
       ]
     },
@@ -1585,7 +1421,7 @@
           "sequenceNumber": 331
         }
       ],
-      "gameState": "FUT",
+      "gameState": "PRE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 24,
@@ -1596,6 +1432,10 @@
         "record": "15-16-3",
         "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
         "odds": [
+          {
+            "providerId": 3,
+            "value": "2.12"
+          },
           {
             "providerId": 6,
             "value": "1.74"
@@ -1613,10 +1453,6 @@
             "value": "+114"
           },
           {
-            "providerId": 3,
-            "value": "2.12"
-          },
-          {
             "providerId": 10,
             "value": "2.80"
           }
@@ -1632,6 +1468,10 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
         "odds": [
           {
+            "providerId": 3,
+            "value": "1.75"
+          },
+          {
             "providerId": 6,
             "value": "2.10"
           },
@@ -1646,10 +1486,6 @@
           {
             "providerId": 9,
             "value": "-135"
-          },
-          {
-            "providerId": 3,
-            "value": "1.75"
           },
           {
             "providerId": 10,
@@ -1816,20 +1652,20 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
         "odds": [
           {
-            "providerId": 3,
-            "value": "1.81"
+            "providerId": 7,
+            "value": "-120"
           },
           {
             "providerId": 9,
             "value": "-125"
           },
           {
-            "providerId": 7,
-            "value": "-125"
+            "providerId": 3,
+            "value": "1.81"
           },
           {
             "providerId": 8,
-            "value": "-127"
+            "value": "-126"
           },
           {
             "providerId": 6,
@@ -1837,7 +1673,7 @@
           },
           {
             "providerId": 10,
-            "value": "2.30"
+            "value": "2.35"
           }
         ]
       },
@@ -1851,16 +1687,16 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
         "odds": [
           {
-            "providerId": 3,
-            "value": "2.03"
+            "providerId": 7,
+            "value": "+100"
           },
           {
             "providerId": 9,
             "value": "+105"
           },
           {
-            "providerId": 7,
-            "value": "+104"
+            "providerId": 3,
+            "value": "2.04"
           },
           {
             "providerId": 8,
@@ -35985,7 +35821,7 @@
               "abbreviation": "IR"
             },
             "type": "Lower Body",
-            "returnDate": "2027-04-01"
+            "returnDate": "2027-04-06"
           }
         },
         {
