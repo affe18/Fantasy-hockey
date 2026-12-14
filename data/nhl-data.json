@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:44:57.468135+00:00",
+  "updatedAt": "2026-12-14T22:58:48.416648+00:00",
   "season": "current",
   "sourceStatus": {
     "nhlStats": false,
@@ -55,7 +55,7 @@
           "sequenceNumber": 405
         }
       ],
-      "gameState": "CRIT",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 7,
@@ -64,7 +64,7 @@
         },
         "abbrev": "BUF",
         "score": 4,
-        "sog": 19,
+        "sog": 18,
         "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
       },
       "homeTeam": {
@@ -79,6 +79,10 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
       },
       "gameCenterLink": "/gamecenter/buf-vs-ott/2026/12/14/2026020531",
+      "threeMinRecap": "/video/buf-at-ott-recap-6409703475112",
+      "threeMinRecapFr": "/fr/video/buf-vs-ott-14-12-2026-resume-6409703004112",
+      "condensedGame": "/video/buf-at-ott-condensed-game-6409705750112",
+      "condensedGameFr": "/fr/video/match-condense-sabres-senators-14-12-2026-6409704561112",
       "clock": {
         "timeRemaining": "02:58",
         "secondsRemaining": 178,
@@ -92,6 +96,10 @@
         "number": 4,
         "periodType": "OT",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "OT",
+        "otPeriods": 1
       },
       "goals": [
         {
@@ -364,14 +372,20 @@
           "lastName": {
             "default": "Helenius"
           },
-          "goalModifier": "none",
+          "goalModifier": "own-goal",
           "assists": [],
           "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8484797.png",
           "teamAbbrev": "BUF",
           "goalsToDate": 4,
           "awayScore": 4,
           "homeScore": 3,
-          "strength": "ev"
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/buf-ott-helenius-scores-goal-against-samuel-ersson-6409703064112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/buf-ott-helenius-marque-un-but-contre-samuel-ersson-6409705333112",
+          "highlightClip": 6409703064112,
+          "highlightClipFr": 6409705333112,
+          "discreteClip": 6409702768112,
+          "discreteClipFr": 6409704845112
         }
       ]
     },
@@ -415,7 +429,7 @@
         "odds": [
           {
             "providerId": 6,
-            "value": "1.72"
+            "value": "1.82"
           },
           {
             "providerId": 9,
@@ -423,11 +437,11 @@
           },
           {
             "providerId": 7,
-            "value": "-122"
+            "value": "-125"
           },
           {
             "providerId": 8,
-            "value": "-123"
+            "value": "-126"
           },
           {
             "providerId": 3,
@@ -450,7 +464,7 @@
         "odds": [
           {
             "providerId": 6,
-            "value": "2.12"
+            "value": "2.00"
           },
           {
             "providerId": 9,
@@ -458,11 +472,11 @@
           },
           {
             "providerId": 7,
-            "value": "+102"
+            "value": "+104"
           },
           {
             "providerId": 8,
-            "value": "+102"
+            "value": "+103"
           },
           {
             "providerId": 3,
@@ -629,7 +643,7 @@
         "odds": [
           {
             "providerId": 3,
-            "value": "1.96"
+            "value": "1.95"
           },
           {
             "providerId": 6,
@@ -641,15 +655,15 @@
           },
           {
             "providerId": 7,
-            "value": "-105"
+            "value": "+105"
           },
           {
             "providerId": 8,
-            "value": "-108"
+            "value": "-105"
           },
           {
             "providerId": 10,
-            "value": "2.50"
+            "value": "2.65"
           }
         ]
       },
@@ -664,7 +678,7 @@
         "odds": [
           {
             "providerId": 3,
-            "value": "1.88"
+            "value": "1.89"
           },
           {
             "providerId": 6,
@@ -676,15 +690,15 @@
           },
           {
             "providerId": 7,
-            "value": "-113"
+            "value": "-126"
           },
           {
             "providerId": 8,
-            "value": "-115"
+            "value": "-117"
           },
           {
             "providerId": 10,
-            "value": "2.45"
+            "value": "2.35"
           }
         ]
       },
@@ -837,7 +851,7 @@
           },
           {
             "providerId": 6,
-            "value": "2.25"
+            "value": "2.24"
           },
           {
             "providerId": 9,
@@ -845,11 +859,11 @@
           },
           {
             "providerId": 7,
-            "value": "+125"
+            "value": "+132"
           },
           {
             "providerId": 8,
-            "value": "+127"
+            "value": "+129"
           }
         ]
       },
@@ -868,7 +882,7 @@
           },
           {
             "providerId": 6,
-            "value": "1.64"
+            "value": "1.65"
           },
           {
             "providerId": 9,
@@ -876,11 +890,11 @@
           },
           {
             "providerId": 7,
-            "value": "-150"
+            "value": "-160"
           },
           {
             "providerId": 8,
-            "value": "-156"
+            "value": "-158"
           }
         ]
       },
@@ -1030,7 +1044,7 @@
           },
           {
             "providerId": 6,
-            "value": "2.82"
+            "value": "2.70"
           },
           {
             "providerId": 7,
@@ -1038,7 +1052,7 @@
           },
           {
             "providerId": 3,
-            "value": "2.69"
+            "value": "2.70"
           },
           {
             "providerId": 8,
@@ -1046,7 +1060,7 @@
           },
           {
             "providerId": 10,
-            "value": "3.75"
+            "value": "3.80"
           }
         ]
       },
@@ -1065,7 +1079,7 @@
           },
           {
             "providerId": 6,
-            "value": "1.44"
+            "value": "1.46"
           },
           {
             "providerId": 7,
@@ -1230,7 +1244,7 @@
           "sequenceNumber": 405
         }
       ],
-      "gameState": "CRIT",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 7,
@@ -1239,7 +1253,7 @@
         },
         "abbrev": "BUF",
         "score": 4,
-        "sog": 19,
+        "sog": 18,
         "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
       },
       "homeTeam": {
@@ -1254,6 +1268,10 @@
         "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
       },
       "gameCenterLink": "/gamecenter/buf-vs-ott/2026/12/14/2026020531",
+      "threeMinRecap": "/video/buf-at-ott-recap-6409703475112",
+      "threeMinRecapFr": "/fr/video/buf-vs-ott-14-12-2026-resume-6409703004112",
+      "condensedGame": "/video/buf-at-ott-condensed-game-6409705750112",
+      "condensedGameFr": "/fr/video/match-condense-sabres-senators-14-12-2026-6409704561112",
       "clock": {
         "timeRemaining": "02:58",
         "secondsRemaining": 178,
@@ -1267,6 +1285,10 @@
         "number": 4,
         "periodType": "OT",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "OT",
+        "otPeriods": 1
       },
       "goals": [
         {
@@ -1539,14 +1561,20 @@
           "lastName": {
             "default": "Helenius"
           },
-          "goalModifier": "none",
+          "goalModifier": "own-goal",
           "assists": [],
           "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8484797.png",
           "teamAbbrev": "BUF",
           "goalsToDate": 4,
           "awayScore": 4,
           "homeScore": 3,
-          "strength": "ev"
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/buf-ott-helenius-scores-goal-against-samuel-ersson-6409703064112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/buf-ott-helenius-marque-un-but-contre-samuel-ersson-6409705333112",
+          "highlightClip": 6409703064112,
+          "highlightClipFr": 6409705333112,
+          "discreteClip": 6409702768112,
+          "discreteClipFr": 6409704845112
         }
       ]
     },
@@ -1590,7 +1618,7 @@
         "odds": [
           {
             "providerId": 6,
-            "value": "1.72"
+            "value": "1.82"
           },
           {
             "providerId": 9,
@@ -1598,11 +1626,11 @@
           },
           {
             "providerId": 7,
-            "value": "-122"
+            "value": "-125"
           },
           {
             "providerId": 8,
-            "value": "-123"
+            "value": "-126"
           },
           {
             "providerId": 3,
@@ -1625,7 +1653,7 @@
         "odds": [
           {
             "providerId": 6,
-            "value": "2.12"
+            "value": "2.00"
           },
           {
             "providerId": 9,
@@ -1633,11 +1661,11 @@
           },
           {
             "providerId": 7,
-            "value": "+102"
+            "value": "+104"
           },
           {
             "providerId": 8,
-            "value": "+102"
+            "value": "+103"
           },
           {
             "providerId": 3,
@@ -1804,7 +1832,7 @@
         "odds": [
           {
             "providerId": 3,
-            "value": "1.96"
+            "value": "1.95"
           },
           {
             "providerId": 6,
@@ -1816,15 +1844,15 @@
           },
           {
             "providerId": 7,
-            "value": "-105"
+            "value": "+105"
           },
           {
             "providerId": 8,
-            "value": "-108"
+            "value": "-105"
           },
           {
             "providerId": 10,
-            "value": "2.50"
+            "value": "2.65"
           }
         ]
       },
@@ -1839,7 +1867,7 @@
         "odds": [
           {
             "providerId": 3,
-            "value": "1.88"
+            "value": "1.89"
           },
           {
             "providerId": 6,
@@ -1851,15 +1879,15 @@
           },
           {
             "providerId": 7,
-            "value": "-113"
+            "value": "-126"
           },
           {
             "providerId": 8,
-            "value": "-115"
+            "value": "-117"
           },
           {
             "providerId": 10,
-            "value": "2.45"
+            "value": "2.35"
           }
         ]
       },
@@ -2012,7 +2040,7 @@
           },
           {
             "providerId": 6,
-            "value": "2.25"
+            "value": "2.24"
           },
           {
             "providerId": 9,
@@ -2020,11 +2048,11 @@
           },
           {
             "providerId": 7,
-            "value": "+125"
+            "value": "+132"
           },
           {
             "providerId": 8,
-            "value": "+127"
+            "value": "+129"
           }
         ]
       },
@@ -2043,7 +2071,7 @@
           },
           {
             "providerId": 6,
-            "value": "1.64"
+            "value": "1.65"
           },
           {
             "providerId": 9,
@@ -2051,11 +2079,11 @@
           },
           {
             "providerId": 7,
-            "value": "-150"
+            "value": "-160"
           },
           {
             "providerId": 8,
-            "value": "-156"
+            "value": "-158"
           }
         ]
       },
@@ -2205,7 +2233,7 @@
           },
           {
             "providerId": 6,
-            "value": "2.82"
+            "value": "2.70"
           },
           {
             "providerId": 7,
@@ -2213,7 +2241,7 @@
           },
           {
             "providerId": 3,
-            "value": "2.69"
+            "value": "2.70"
           },
           {
             "providerId": 8,
@@ -2221,7 +2249,7 @@
           },
           {
             "providerId": 10,
-            "value": "3.75"
+            "value": "3.80"
           }
         ]
       },
@@ -2240,7 +2268,7 @@
           },
           {
             "providerId": 6,
-            "value": "1.44"
+            "value": "1.46"
           },
           {
             "providerId": 7,
@@ -2550,7 +2578,7 @@
       "conferenceHomeSequence": 1,
       "conferenceL10Sequence": 1,
       "conferenceName": "Eastern",
-      "conferenceRoadSequence": 4,
+      "conferenceRoadSequence": 5,
       "conferenceSequence": 2,
       "date": "2026-12-14",
       "divisionAbbrev": "M",
@@ -2590,7 +2618,7 @@
       "l10Wins": 10,
       "leagueHomeSequence": 1,
       "leagueL10Sequence": 1,
-      "leagueRoadSequence": 6,
+      "leagueRoadSequence": 7,
       "leagueSequence": 3,
       "losses": 8,
       "otLosses": 0,
@@ -2734,58 +2762,58 @@
       "conferenceHomeSequence": 3,
       "conferenceL10Sequence": 5,
       "conferenceName": "Eastern",
-      "conferenceRoadSequence": 5,
+      "conferenceRoadSequence": 6,
       "conferenceSequence": 3,
       "date": "2026-12-14",
       "divisionAbbrev": "A",
       "divisionHomeSequence": 1,
       "divisionL10Sequence": 2,
       "divisionName": "Atlantic",
-      "divisionRoadSequence": 3,
+      "divisionRoadSequence": 4,
       "divisionSequence": 1,
       "gameTypeId": 2,
-      "gamesPlayed": 35,
-      "goalDifferential": 20,
-      "goalDifferentialPctg": 0.571429,
-      "goalAgainst": 93,
-      "goalFor": 113,
-      "goalsForPctg": 3.228571,
-      "homeGamesPlayed": 18,
-      "homeGoalDifferential": 12,
-      "homeGoalsAgainst": 48,
-      "homeGoalsFor": 60,
+      "gamesPlayed": 36,
+      "goalDifferential": 19,
+      "goalDifferentialPctg": 0.527778,
+      "goalAgainst": 97,
+      "goalFor": 116,
+      "goalsForPctg": 3.222222,
+      "homeGamesPlayed": 19,
+      "homeGoalDifferential": 11,
+      "homeGoalsAgainst": 52,
+      "homeGoalsFor": 63,
       "homeLosses": 3,
-      "homeOtLosses": 3,
-      "homePoints": 27,
+      "homeOtLosses": 4,
+      "homePoints": 28,
       "homeRegulationPlusOtWins": 10,
       "homeRegulationWins": 9,
       "homeTies": 0,
       "homeWins": 12,
       "l10GamesPlayed": 10,
-      "l10GoalDifferential": 10,
-      "l10GoalsAgainst": 22,
+      "l10GoalDifferential": 11,
+      "l10GoalsAgainst": 21,
       "l10GoalsFor": 32,
-      "l10Losses": 3,
-      "l10OtLosses": 1,
-      "l10Points": 13,
+      "l10Losses": 2,
+      "l10OtLosses": 2,
+      "l10Points": 14,
       "l10RegulationPlusOtWins": 6,
       "l10RegulationWins": 6,
       "l10Ties": 0,
       "l10Wins": 6,
       "leagueHomeSequence": 3,
-      "leagueL10Sequence": 9,
-      "leagueRoadSequence": 9,
+      "leagueL10Sequence": 8,
+      "leagueRoadSequence": 10,
       "leagueSequence": 5,
       "losses": 9,
-      "otLosses": 4,
+      "otLosses": 5,
       "placeName": {
         "default": "Ottawa"
       },
-      "pointPctg": 0.685714,
-      "points": 48,
-      "regulationPlusOtWinPctg": 0.571429,
+      "pointPctg": 0.680556,
+      "points": 49,
+      "regulationPlusOtWinPctg": 0.555556,
       "regulationPlusOtWins": 20,
-      "regulationWinPctg": 0.542857,
+      "regulationWinPctg": 0.527778,
       "regulationWins": 19,
       "roadGamesPlayed": 17,
       "roadGoalDifferential": 8,
@@ -2802,7 +2830,7 @@
       "shootoutLosses": 0,
       "shootoutWins": 2,
       "streakCode": "OT",
-      "streakCount": 1,
+      "streakCount": 2,
       "teamName": {
         "default": "Ottawa Senators",
         "fr": "Sénateurs d'Ottawa"
@@ -2819,7 +2847,7 @@
       "ties": 0,
       "waiversSequence": 28,
       "wildcardSequence": 0,
-      "winPctg": 0.628571,
+      "winPctg": 0.611111,
       "wins": 22
     },
     {
@@ -2866,8 +2894,8 @@
       "l10Ties": 0,
       "l10Wins": 6,
       "leagueHomeSequence": 7,
-      "leagueL10Sequence": 8,
-      "leagueRoadSequence": 7,
+      "leagueL10Sequence": 9,
+      "leagueRoadSequence": 8,
       "leagueSequence": 6,
       "losses": 8,
       "otLosses": 7,
@@ -2959,7 +2987,7 @@
       "l10Wins": 8,
       "leagueHomeSequence": 8,
       "leagueL10Sequence": 4,
-      "leagueRoadSequence": 10,
+      "leagueRoadSequence": 11,
       "leagueSequence": 7,
       "losses": 9,
       "otLosses": 3,
@@ -3235,8 +3263,8 @@
       "l10Ties": 0,
       "l10Wins": 5,
       "leagueHomeSequence": 16,
-      "leagueL10Sequence": 11,
-      "leagueRoadSequence": 8,
+      "leagueL10Sequence": 12,
+      "leagueRoadSequence": 9,
       "leagueSequence": 10,
       "losses": 9,
       "otLosses": 7,
@@ -3419,7 +3447,7 @@
       "l10Ties": 0,
       "l10Wins": 6,
       "leagueHomeSequence": 11,
-      "leagueL10Sequence": 14,
+      "leagueL10Sequence": 15,
       "leagueRoadSequence": 14,
       "leagueSequence": 12,
       "losses": 13,
@@ -3472,14 +3500,14 @@
       "conferenceHomeSequence": 9,
       "conferenceL10Sequence": 15,
       "conferenceName": "Eastern",
-      "conferenceRoadSequence": 3,
+      "conferenceRoadSequence": 4,
       "conferenceSequence": 6,
       "date": "2026-12-14",
       "divisionAbbrev": "A",
       "divisionHomeSequence": 5,
       "divisionL10Sequence": 7,
       "divisionName": "Atlantic",
-      "divisionRoadSequence": 2,
+      "divisionRoadSequence": 3,
       "divisionSequence": 4,
       "gameTypeId": 2,
       "gamesPlayed": 34,
@@ -3512,7 +3540,7 @@
       "l10Wins": 2,
       "leagueHomeSequence": 22,
       "leagueL10Sequence": 30,
-      "leagueRoadSequence": 5,
+      "leagueRoadSequence": 6,
       "leagueSequence": 13,
       "losses": 12,
       "otLosses": 6,
@@ -3830,7 +3858,7 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/WPG_dark.svg",
       "ties": 0,
-      "waiversSequence": 14,
+      "waiversSequence": 13,
       "wildcardSequence": 4,
       "winPctg": 0.457143,
       "wins": 16
@@ -4020,6 +4048,98 @@
       "wins": 14
     },
     {
+      "conferenceAbbrev": "E",
+      "conferenceHomeSequence": 16,
+      "conferenceL10Sequence": 6,
+      "conferenceName": "Eastern",
+      "conferenceRoadSequence": 3,
+      "conferenceSequence": 10,
+      "date": "2026-12-14",
+      "divisionAbbrev": "A",
+      "divisionHomeSequence": 8,
+      "divisionL10Sequence": 3,
+      "divisionName": "Atlantic",
+      "divisionRoadSequence": 2,
+      "divisionSequence": 6,
+      "gameTypeId": 2,
+      "gamesPlayed": 33,
+      "goalDifferential": -6,
+      "goalDifferentialPctg": -0.181818,
+      "goalAgainst": 110,
+      "goalFor": 104,
+      "goalsForPctg": 3.151515,
+      "homeGamesPlayed": 14,
+      "homeGoalDifferential": -11,
+      "homeGoalsAgainst": 47,
+      "homeGoalsFor": 36,
+      "homeLosses": 8,
+      "homeOtLosses": 0,
+      "homePoints": 12,
+      "homeRegulationPlusOtWins": 6,
+      "homeRegulationWins": 4,
+      "homeTies": 0,
+      "homeWins": 6,
+      "l10GamesPlayed": 10,
+      "l10GoalDifferential": 8,
+      "l10GoalsAgainst": 29,
+      "l10GoalsFor": 37,
+      "l10Losses": 3,
+      "l10OtLosses": 1,
+      "l10Points": 13,
+      "l10RegulationPlusOtWins": 6,
+      "l10RegulationWins": 4,
+      "l10Ties": 0,
+      "l10Wins": 6,
+      "leagueHomeSequence": 30,
+      "leagueL10Sequence": 10,
+      "leagueRoadSequence": 5,
+      "leagueSequence": 19,
+      "losses": 13,
+      "otLosses": 5,
+      "placeName": {
+        "default": "Buffalo"
+      },
+      "pointPctg": 0.530303,
+      "points": 35,
+      "regulationPlusOtWinPctg": 0.454545,
+      "regulationPlusOtWins": 15,
+      "regulationWinPctg": 0.333333,
+      "regulationWins": 11,
+      "roadGamesPlayed": 19,
+      "roadGoalDifferential": 5,
+      "roadGoalsAgainst": 63,
+      "roadGoalsFor": 68,
+      "roadLosses": 5,
+      "roadOtLosses": 5,
+      "roadPoints": 23,
+      "roadRegulationPlusOtWins": 9,
+      "roadRegulationWins": 7,
+      "roadTies": 0,
+      "roadWins": 9,
+      "seasonId": 20262027,
+      "shootoutLosses": 2,
+      "shootoutWins": 0,
+      "streakCode": "W",
+      "streakCount": 2,
+      "teamName": {
+        "default": "Buffalo Sabres",
+        "fr": "Sabres de Buffalo"
+      },
+      "teamCommonName": {
+        "default": "Sabres"
+      },
+      "teamAbbrev": {
+        "default": "BUF"
+      },
+      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/BUF_dark.svg",
+      "ties": 0,
+      "waiversSequence": 14,
+      "wildcardSequence": 4,
+      "winPctg": 0.454545,
+      "wins": 15
+    },
+    {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 13,
       "conferenceL10Sequence": 7,
@@ -4063,9 +4183,9 @@
       "l10Ties": 0,
       "l10Wins": 5,
       "leagueHomeSequence": 21,
-      "leagueL10Sequence": 12,
+      "leagueL10Sequence": 13,
       "leagueRoadSequence": 13,
-      "leagueSequence": 19,
+      "leagueSequence": 20,
       "losses": 16,
       "otLosses": 3,
       "placeName": {
@@ -4117,7 +4237,7 @@
       "conferenceL10Sequence": 4,
       "conferenceName": "Eastern",
       "conferenceRoadSequence": 9,
-      "conferenceSequence": 10,
+      "conferenceSequence": 11,
       "date": "2026-12-14",
       "divisionAbbrev": "M",
       "divisionHomeSequence": 4,
@@ -4157,7 +4277,7 @@
       "leagueHomeSequence": 19,
       "leagueL10Sequence": 6,
       "leagueRoadSequence": 18,
-      "leagueSequence": 20,
+      "leagueSequence": 21,
       "losses": 13,
       "otLosses": 0,
       "placeName": {
@@ -4199,101 +4319,9 @@
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_dark.svg",
       "ties": 0,
       "waiversSequence": 19,
-      "wildcardSequence": 4,
+      "wildcardSequence": 5,
       "winPctg": 0.566667,
       "wins": 17
-    },
-    {
-      "conferenceAbbrev": "E",
-      "conferenceHomeSequence": 16,
-      "conferenceL10Sequence": 7,
-      "conferenceName": "Eastern",
-      "conferenceRoadSequence": 6,
-      "conferenceSequence": 11,
-      "date": "2026-12-14",
-      "divisionAbbrev": "A",
-      "divisionHomeSequence": 8,
-      "divisionL10Sequence": 3,
-      "divisionName": "Atlantic",
-      "divisionRoadSequence": 4,
-      "divisionSequence": 6,
-      "gameTypeId": 2,
-      "gamesPlayed": 32,
-      "goalDifferential": -7,
-      "goalDifferentialPctg": -0.21875,
-      "goalAgainst": 107,
-      "goalFor": 100,
-      "goalsForPctg": 3.125,
-      "homeGamesPlayed": 14,
-      "homeGoalDifferential": -11,
-      "homeGoalsAgainst": 47,
-      "homeGoalsFor": 36,
-      "homeLosses": 8,
-      "homeOtLosses": 0,
-      "homePoints": 12,
-      "homeRegulationPlusOtWins": 6,
-      "homeRegulationWins": 4,
-      "homeTies": 0,
-      "homeWins": 6,
-      "l10GamesPlayed": 10,
-      "l10GoalDifferential": 6,
-      "l10GoalsAgainst": 30,
-      "l10GoalsFor": 36,
-      "l10Losses": 4,
-      "l10OtLosses": 1,
-      "l10Points": 11,
-      "l10RegulationPlusOtWins": 5,
-      "l10RegulationWins": 4,
-      "l10Ties": 0,
-      "l10Wins": 5,
-      "leagueHomeSequence": 30,
-      "leagueL10Sequence": 15,
-      "leagueRoadSequence": 11,
-      "leagueSequence": 21,
-      "losses": 13,
-      "otLosses": 5,
-      "placeName": {
-        "default": "Buffalo"
-      },
-      "pointPctg": 0.515625,
-      "points": 33,
-      "regulationPlusOtWinPctg": 0.4375,
-      "regulationPlusOtWins": 14,
-      "regulationWinPctg": 0.34375,
-      "regulationWins": 11,
-      "roadGamesPlayed": 18,
-      "roadGoalDifferential": 4,
-      "roadGoalsAgainst": 60,
-      "roadGoalsFor": 64,
-      "roadLosses": 5,
-      "roadOtLosses": 5,
-      "roadPoints": 21,
-      "roadRegulationPlusOtWins": 8,
-      "roadRegulationWins": 7,
-      "roadTies": 0,
-      "roadWins": 8,
-      "seasonId": 20262027,
-      "shootoutLosses": 2,
-      "shootoutWins": 0,
-      "streakCode": "W",
-      "streakCount": 1,
-      "teamName": {
-        "default": "Buffalo Sabres",
-        "fr": "Sabres de Buffalo"
-      },
-      "teamCommonName": {
-        "default": "Sabres"
-      },
-      "teamAbbrev": {
-        "default": "BUF"
-      },
-      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/BUF_dark.svg",
-      "ties": 0,
-      "waiversSequence": 12,
-      "wildcardSequence": 5,
-      "winPctg": 0.4375,
-      "wins": 14
     },
     {
       "conferenceAbbrev": "W",
@@ -4474,7 +4502,7 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/SEA_dark.svg",
       "ties": 0,
-      "waiversSequence": 13,
+      "waiversSequence": 12,
       "wildcardSequence": 6,
       "winPctg": 0.451613,
       "wins": 14
@@ -4799,7 +4827,7 @@
       "l10Ties": 0,
       "l10Wins": 6,
       "leagueHomeSequence": 31,
-      "leagueL10Sequence": 10,
+      "leagueL10Sequence": 11,
       "leagueRoadSequence": 19,
       "leagueSequence": 27,
       "losses": 15,
@@ -4850,7 +4878,7 @@
     {
       "conferenceAbbrev": "E",
       "conferenceHomeSequence": 12,
-      "conferenceL10Sequence": 6,
+      "conferenceL10Sequence": 7,
       "conferenceName": "Eastern",
       "conferenceRoadSequence": 13,
       "conferenceSequence": 14,
@@ -4891,7 +4919,7 @@
       "l10Ties": 0,
       "l10Wins": 6,
       "leagueHomeSequence": 26,
-      "leagueL10Sequence": 13,
+      "leagueL10Sequence": 14,
       "leagueRoadSequence": 25,
       "leagueSequence": 28,
       "losses": 18,
@@ -5311,6 +5339,20 @@
   ],
   "news": [
     {
+      "headline": "Konsta Helenius scores in OT and the Sabres rally for a 4-3 win over the Senators",
+      "description": "— Konsta Helenius scored with 2:58 left in overtime and the Buffalo Sabres rallied for a 4-3 win over the Ottawa Senators on Monday.",
+      "published": "2026-12-14T22:21:32Z",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892926",
+      "source": "ESPN"
+    },
+    {
+      "headline": "Buffalo Sabres vs. Ottawa Senators: Game Highlights",
+      "description": "Buffalo Sabres vs. Ottawa Senators: Game Highlights",
+      "published": "2026-12-14T21:58:16Z",
+      "url": "https://www.espn.com/video/clip/_/id/50783340/game-highlights",
+      "source": "ESPN"
+    },
+    {
       "headline": "Fantasy hockey pickups: Add these scorers from league-best Devils offense",
       "description": "Begin your fantasy hockey week with forwards, defensemen, goalies and streamers to add to your lineup.",
       "published": "2026-12-14T18:37:19Z",
@@ -5336,20 +5378,6 @@
       "description": "Tampa Bay Lightning (18-10-4, in the Atlantic Division) vs. Pittsburgh Penguins (13-18-2, in the Metropolitan Division)",
       "published": "2026-12-14T09:11:41Z",
       "url": "http://www.espn.com/nhl/preview?gameId=401892935",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Nashville takes on Seattle following overtime win",
-      "description": "Seattle Kraken (14-13-4, in the Pacific Division) vs. Nashville Predators (17-9-7, in the Central Division)",
-      "published": "2026-12-14T09:11:40Z",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892938",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Blues bring losing streak into game against the Jets",
-      "description": "Winnipeg Jets (16-14-5, in the Central Division) vs. St. Louis Blues (17-14-3, in the Central Division)",
-      "published": "2026-12-14T09:11:39Z",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892937",
       "source": "ESPN"
     }
   ],
@@ -42694,11 +42722,11 @@
       "displayName": "Pittsburgh Penguins",
       "injuries": [
         {
-          "id": "603506",
-          "longComment": "day-to-day",
-          "shortComment": "day-to-day",
-          "status": "Day-To-Day",
-          "date": "2026-12-13T14:25Z",
+          "id": "603665",
+          "longComment": "ir",
+          "shortComment": "ir",
+          "status": "Injured Reserve",
+          "date": "2026-12-14T21:58Z",
           "athlete": {
             "firstName": "Trevor",
             "lastName": "van Riemsdyk",
@@ -43256,6 +43284,17 @@
             "notes": {
               "items": [
                 {
+                  "id": "603665",
+                  "type": "news",
+                  "date": "2026-12-14T21:58Z",
+                  "headline": "ir",
+                  "text": "ir",
+                  "source": "RotoWire",
+                  "injury": {
+                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3025524/injuries/603665?lang=en&region=us"
+                  }
+                },
+                {
                   "id": "603506",
                   "type": "news",
                   "date": "2026-12-13T14:25Z",
@@ -43325,18 +43364,18 @@
             "state": "basic"
           },
           "type": {
-            "id": "6",
-            "name": "INJURY_STATUS_DAYTODAY",
-            "description": "day-to-day",
-            "abbreviation": "DD"
+            "id": "5",
+            "name": "INJURY_STATUS_IR",
+            "description": "Injured Reserve",
+            "abbreviation": "IR"
           },
           "details": {
             "fantasyStatus": {
-              "description": "Day-To-Day",
-              "abbreviation": "Day-To-Day"
+              "description": "IR",
+              "abbreviation": "IR"
             },
             "type": "Upper Body",
-            "returnDate": "2026-12-15"
+            "returnDate": "2026-12-17"
           }
         },
         {
