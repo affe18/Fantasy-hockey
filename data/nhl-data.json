@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:02:10.293074+00:00",
+  "updatedAt": "2026-12-15T03:54:55.012651+00:00",
   "season": "current",
   "sourceStatus": {
     "nhlStats": false,
@@ -64,7 +64,7 @@
         },
         "abbrev": "BUF",
         "score": 4,
-        "sog": 18,
+        "sog": 19,
         "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
       },
       "homeTeam": {
@@ -372,8 +372,23 @@
           "lastName": {
             "default": "Helenius"
           },
-          "goalModifier": "own-goal",
-          "assists": [],
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8484145,
+              "name": {
+                "default": "Z. Benson"
+              },
+              "assistsToDate": 24
+            },
+            {
+              "playerId": 8480839,
+              "name": {
+                "default": "R. Dahlin"
+              },
+              "assistsToDate": 17
+            }
+          ],
           "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8484797.png",
           "teamAbbrev": "BUF",
           "goalsToDate": 4,
@@ -416,7 +431,7 @@
           "sequenceNumber": 657
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 13,
@@ -424,8 +439,8 @@
           "default": "Panthers"
         },
         "abbrev": "FLA",
-        "score": 1,
-        "sog": 17,
+        "score": 3,
+        "sog": 32,
         "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
       },
       "homeTeam": {
@@ -434,24 +449,30 @@
           "default": "Flyers"
         },
         "abbrev": "PHI",
-        "score": 3,
-        "sog": 16,
+        "score": 4,
+        "sog": 19,
         "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
       },
       "gameCenterLink": "/gamecenter/fla-vs-phi/2026/12/14/2026020532",
+      "threeMinRecap": "/video/fla-at-phi-recap-6409717651112",
+      "threeMinRecapFr": "/fr/video/fla-vs-phi-14-12-2026-resume-6409715094112",
+      "condensedGame": "/video/fla-at-phi-condensed-game-6409716179112",
       "clock": {
-        "timeRemaining": "19:16",
-        "secondsRemaining": 1156,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
         "running": false,
         "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "US/Eastern",
-      "period": 3,
+      "period": 5,
       "periodDescriptor": {
-        "number": 3,
-        "periodType": "REG",
+        "number": 5,
+        "periodType": "SO",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "SO"
       },
       "goals": [
         {
@@ -634,6 +655,134 @@
           "highlightClipFr": 6409713539112,
           "discreteClip": 6409713942112,
           "discreteClipFr": 6409712845112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "07:51",
+          "playerId": 8477935,
+          "name": {
+            "default": "S. Bennett"
+          },
+          "firstName": {
+            "default": "Sam"
+          },
+          "lastName": {
+            "default": "Bennett"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8484304,
+              "name": {
+                "default": "U. Balinskis"
+              },
+              "assistsToDate": 3
+            },
+            {
+              "playerId": 8480801,
+              "name": {
+                "default": "B. Tkachuk"
+              },
+              "assistsToDate": 16
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8477935.png",
+          "teamAbbrev": "FLA",
+          "goalsToDate": 14,
+          "awayScore": 2,
+          "homeScore": 3,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/fla-phi-bennett-scores-goal-against-joseph-woll-6409713191112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/fla-phi-bennett-marque-un-but-contre-joseph-woll-6409714647112",
+          "highlightClip": 6409713191112,
+          "highlightClipFr": 6409714647112,
+          "discreteClip": 6409714840112,
+          "discreteClipFr": 6409714354112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "10:04",
+          "playerId": 8477495,
+          "name": {
+            "default": "S. Jones"
+          },
+          "firstName": {
+            "default": "Seth"
+          },
+          "lastName": {
+            "default": "Jones"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8477493,
+              "name": {
+                "default": "A. Barkov"
+              },
+              "assistsToDate": 7
+            },
+            {
+              "playerId": 8477409,
+              "name": {
+                "default": "C. Verhaeghe"
+              },
+              "assistsToDate": 15
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8477495.png",
+          "teamAbbrev": "FLA",
+          "goalsToDate": 6,
+          "awayScore": 3,
+          "homeScore": 3,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/fla-phi-jones-scores-ppg-against-joseph-woll-6409713994112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/fla-phi-jones-marque-un-but-en-a-n-contre-joseph-woll-6409713587112",
+          "highlightClip": 6409713994112,
+          "highlightClipFr": 6409713587112,
+          "discreteClip": 6409714196112,
+          "discreteClipFr": 6409714284112
+        },
+        {
+          "period": 5,
+          "periodDescriptor": {
+            "number": 5,
+            "periodType": "SO",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "00:00",
+          "playerId": 8476461,
+          "name": {
+            "default": "S. Couturier"
+          },
+          "firstName": {
+            "default": "Sean"
+          },
+          "lastName": {
+            "default": "Couturier"
+          },
+          "goalModifier": "none",
+          "assists": [],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8476461.png",
+          "teamAbbrev": "PHI",
+          "awayScore": 3,
+          "homeScore": 4,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/",
+          "highlightClip": 6409716583112,
+          "highlightClipFr": 6409715892112,
+          "discreteClip": 6409716875112,
+          "discreteClipFr": 6409716277112
         }
       ]
     },
@@ -672,7 +821,7 @@
           }
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 22,
@@ -681,7 +830,7 @@
         },
         "abbrev": "EDM",
         "score": 1,
-        "sog": 8,
+        "sog": 20,
         "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
       },
       "homeTeam": {
@@ -691,23 +840,30 @@
         },
         "abbrev": "MTL",
         "score": 4,
-        "sog": 16,
+        "sog": 20,
         "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
       },
       "gameCenterLink": "/gamecenter/edm-vs-mtl/2026/12/14/2026020533",
+      "threeMinRecap": "/video/edm-at-mtl-recap-6409715394112",
+      "threeMinRecapFr": "/fr/video/edm-vs-mtl-14-12-2026-resume-6409716195112",
+      "condensedGame": "/video/edm-at-mtl-condensed-game-6409716897112",
+      "condensedGameFr": "/fr/video/match-condense-oilers-canadiens-14-12-2026-6409716704112",
       "clock": {
-        "timeRemaining": "07:32",
-        "secondsRemaining": 452,
-        "running": true,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
+        "running": false,
         "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "America/Montreal",
-      "period": 2,
+      "period": 3,
       "periodDescriptor": {
-        "number": 2,
+        "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "REG"
       },
       "goals": [
         {
@@ -927,7 +1083,13 @@
           "goalsToDate": 6,
           "awayScore": 1,
           "homeScore": 4,
-          "strength": "ev"
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/edm-mtl-kapanen-scores-goal-against-devon-levi-6409713967112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/edm-mtl-kapanen-marque-un-but-contre-devon-levi-6409713059112",
+          "highlightClip": 6409713967112,
+          "highlightClipFr": 6409713059112,
+          "discreteClip": 6409713267112,
+          "discreteClipFr": 6409712397112
         }
       ]
     },
@@ -965,7 +1127,7 @@
           "sequenceNumber": 398
         }
       ],
-      "gameState": "PRE",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 68,
@@ -973,30 +1135,9 @@
           "default": "Mammoth"
         },
         "abbrev": "UTA",
-        "record": "18-13-3",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-        "odds": [
-          {
-            "providerId": 6,
-            "value": "2.28"
-          },
-          {
-            "providerId": 8,
-            "value": "+131"
-          },
-          {
-            "providerId": 7,
-            "value": "+130"
-          },
-          {
-            "providerId": 9,
-            "value": "+130"
-          },
-          {
-            "providerId": 3,
-            "value": "2.31"
-          }
-        ]
+        "score": 2,
+        "sog": 13,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
       },
       "homeTeam": {
         "id": 21,
@@ -1004,126 +1145,184 @@
           "default": "Avalanche"
         },
         "abbrev": "COL",
-        "record": "20-9-3",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-        "odds": [
-          {
-            "providerId": 6,
-            "value": "1.62"
-          },
-          {
-            "providerId": 8,
-            "value": "-159"
-          },
-          {
-            "providerId": 7,
-            "value": "-156"
-          },
-          {
-            "providerId": 9,
-            "value": "-155"
-          },
-          {
-            "providerId": 3,
-            "value": "1.63"
-          }
-        ]
+        "score": 1,
+        "sog": 13,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
       },
       "gameCenterLink": "/gamecenter/uta-vs-col/2026/12/14/2026020534",
+      "clock": {
+        "timeRemaining": "06:28",
+        "secondsRemaining": 388,
+        "running": false,
+        "inIntermission": true
+      },
       "neutralSite": false,
       "venueTimezone": "America/Denver",
-      "ticketsLink": "https://www.ticketmaster.com/event/1E0064EEB2E09F57?brand=nhl&wt.mc_id=NHL_LEAGUE_COL_SCORES_PG_GM15&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_COL&utm_content=SCORES_PG_GM15",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/1E0064EEB2E09F57?brand=nhl&wt.mc_id=NHL_LEAGUE_COL_SCORES_PG_GM15&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_COL&utm_content=SCORES_PG_GM15",
-      "teamLeaders": [
+      "period": 2,
+      "periodDescriptor": {
+        "number": 2,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "situation": {
+        "homeTeam": {
+          "abbrev": "COL",
+          "strength": 4
+        },
+        "awayTeam": {
+          "abbrev": "UTA",
+          "situationDescriptions": [
+            "PP"
+          ],
+          "strength": 5
+        },
+        "situationCode": "1541"
+      },
+      "goals": [
         {
-          "id": 8483431,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "06:27",
+          "playerId": 8484386,
+          "name": {
+            "default": "D. Simashev"
+          },
           "firstName": {
-            "default": "Logan"
+            "default": "Dmitri"
           },
           "lastName": {
-            "default": "Cooley"
+            "default": "Simashev"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8483431.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8480855,
+              "name": {
+                "default": "J. McBain"
+              },
+              "assistsToDate": 9
+            },
+            {
+              "playerId": 8477346,
+              "name": {
+                "default": "M. Weegar"
+              },
+              "assistsToDate": 10
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8484386.png",
           "teamAbbrev": "UTA",
-          "sweaterNumber": 92,
-          "position": "C",
-          "category": "goals",
-          "value": 17
+          "goalsToDate": 8,
+          "awayScore": 1,
+          "homeScore": 0,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/uta-col-simashev-scores-goal-against-scott-wedgewood-6409712984112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/uta-col-simashev-marque-un-but-contre-scott-wedgewood-6409715029112",
+          "highlightClip": 6409712984112,
+          "highlightClipFr": 6409715029112,
+          "discreteClip": 6409714363112,
+          "discreteClipFr": 6409714085112
         },
         {
-          "id": 8477476,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "13:21",
+          "playerId": 8484386,
+          "name": {
+            "default": "D. Simashev"
+          },
           "firstName": {
-            "default": "Artturi"
+            "default": "Dmitri"
           },
           "lastName": {
-            "default": "Lehkonen"
+            "default": "Simashev"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8477476.png",
-          "teamAbbrev": "COL",
-          "sweaterNumber": 62,
-          "position": "L",
-          "category": "goals",
-          "value": 20
-        },
-        {
-          "id": 8479343,
-          "firstName": {
-            "default": "Clayton"
-          },
-          "lastName": {
-            "default": "Keller"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8479343.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482699,
+              "name": {
+                "default": "D. Guenther"
+              },
+              "assistsToDate": 13
+            },
+            {
+              "playerId": 8479343,
+              "name": {
+                "default": "C. Keller"
+              },
+              "assistsToDate": 29
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8484386.png",
           "teamAbbrev": "UTA",
-          "sweaterNumber": 9,
-          "position": "R",
-          "category": "assists",
-          "value": 28
+          "goalsToDate": 9,
+          "goalInGame": 2,
+          "awayScore": 2,
+          "homeScore": 0,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/uta-col-simashev-scores-ppg-against-scott-wedgewood-6409717582112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/uta-col-simashev-marque-un-but-en-a-n-contre-scott-wedgewood-6409717290112",
+          "highlightClip": 6409717582112,
+          "highlightClipFr": 6409717290112,
+          "discreteClip": 6409718066112,
+          "discreteClipFr": 6409715119112
         },
         {
-          "id": 8480069,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "15:54",
+          "playerId": 8478038,
+          "name": {
+            "default": "D. Toews"
+          },
           "firstName": {
-            "default": "Cale"
+            "default": "Devon"
           },
           "lastName": {
-            "default": "Makar"
+            "default": "Toews"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8480069.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8480069,
+              "name": {
+                "default": "C. Makar"
+              },
+              "assistsToDate": 25
+            },
+            {
+              "playerId": 8475172,
+              "name": {
+                "default": "N. Kadri"
+              },
+              "assistsToDate": 17
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8478038.png",
           "teamAbbrev": "COL",
-          "sweaterNumber": 8,
-          "position": "D",
-          "category": "assists",
-          "value": 24
-        },
-        {
-          "id": 8478872,
-          "firstName": {
-            "default": "Karel"
-          },
-          "lastName": {
-            "default": "Vejmelka"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8478872.png",
-          "teamAbbrev": "UTA",
-          "sweaterNumber": 70,
-          "position": "G",
-          "category": "wins",
-          "value": 12
-        },
-        {
-          "id": 8478406,
-          "firstName": {
-            "default": "Mackenzie"
-          },
-          "lastName": {
-            "default": "Blackwood"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8478406.png",
-          "teamAbbrev": "COL",
-          "sweaterNumber": 39,
-          "position": "G",
-          "category": "wins",
-          "value": 14
+          "goalsToDate": 11,
+          "awayScore": 2,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/uta-col-toews-scores-goal-against-karel-vejmelka-6409718577112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/uta-col-toews-marque-un-but-contre-karel-vejmelka-6409718671112",
+          "highlightClip": 6409718577112,
+          "highlightClipFr": 6409718671112,
+          "discreteClip": 6409716225112,
+          "discreteClipFr": 6409716534112
         }
       ]
     },
@@ -1158,7 +1357,7 @@
           "sequenceNumber": 406
         }
       ],
-      "gameState": "FUT",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 23,
@@ -1166,34 +1365,9 @@
           "default": "Canucks"
         },
         "abbrev": "VAN",
-        "record": "7-26-2",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-        "odds": [
-          {
-            "providerId": 8,
-            "value": "+180"
-          },
-          {
-            "providerId": 6,
-            "value": "2.72"
-          },
-          {
-            "providerId": 7,
-            "value": "+180"
-          },
-          {
-            "providerId": 9,
-            "value": "+180"
-          },
-          {
-            "providerId": 3,
-            "value": "2.70"
-          },
-          {
-            "providerId": 10,
-            "value": "3.80"
-          }
-        ]
+        "score": 1,
+        "sog": 12,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
       },
       "homeTeam": {
         "id": 28,
@@ -1201,130 +1375,169 @@
           "default": "Sharks"
         },
         "abbrev": "SJS",
-        "record": "15-18-3",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-        "odds": [
-          {
-            "providerId": 8,
-            "value": "-224"
-          },
-          {
-            "providerId": 6,
-            "value": "1.46"
-          },
-          {
-            "providerId": 7,
-            "value": "-220"
-          },
-          {
-            "providerId": 9,
-            "value": "-218"
-          },
-          {
-            "providerId": 3,
-            "value": "1.47"
-          },
-          {
-            "providerId": 10,
-            "value": "1.77"
-          }
-        ]
+        "score": 2,
+        "sog": 4,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
       },
       "gameCenterLink": "/gamecenter/van-vs-sjs/2026/12/14/2026020535",
+      "clock": {
+        "timeRemaining": "08:33",
+        "secondsRemaining": 513,
+        "running": false,
+        "inIntermission": true
+      },
       "neutralSite": false,
       "venueTimezone": "US/Pacific",
-      "ticketsLink": "https://www.ticketmaster.com/event/1C0064E79B169C3B?brand=nhl&wt.mc_id=NHL_LEAGUE_SJS_SCORES_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_SJS&utm_content=SCORES_PG_GM18",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/1C0064E79B169C3B?brand=nhl&wt.mc_id=NHL_LEAGUE_SJS_SCORES_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_SJS&utm_content=SCORES_PG_GM18",
-      "teamLeaders": [
+      "period": 1,
+      "periodDescriptor": {
+        "number": 1,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
         {
-          "id": 8483476,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "01:50",
+          "playerId": 8484152,
+          "name": {
+            "default": "L. Cagnoni"
+          },
           "firstName": {
-            "default": "Jonathan"
+            "default": "Luca"
           },
           "lastName": {
-            "default": "Lekkerimäki"
+            "default": "Cagnoni"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483476.png",
-          "teamAbbrev": "VAN",
-          "sweaterNumber": 88,
-          "position": "R",
-          "category": "goals",
-          "value": 10
-        },
-        {
-          "id": 8484801,
-          "firstName": {
-            "default": "Macklin"
-          },
-          "lastName": {
-            "default": "Celebrini"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8475200,
+              "name": {
+                "default": "D. Orlov"
+              },
+              "assistsToDate": 18
+            },
+            {
+              "playerId": 8483481,
+              "name": {
+                "default": "C. Lund"
+              },
+              "assistsToDate": 1
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484152.png",
           "teamAbbrev": "SJS",
-          "sweaterNumber": 71,
-          "position": "C",
-          "category": "goals",
-          "value": 15
+          "goalsToDate": 2,
+          "awayScore": 0,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/van-sjs-cagnoni-scores-goal-against-kevin-lankinen-6409715207112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/van-sjs-cagnoni-marque-un-but-contre-kevin-lankinen-6409716494112",
+          "highlightClip": 6409715207112,
+          "highlightClipFr": 6409716494112,
+          "discreteClip": 6409715919112,
+          "discreteClipFr": 6409715707112
         },
         {
-          "id": 8478444,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "15:20",
+          "playerId": 8474568,
+          "name": {
+            "default": "L. Schenn"
+          },
           "firstName": {
-            "default": "Brock"
+            "default": "Luke"
           },
           "lastName": {
-            "default": "Boeser"
+            "default": "Schenn"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8478444.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8481024,
+              "name": {
+                "default": "L. Karlsson"
+              },
+              "assistsToDate": 8
+            },
+            {
+              "playerId": 8482055,
+              "name": {
+                "default": "D. O'Connor"
+              },
+              "assistsToDate": 4
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8474568.png",
           "teamAbbrev": "VAN",
-          "sweaterNumber": 6,
-          "position": "R",
-          "category": "assists",
-          "value": 23
+          "goalsToDate": 1,
+          "awayScore": 1,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/van-sjs-schenn-scores-goal-against-yaroslav-askarov-6409718870112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/van-sjs-schenn-marque-un-but-contre-yaroslav-askarov-6409716738112",
+          "highlightClip": 6409718870112,
+          "highlightClipFr": 6409716738112,
+          "discreteClip": 6409717127112,
+          "discreteClipFr": 6409717487112
         },
         {
-          "id": 8484801,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "19:13",
+          "playerId": 8484227,
+          "name": {
+            "default": "W. Smith"
+          },
           "firstName": {
-            "default": "Macklin"
+            "default": "Will"
           },
           "lastName": {
-            "default": "Celebrini"
+            "default": "Smith"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8486103,
+              "name": {
+                "default": "I. Stenberg"
+              },
+              "assistsToDate": 15
+            },
+            {
+              "playerId": 8480891,
+              "name": {
+                "default": "M. Kesselring"
+              },
+              "assistsToDate": 7
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484227.png",
           "teamAbbrev": "SJS",
-          "sweaterNumber": 71,
-          "position": "C",
-          "category": "assists",
-          "value": 33
-        },
-        {
-          "id": 8482447,
-          "firstName": {
-            "default": "Leevi"
-          },
-          "lastName": {
-            "default": "Meriläinen"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8482447.png",
-          "teamAbbrev": "VAN",
-          "sweaterNumber": 31,
-          "position": "G",
-          "category": "wins",
-          "value": 4
-        },
-        {
-          "id": 8482137,
-          "firstName": {
-            "default": "Yaroslav"
-          },
-          "lastName": {
-            "default": "Askarov"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8482137.png",
-          "teamAbbrev": "SJS",
-          "sweaterNumber": 30,
-          "position": "G",
-          "category": "wins",
-          "value": 8
+          "goalsToDate": 13,
+          "awayScore": 1,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/van-sjs-smith-scores-goal-against-kevin-lankinen-6409719369112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/van-sjs-smith-marque-un-but-contre-kevin-lankinen-6409717505112",
+          "highlightClip": 6409719369112,
+          "highlightClipFr": 6409717505112,
+          "discreteClip": 6409718979112,
+          "discreteClipFr": 6409718980112
         }
       ]
     }
@@ -1384,7 +1597,7 @@
         },
         "abbrev": "BUF",
         "score": 4,
-        "sog": 18,
+        "sog": 19,
         "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
       },
       "homeTeam": {
@@ -1692,8 +1905,23 @@
           "lastName": {
             "default": "Helenius"
           },
-          "goalModifier": "own-goal",
-          "assists": [],
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8484145,
+              "name": {
+                "default": "Z. Benson"
+              },
+              "assistsToDate": 24
+            },
+            {
+              "playerId": 8480839,
+              "name": {
+                "default": "R. Dahlin"
+              },
+              "assistsToDate": 17
+            }
+          ],
           "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8484797.png",
           "teamAbbrev": "BUF",
           "goalsToDate": 4,
@@ -1736,7 +1964,7 @@
           "sequenceNumber": 657
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 13,
@@ -1744,8 +1972,8 @@
           "default": "Panthers"
         },
         "abbrev": "FLA",
-        "score": 1,
-        "sog": 17,
+        "score": 3,
+        "sog": 32,
         "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
       },
       "homeTeam": {
@@ -1754,24 +1982,30 @@
           "default": "Flyers"
         },
         "abbrev": "PHI",
-        "score": 3,
-        "sog": 16,
+        "score": 4,
+        "sog": 19,
         "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
       },
       "gameCenterLink": "/gamecenter/fla-vs-phi/2026/12/14/2026020532",
+      "threeMinRecap": "/video/fla-at-phi-recap-6409717651112",
+      "threeMinRecapFr": "/fr/video/fla-vs-phi-14-12-2026-resume-6409715094112",
+      "condensedGame": "/video/fla-at-phi-condensed-game-6409716179112",
       "clock": {
-        "timeRemaining": "19:16",
-        "secondsRemaining": 1156,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
         "running": false,
         "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "US/Eastern",
-      "period": 3,
+      "period": 5,
       "periodDescriptor": {
-        "number": 3,
-        "periodType": "REG",
+        "number": 5,
+        "periodType": "SO",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "SO"
       },
       "goals": [
         {
@@ -1954,6 +2188,134 @@
           "highlightClipFr": 6409713539112,
           "discreteClip": 6409713942112,
           "discreteClipFr": 6409712845112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "07:51",
+          "playerId": 8477935,
+          "name": {
+            "default": "S. Bennett"
+          },
+          "firstName": {
+            "default": "Sam"
+          },
+          "lastName": {
+            "default": "Bennett"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8484304,
+              "name": {
+                "default": "U. Balinskis"
+              },
+              "assistsToDate": 3
+            },
+            {
+              "playerId": 8480801,
+              "name": {
+                "default": "B. Tkachuk"
+              },
+              "assistsToDate": 16
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8477935.png",
+          "teamAbbrev": "FLA",
+          "goalsToDate": 14,
+          "awayScore": 2,
+          "homeScore": 3,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/fla-phi-bennett-scores-goal-against-joseph-woll-6409713191112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/fla-phi-bennett-marque-un-but-contre-joseph-woll-6409714647112",
+          "highlightClip": 6409713191112,
+          "highlightClipFr": 6409714647112,
+          "discreteClip": 6409714840112,
+          "discreteClipFr": 6409714354112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "10:04",
+          "playerId": 8477495,
+          "name": {
+            "default": "S. Jones"
+          },
+          "firstName": {
+            "default": "Seth"
+          },
+          "lastName": {
+            "default": "Jones"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8477493,
+              "name": {
+                "default": "A. Barkov"
+              },
+              "assistsToDate": 7
+            },
+            {
+              "playerId": 8477409,
+              "name": {
+                "default": "C. Verhaeghe"
+              },
+              "assistsToDate": 15
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8477495.png",
+          "teamAbbrev": "FLA",
+          "goalsToDate": 6,
+          "awayScore": 3,
+          "homeScore": 3,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/fla-phi-jones-scores-ppg-against-joseph-woll-6409713994112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/fla-phi-jones-marque-un-but-en-a-n-contre-joseph-woll-6409713587112",
+          "highlightClip": 6409713994112,
+          "highlightClipFr": 6409713587112,
+          "discreteClip": 6409714196112,
+          "discreteClipFr": 6409714284112
+        },
+        {
+          "period": 5,
+          "periodDescriptor": {
+            "number": 5,
+            "periodType": "SO",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "00:00",
+          "playerId": 8476461,
+          "name": {
+            "default": "S. Couturier"
+          },
+          "firstName": {
+            "default": "Sean"
+          },
+          "lastName": {
+            "default": "Couturier"
+          },
+          "goalModifier": "none",
+          "assists": [],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8476461.png",
+          "teamAbbrev": "PHI",
+          "awayScore": 3,
+          "homeScore": 4,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/",
+          "highlightClip": 6409716583112,
+          "highlightClipFr": 6409715892112,
+          "discreteClip": 6409716875112,
+          "discreteClipFr": 6409716277112
         }
       ]
     },
@@ -1992,7 +2354,7 @@
           }
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 22,
@@ -2001,7 +2363,7 @@
         },
         "abbrev": "EDM",
         "score": 1,
-        "sog": 8,
+        "sog": 20,
         "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
       },
       "homeTeam": {
@@ -2011,23 +2373,30 @@
         },
         "abbrev": "MTL",
         "score": 4,
-        "sog": 16,
+        "sog": 20,
         "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
       },
       "gameCenterLink": "/gamecenter/edm-vs-mtl/2026/12/14/2026020533",
+      "threeMinRecap": "/video/edm-at-mtl-recap-6409715394112",
+      "threeMinRecapFr": "/fr/video/edm-vs-mtl-14-12-2026-resume-6409716195112",
+      "condensedGame": "/video/edm-at-mtl-condensed-game-6409716897112",
+      "condensedGameFr": "/fr/video/match-condense-oilers-canadiens-14-12-2026-6409716704112",
       "clock": {
-        "timeRemaining": "07:32",
-        "secondsRemaining": 452,
-        "running": true,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
+        "running": false,
         "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "America/Montreal",
-      "period": 2,
+      "period": 3,
       "periodDescriptor": {
-        "number": 2,
+        "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "REG"
       },
       "goals": [
         {
@@ -2247,7 +2616,13 @@
           "goalsToDate": 6,
           "awayScore": 1,
           "homeScore": 4,
-          "strength": "ev"
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/edm-mtl-kapanen-scores-goal-against-devon-levi-6409713967112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/edm-mtl-kapanen-marque-un-but-contre-devon-levi-6409713059112",
+          "highlightClip": 6409713967112,
+          "highlightClipFr": 6409713059112,
+          "discreteClip": 6409713267112,
+          "discreteClipFr": 6409712397112
         }
       ]
     },
@@ -2285,7 +2660,7 @@
           "sequenceNumber": 398
         }
       ],
-      "gameState": "PRE",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 68,
@@ -2293,30 +2668,9 @@
           "default": "Mammoth"
         },
         "abbrev": "UTA",
-        "record": "18-13-3",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-        "odds": [
-          {
-            "providerId": 6,
-            "value": "2.28"
-          },
-          {
-            "providerId": 8,
-            "value": "+131"
-          },
-          {
-            "providerId": 7,
-            "value": "+130"
-          },
-          {
-            "providerId": 9,
-            "value": "+130"
-          },
-          {
-            "providerId": 3,
-            "value": "2.31"
-          }
-        ]
+        "score": 2,
+        "sog": 13,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
       },
       "homeTeam": {
         "id": 21,
@@ -2324,126 +2678,184 @@
           "default": "Avalanche"
         },
         "abbrev": "COL",
-        "record": "20-9-3",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-        "odds": [
-          {
-            "providerId": 6,
-            "value": "1.62"
-          },
-          {
-            "providerId": 8,
-            "value": "-159"
-          },
-          {
-            "providerId": 7,
-            "value": "-156"
-          },
-          {
-            "providerId": 9,
-            "value": "-155"
-          },
-          {
-            "providerId": 3,
-            "value": "1.63"
-          }
-        ]
+        "score": 1,
+        "sog": 13,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
       },
       "gameCenterLink": "/gamecenter/uta-vs-col/2026/12/14/2026020534",
+      "clock": {
+        "timeRemaining": "06:28",
+        "secondsRemaining": 388,
+        "running": false,
+        "inIntermission": true
+      },
       "neutralSite": false,
       "venueTimezone": "America/Denver",
-      "ticketsLink": "https://www.ticketmaster.com/event/1E0064EEB2E09F57?brand=nhl&wt.mc_id=NHL_LEAGUE_COL_SCORES_PG_GM15&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_COL&utm_content=SCORES_PG_GM15",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/1E0064EEB2E09F57?brand=nhl&wt.mc_id=NHL_LEAGUE_COL_SCORES_PG_GM15&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_COL&utm_content=SCORES_PG_GM15",
-      "teamLeaders": [
+      "period": 2,
+      "periodDescriptor": {
+        "number": 2,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "situation": {
+        "homeTeam": {
+          "abbrev": "COL",
+          "strength": 4
+        },
+        "awayTeam": {
+          "abbrev": "UTA",
+          "situationDescriptions": [
+            "PP"
+          ],
+          "strength": 5
+        },
+        "situationCode": "1541"
+      },
+      "goals": [
         {
-          "id": 8483431,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "06:27",
+          "playerId": 8484386,
+          "name": {
+            "default": "D. Simashev"
+          },
           "firstName": {
-            "default": "Logan"
+            "default": "Dmitri"
           },
           "lastName": {
-            "default": "Cooley"
+            "default": "Simashev"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8483431.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8480855,
+              "name": {
+                "default": "J. McBain"
+              },
+              "assistsToDate": 9
+            },
+            {
+              "playerId": 8477346,
+              "name": {
+                "default": "M. Weegar"
+              },
+              "assistsToDate": 10
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8484386.png",
           "teamAbbrev": "UTA",
-          "sweaterNumber": 92,
-          "position": "C",
-          "category": "goals",
-          "value": 17
+          "goalsToDate": 8,
+          "awayScore": 1,
+          "homeScore": 0,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/uta-col-simashev-scores-goal-against-scott-wedgewood-6409712984112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/uta-col-simashev-marque-un-but-contre-scott-wedgewood-6409715029112",
+          "highlightClip": 6409712984112,
+          "highlightClipFr": 6409715029112,
+          "discreteClip": 6409714363112,
+          "discreteClipFr": 6409714085112
         },
         {
-          "id": 8477476,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "13:21",
+          "playerId": 8484386,
+          "name": {
+            "default": "D. Simashev"
+          },
           "firstName": {
-            "default": "Artturi"
+            "default": "Dmitri"
           },
           "lastName": {
-            "default": "Lehkonen"
+            "default": "Simashev"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8477476.png",
-          "teamAbbrev": "COL",
-          "sweaterNumber": 62,
-          "position": "L",
-          "category": "goals",
-          "value": 20
-        },
-        {
-          "id": 8479343,
-          "firstName": {
-            "default": "Clayton"
-          },
-          "lastName": {
-            "default": "Keller"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8479343.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482699,
+              "name": {
+                "default": "D. Guenther"
+              },
+              "assistsToDate": 13
+            },
+            {
+              "playerId": 8479343,
+              "name": {
+                "default": "C. Keller"
+              },
+              "assistsToDate": 29
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8484386.png",
           "teamAbbrev": "UTA",
-          "sweaterNumber": 9,
-          "position": "R",
-          "category": "assists",
-          "value": 28
+          "goalsToDate": 9,
+          "goalInGame": 2,
+          "awayScore": 2,
+          "homeScore": 0,
+          "strength": "pp",
+          "highlightClipSharingUrl": "https://nhl.com/video/uta-col-simashev-scores-ppg-against-scott-wedgewood-6409717582112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/uta-col-simashev-marque-un-but-en-a-n-contre-scott-wedgewood-6409717290112",
+          "highlightClip": 6409717582112,
+          "highlightClipFr": 6409717290112,
+          "discreteClip": 6409718066112,
+          "discreteClipFr": 6409715119112
         },
         {
-          "id": 8480069,
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "15:54",
+          "playerId": 8478038,
+          "name": {
+            "default": "D. Toews"
+          },
           "firstName": {
-            "default": "Cale"
+            "default": "Devon"
           },
           "lastName": {
-            "default": "Makar"
+            "default": "Toews"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8480069.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8480069,
+              "name": {
+                "default": "C. Makar"
+              },
+              "assistsToDate": 25
+            },
+            {
+              "playerId": 8475172,
+              "name": {
+                "default": "N. Kadri"
+              },
+              "assistsToDate": 17
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8478038.png",
           "teamAbbrev": "COL",
-          "sweaterNumber": 8,
-          "position": "D",
-          "category": "assists",
-          "value": 24
-        },
-        {
-          "id": 8478872,
-          "firstName": {
-            "default": "Karel"
-          },
-          "lastName": {
-            "default": "Vejmelka"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8478872.png",
-          "teamAbbrev": "UTA",
-          "sweaterNumber": 70,
-          "position": "G",
-          "category": "wins",
-          "value": 12
-        },
-        {
-          "id": 8478406,
-          "firstName": {
-            "default": "Mackenzie"
-          },
-          "lastName": {
-            "default": "Blackwood"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8478406.png",
-          "teamAbbrev": "COL",
-          "sweaterNumber": 39,
-          "position": "G",
-          "category": "wins",
-          "value": 14
+          "goalsToDate": 11,
+          "awayScore": 2,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/uta-col-toews-scores-goal-against-karel-vejmelka-6409718577112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/uta-col-toews-marque-un-but-contre-karel-vejmelka-6409718671112",
+          "highlightClip": 6409718577112,
+          "highlightClipFr": 6409718671112,
+          "discreteClip": 6409716225112,
+          "discreteClipFr": 6409716534112
         }
       ]
     },
@@ -2478,7 +2890,7 @@
           "sequenceNumber": 406
         }
       ],
-      "gameState": "FUT",
+      "gameState": "LIVE",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 23,
@@ -2486,34 +2898,9 @@
           "default": "Canucks"
         },
         "abbrev": "VAN",
-        "record": "7-26-2",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-        "odds": [
-          {
-            "providerId": 8,
-            "value": "+180"
-          },
-          {
-            "providerId": 6,
-            "value": "2.72"
-          },
-          {
-            "providerId": 7,
-            "value": "+180"
-          },
-          {
-            "providerId": 9,
-            "value": "+180"
-          },
-          {
-            "providerId": 3,
-            "value": "2.70"
-          },
-          {
-            "providerId": 10,
-            "value": "3.80"
-          }
-        ]
+        "score": 1,
+        "sog": 12,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
       },
       "homeTeam": {
         "id": 28,
@@ -2521,130 +2908,169 @@
           "default": "Sharks"
         },
         "abbrev": "SJS",
-        "record": "15-18-3",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-        "odds": [
-          {
-            "providerId": 8,
-            "value": "-224"
-          },
-          {
-            "providerId": 6,
-            "value": "1.46"
-          },
-          {
-            "providerId": 7,
-            "value": "-220"
-          },
-          {
-            "providerId": 9,
-            "value": "-218"
-          },
-          {
-            "providerId": 3,
-            "value": "1.47"
-          },
-          {
-            "providerId": 10,
-            "value": "1.77"
-          }
-        ]
+        "score": 2,
+        "sog": 4,
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
       },
       "gameCenterLink": "/gamecenter/van-vs-sjs/2026/12/14/2026020535",
+      "clock": {
+        "timeRemaining": "08:33",
+        "secondsRemaining": 513,
+        "running": false,
+        "inIntermission": true
+      },
       "neutralSite": false,
       "venueTimezone": "US/Pacific",
-      "ticketsLink": "https://www.ticketmaster.com/event/1C0064E79B169C3B?brand=nhl&wt.mc_id=NHL_LEAGUE_SJS_SCORES_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_SJS&utm_content=SCORES_PG_GM18",
-      "ticketsLinkFr": "https://www.ticketmaster.com/event/1C0064E79B169C3B?brand=nhl&wt.mc_id=NHL_LEAGUE_SJS_SCORES_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_SJS&utm_content=SCORES_PG_GM18",
-      "teamLeaders": [
+      "period": 1,
+      "periodDescriptor": {
+        "number": 1,
+        "periodType": "REG",
+        "maxRegulationPeriods": 3
+      },
+      "goals": [
         {
-          "id": 8483476,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "01:50",
+          "playerId": 8484152,
+          "name": {
+            "default": "L. Cagnoni"
+          },
           "firstName": {
-            "default": "Jonathan"
+            "default": "Luca"
           },
           "lastName": {
-            "default": "Lekkerimäki"
+            "default": "Cagnoni"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483476.png",
-          "teamAbbrev": "VAN",
-          "sweaterNumber": 88,
-          "position": "R",
-          "category": "goals",
-          "value": 10
-        },
-        {
-          "id": 8484801,
-          "firstName": {
-            "default": "Macklin"
-          },
-          "lastName": {
-            "default": "Celebrini"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8475200,
+              "name": {
+                "default": "D. Orlov"
+              },
+              "assistsToDate": 18
+            },
+            {
+              "playerId": 8483481,
+              "name": {
+                "default": "C. Lund"
+              },
+              "assistsToDate": 1
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484152.png",
           "teamAbbrev": "SJS",
-          "sweaterNumber": 71,
-          "position": "C",
-          "category": "goals",
-          "value": 15
+          "goalsToDate": 2,
+          "awayScore": 0,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/van-sjs-cagnoni-scores-goal-against-kevin-lankinen-6409715207112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/van-sjs-cagnoni-marque-un-but-contre-kevin-lankinen-6409716494112",
+          "highlightClip": 6409715207112,
+          "highlightClipFr": 6409716494112,
+          "discreteClip": 6409715919112,
+          "discreteClipFr": 6409715707112
         },
         {
-          "id": 8478444,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "15:20",
+          "playerId": 8474568,
+          "name": {
+            "default": "L. Schenn"
+          },
           "firstName": {
-            "default": "Brock"
+            "default": "Luke"
           },
           "lastName": {
-            "default": "Boeser"
+            "default": "Schenn"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8478444.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8481024,
+              "name": {
+                "default": "L. Karlsson"
+              },
+              "assistsToDate": 8
+            },
+            {
+              "playerId": 8482055,
+              "name": {
+                "default": "D. O'Connor"
+              },
+              "assistsToDate": 4
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8474568.png",
           "teamAbbrev": "VAN",
-          "sweaterNumber": 6,
-          "position": "R",
-          "category": "assists",
-          "value": 23
+          "goalsToDate": 1,
+          "awayScore": 1,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/van-sjs-schenn-scores-goal-against-yaroslav-askarov-6409718870112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/van-sjs-schenn-marque-un-but-contre-yaroslav-askarov-6409716738112",
+          "highlightClip": 6409718870112,
+          "highlightClipFr": 6409716738112,
+          "discreteClip": 6409717127112,
+          "discreteClipFr": 6409717487112
         },
         {
-          "id": 8484801,
+          "period": 1,
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "19:13",
+          "playerId": 8484227,
+          "name": {
+            "default": "W. Smith"
+          },
           "firstName": {
-            "default": "Macklin"
+            "default": "Will"
           },
           "lastName": {
-            "default": "Celebrini"
+            "default": "Smith"
           },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484801.png",
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8486103,
+              "name": {
+                "default": "I. Stenberg"
+              },
+              "assistsToDate": 15
+            },
+            {
+              "playerId": 8480891,
+              "name": {
+                "default": "M. Kesselring"
+              },
+              "assistsToDate": 7
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484227.png",
           "teamAbbrev": "SJS",
-          "sweaterNumber": 71,
-          "position": "C",
-          "category": "assists",
-          "value": 33
-        },
-        {
-          "id": 8482447,
-          "firstName": {
-            "default": "Leevi"
-          },
-          "lastName": {
-            "default": "Meriläinen"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8482447.png",
-          "teamAbbrev": "VAN",
-          "sweaterNumber": 31,
-          "position": "G",
-          "category": "wins",
-          "value": 4
-        },
-        {
-          "id": 8482137,
-          "firstName": {
-            "default": "Yaroslav"
-          },
-          "lastName": {
-            "default": "Askarov"
-          },
-          "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8482137.png",
-          "teamAbbrev": "SJS",
-          "sweaterNumber": 30,
-          "position": "G",
-          "category": "wins",
-          "value": 8
+          "goalsToDate": 13,
+          "awayScore": 1,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/van-sjs-smith-scores-goal-against-kevin-lankinen-6409719369112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/van-sjs-smith-marque-un-but-contre-kevin-lankinen-6409717505112",
+          "highlightClip": 6409719369112,
+          "highlightClipFr": 6409717505112,
+          "discreteClip": 6409718979112,
+          "discreteClipFr": 6409718980112
         }
       ]
     }
@@ -2655,7 +3081,7 @@
       "conferenceHomeSequence": 2,
       "conferenceL10Sequence": 2,
       "conferenceName": "Eastern",
-      "conferenceRoadSequence": 1,
+      "conferenceRoadSequence": 2,
       "conferenceSequence": 1,
       "date": "2026-12-14",
       "divisionAbbrev": "M",
@@ -2695,7 +3121,7 @@
       "l10Wins": 9,
       "leagueHomeSequence": 2,
       "leagueL10Sequence": 2,
-      "leagueRoadSequence": 3,
+      "leagueRoadSequence": 4,
       "leagueSequence": 1,
       "losses": 4,
       "otLosses": 3,
@@ -2746,24 +3172,24 @@
     {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 6,
-      "conferenceL10Sequence": 2,
+      "conferenceL10Sequence": 4,
       "conferenceName": "Western",
       "conferenceRoadSequence": 1,
       "conferenceSequence": 1,
       "date": "2026-12-14",
       "divisionAbbrev": "P",
       "divisionHomeSequence": 2,
-      "divisionL10Sequence": 1,
+      "divisionL10Sequence": 2,
       "divisionName": "Pacific",
       "divisionRoadSequence": 1,
       "divisionSequence": 1,
       "gameTypeId": 2,
-      "gamesPlayed": 35,
-      "goalDifferential": 33,
-      "goalDifferentialPctg": 0.942857,
-      "goalAgainst": 96,
-      "goalFor": 129,
-      "goalsForPctg": 3.685714,
+      "gamesPlayed": 36,
+      "goalDifferential": 30,
+      "goalDifferentialPctg": 0.833333,
+      "goalAgainst": 100,
+      "goalFor": 130,
+      "goalsForPctg": 3.611111,
       "homeGamesPlayed": 16,
       "homeGoalDifferential": 2,
       "homeGoalsAgainst": 53,
@@ -2776,36 +3202,36 @@
       "homeTies": 0,
       "homeWins": 9,
       "l10GamesPlayed": 10,
-      "l10GoalDifferential": 8,
-      "l10GoalsAgainst": 24,
-      "l10GoalsFor": 32,
-      "l10Losses": 2,
-      "l10OtLosses": 1,
-      "l10Points": 15,
+      "l10GoalDifferential": 6,
+      "l10GoalsAgainst": 23,
+      "l10GoalsFor": 29,
+      "l10Losses": 3,
+      "l10OtLosses": 0,
+      "l10Points": 14,
       "l10RegulationPlusOtWins": 6,
       "l10RegulationWins": 4,
       "l10Ties": 0,
       "l10Wins": 7,
       "leagueHomeSequence": 12,
-      "leagueL10Sequence": 5,
+      "leagueL10Sequence": 9,
       "leagueRoadSequence": 1,
       "leagueSequence": 2,
-      "losses": 7,
+      "losses": 8,
       "otLosses": 4,
       "placeName": {
         "default": "Edmonton"
       },
-      "pointPctg": 0.742857,
+      "pointPctg": 0.722222,
       "points": 52,
-      "regulationPlusOtWinPctg": 0.628571,
+      "regulationPlusOtWinPctg": 0.611111,
       "regulationPlusOtWins": 22,
-      "regulationWinPctg": 0.514286,
+      "regulationWinPctg": 0.5,
       "regulationWins": 18,
-      "roadGamesPlayed": 19,
-      "roadGoalDifferential": 31,
-      "roadGoalsAgainst": 43,
-      "roadGoalsFor": 74,
-      "roadLosses": 2,
+      "roadGamesPlayed": 20,
+      "roadGoalDifferential": 28,
+      "roadGoalsAgainst": 47,
+      "roadGoalsFor": 75,
+      "roadLosses": 3,
       "roadOtLosses": 2,
       "roadPoints": 32,
       "roadRegulationPlusOtWins": 15,
@@ -2815,8 +3241,8 @@
       "seasonId": 20262027,
       "shootoutLosses": 3,
       "shootoutWins": 2,
-      "streakCode": "W",
-      "streakCount": 7,
+      "streakCode": "L",
+      "streakCount": 1,
       "teamName": {
         "default": "Edmonton Oilers",
         "fr": "Oilers d'Edmonton"
@@ -2832,7 +3258,7 @@
       "ties": 0,
       "waiversSequence": 30,
       "wildcardSequence": 0,
-      "winPctg": 0.685714,
+      "winPctg": 0.666667,
       "wins": 24
     },
     {
@@ -3063,7 +3489,7 @@
       "l10Ties": 0,
       "l10Wins": 6,
       "leagueHomeSequence": 3,
-      "leagueL10Sequence": 8,
+      "leagueL10Sequence": 7,
       "leagueRoadSequence": 10,
       "leagueSequence": 5,
       "losses": 9,
@@ -3115,14 +3541,14 @@
     {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 3,
-      "conferenceL10Sequence": 4,
+      "conferenceL10Sequence": 3,
       "conferenceName": "Western",
       "conferenceRoadSequence": 3,
       "conferenceSequence": 3,
       "date": "2026-12-14",
       "divisionAbbrev": "P",
       "divisionHomeSequence": 1,
-      "divisionL10Sequence": 2,
+      "divisionL10Sequence": 1,
       "divisionName": "Pacific",
       "divisionRoadSequence": 2,
       "divisionSequence": 2,
@@ -3156,7 +3582,7 @@
       "l10Ties": 0,
       "l10Wins": 6,
       "leagueHomeSequence": 7,
-      "leagueL10Sequence": 9,
+      "leagueL10Sequence": 8,
       "leagueRoadSequence": 8,
       "leagueSequence": 6,
       "losses": 8,
@@ -3205,6 +3631,99 @@
       "wins": 19
     },
     {
+      "conferenceAbbrev": "E",
+      "conferenceHomeSequence": 7,
+      "conferenceL10Sequence": 3,
+      "conferenceName": "Eastern",
+      "conferenceRoadSequence": 1,
+      "conferenceSequence": 4,
+      "date": "2026-12-14",
+      "divisionAbbrev": "A",
+      "divisionHomeSequence": 4,
+      "divisionL10Sequence": 1,
+      "divisionName": "Atlantic",
+      "divisionRoadSequence": 1,
+      "divisionSequence": 2,
+      "gameTypeId": 2,
+      "gamesPlayed": 34,
+      "goalDifferential": 15,
+      "goalDifferentialPctg": 0.441176,
+      "goalAgainst": 97,
+      "goalFor": 112,
+      "goalsForPctg": 3.294118,
+      "homeGamesPlayed": 13,
+      "homeGoalDifferential": 12,
+      "homeGoalsAgainst": 39,
+      "homeGoalsFor": 51,
+      "homeLosses": 4,
+      "homeOtLosses": 0,
+      "homePoints": 18,
+      "homeRegulationPlusOtWins": 9,
+      "homeRegulationWins": 8,
+      "homeTies": 0,
+      "homeWins": 9,
+      "l10GamesPlayed": 10,
+      "l10GoalDifferential": 10,
+      "l10GoalsAgainst": 26,
+      "l10GoalsFor": 36,
+      "l10Losses": 2,
+      "l10OtLosses": 1,
+      "l10Points": 15,
+      "l10RegulationPlusOtWins": 6,
+      "l10RegulationWins": 6,
+      "l10Ties": 0,
+      "l10Wins": 7,
+      "leagueHomeSequence": 18,
+      "leagueL10Sequence": 4,
+      "leagueRoadSequence": 3,
+      "leagueSequence": 7,
+      "losses": 10,
+      "otLosses": 4,
+      "placeName": {
+        "default": "Florida",
+        "fr": "Floride"
+      },
+      "pointPctg": 0.647059,
+      "points": 44,
+      "regulationPlusOtWinPctg": 0.558824,
+      "regulationPlusOtWins": 19,
+      "regulationWinPctg": 0.5,
+      "regulationWins": 17,
+      "roadGamesPlayed": 21,
+      "roadGoalDifferential": 3,
+      "roadGoalsAgainst": 58,
+      "roadGoalsFor": 61,
+      "roadLosses": 6,
+      "roadOtLosses": 4,
+      "roadPoints": 26,
+      "roadRegulationPlusOtWins": 10,
+      "roadRegulationWins": 9,
+      "roadTies": 0,
+      "roadWins": 11,
+      "seasonId": 20262027,
+      "shootoutLosses": 1,
+      "shootoutWins": 1,
+      "streakCode": "OT",
+      "streakCount": 1,
+      "teamName": {
+        "default": "Florida Panthers",
+        "fr": "Panthers de la Floride"
+      },
+      "teamCommonName": {
+        "default": "Panthers"
+      },
+      "teamAbbrev": {
+        "default": "FLA"
+      },
+      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/FLA_dark.svg",
+      "ties": 0,
+      "waiversSequence": 24,
+      "wildcardSequence": 0,
+      "winPctg": 0.588235,
+      "wins": 20
+    },
+    {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 4,
       "conferenceL10Sequence": 1,
@@ -3248,9 +3767,9 @@
       "l10Ties": 0,
       "l10Wins": 8,
       "leagueHomeSequence": 8,
-      "leagueL10Sequence": 4,
+      "leagueL10Sequence": 3,
       "leagueRoadSequence": 11,
-      "leagueSequence": 7,
+      "leagueSequence": 8,
       "losses": 9,
       "otLosses": 3,
       "placeName": {
@@ -3297,102 +3816,9 @@
       "wins": 20
     },
     {
-      "conferenceAbbrev": "E",
-      "conferenceHomeSequence": 7,
-      "conferenceL10Sequence": 3,
-      "conferenceName": "Eastern",
-      "conferenceRoadSequence": 2,
-      "conferenceSequence": 4,
-      "date": "2026-12-14",
-      "divisionAbbrev": "A",
-      "divisionHomeSequence": 4,
-      "divisionL10Sequence": 1,
-      "divisionName": "Atlantic",
-      "divisionRoadSequence": 1,
-      "divisionSequence": 2,
-      "gameTypeId": 2,
-      "gamesPlayed": 33,
-      "goalDifferential": 16,
-      "goalDifferentialPctg": 0.484848,
-      "goalAgainst": 93,
-      "goalFor": 109,
-      "goalsForPctg": 3.30303,
-      "homeGamesPlayed": 13,
-      "homeGoalDifferential": 12,
-      "homeGoalsAgainst": 39,
-      "homeGoalsFor": 51,
-      "homeLosses": 4,
-      "homeOtLosses": 0,
-      "homePoints": 18,
-      "homeRegulationPlusOtWins": 9,
-      "homeRegulationWins": 8,
-      "homeTies": 0,
-      "homeWins": 9,
-      "l10GamesPlayed": 10,
-      "l10GoalDifferential": 12,
-      "l10GoalsAgainst": 25,
-      "l10GoalsFor": 37,
-      "l10Losses": 2,
-      "l10OtLosses": 0,
-      "l10Points": 16,
-      "l10RegulationPlusOtWins": 7,
-      "l10RegulationWins": 7,
-      "l10Ties": 0,
-      "l10Wins": 8,
-      "leagueHomeSequence": 18,
-      "leagueL10Sequence": 3,
-      "leagueRoadSequence": 4,
-      "leagueSequence": 8,
-      "losses": 10,
-      "otLosses": 3,
-      "placeName": {
-        "default": "Florida",
-        "fr": "Floride"
-      },
-      "pointPctg": 0.651515,
-      "points": 43,
-      "regulationPlusOtWinPctg": 0.575758,
-      "regulationPlusOtWins": 19,
-      "regulationWinPctg": 0.515152,
-      "regulationWins": 17,
-      "roadGamesPlayed": 20,
-      "roadGoalDifferential": 4,
-      "roadGoalsAgainst": 54,
-      "roadGoalsFor": 58,
-      "roadLosses": 6,
-      "roadOtLosses": 3,
-      "roadPoints": 25,
-      "roadRegulationPlusOtWins": 10,
-      "roadRegulationWins": 9,
-      "roadTies": 0,
-      "roadWins": 11,
-      "seasonId": 20262027,
-      "shootoutLosses": 0,
-      "shootoutWins": 1,
-      "streakCode": "W",
-      "streakCount": 3,
-      "teamName": {
-        "default": "Florida Panthers",
-        "fr": "Panthers de la Floride"
-      },
-      "teamCommonName": {
-        "default": "Panthers"
-      },
-      "teamAbbrev": {
-        "default": "FLA"
-      },
-      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/FLA_dark.svg",
-      "ties": 0,
-      "waiversSequence": 24,
-      "wildcardSequence": 0,
-      "winPctg": 0.606061,
-      "wins": 20
-    },
-    {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 2,
-      "conferenceL10Sequence": 3,
+      "conferenceL10Sequence": 2,
       "conferenceName": "Western",
       "conferenceRoadSequence": 8,
       "conferenceSequence": 5,
@@ -3433,7 +3859,7 @@
       "l10Ties": 0,
       "l10Wins": 7,
       "leagueHomeSequence": 6,
-      "leagueL10Sequence": 7,
+      "leagueL10Sequence": 6,
       "leagueRoadSequence": 15,
       "leagueSequence": 9,
       "losses": 9,
@@ -3576,14 +4002,14 @@
     {
       "conferenceAbbrev": "E",
       "conferenceHomeSequence": 5,
-      "conferenceL10Sequence": 13,
+      "conferenceL10Sequence": 14,
       "conferenceName": "Eastern",
       "conferenceRoadSequence": 8,
       "conferenceSequence": 5,
       "date": "2026-12-14",
       "divisionAbbrev": "A",
       "divisionHomeSequence": 2,
-      "divisionL10Sequence": 6,
+      "divisionL10Sequence": 7,
       "divisionName": "Atlantic",
       "divisionRoadSequence": 5,
       "divisionSequence": 3,
@@ -3617,7 +4043,7 @@
       "l10Ties": 0,
       "l10Wins": 3,
       "leagueHomeSequence": 9,
-      "leagueL10Sequence": 28,
+      "leagueL10Sequence": 29,
       "leagueRoadSequence": 16,
       "leagueSequence": 11,
       "losses": 10,
@@ -3666,6 +4092,98 @@
       "wins": 18
     },
     {
+      "conferenceAbbrev": "E",
+      "conferenceHomeSequence": 9,
+      "conferenceL10Sequence": 13,
+      "conferenceName": "Eastern",
+      "conferenceRoadSequence": 4,
+      "conferenceSequence": 6,
+      "date": "2026-12-14",
+      "divisionAbbrev": "A",
+      "divisionHomeSequence": 5,
+      "divisionL10Sequence": 6,
+      "divisionName": "Atlantic",
+      "divisionRoadSequence": 3,
+      "divisionSequence": 4,
+      "gameTypeId": 2,
+      "gamesPlayed": 35,
+      "goalDifferential": -3,
+      "goalDifferentialPctg": -0.085714,
+      "goalAgainst": 104,
+      "goalFor": 101,
+      "goalsForPctg": 2.885714,
+      "homeGamesPlayed": 19,
+      "homeGoalDifferential": -8,
+      "homeGoalsAgainst": 62,
+      "homeGoalsFor": 54,
+      "homeLosses": 8,
+      "homeOtLosses": 4,
+      "homePoints": 18,
+      "homeRegulationPlusOtWins": 5,
+      "homeRegulationWins": 3,
+      "homeTies": 0,
+      "homeWins": 7,
+      "l10GamesPlayed": 10,
+      "l10GoalDifferential": -8,
+      "l10GoalsAgainst": 31,
+      "l10GoalsFor": 23,
+      "l10Losses": 5,
+      "l10OtLosses": 2,
+      "l10Points": 8,
+      "l10RegulationPlusOtWins": 3,
+      "l10RegulationWins": 3,
+      "l10Ties": 0,
+      "l10Wins": 3,
+      "leagueHomeSequence": 20,
+      "leagueL10Sequence": 28,
+      "leagueRoadSequence": 6,
+      "leagueSequence": 12,
+      "losses": 12,
+      "otLosses": 6,
+      "placeName": {
+        "default": "Montréal"
+      },
+      "pointPctg": 0.571429,
+      "points": 40,
+      "regulationPlusOtWinPctg": 0.428571,
+      "regulationPlusOtWins": 15,
+      "regulationWinPctg": 0.342857,
+      "regulationWins": 12,
+      "roadGamesPlayed": 16,
+      "roadGoalDifferential": 5,
+      "roadGoalsAgainst": 42,
+      "roadGoalsFor": 47,
+      "roadLosses": 4,
+      "roadOtLosses": 2,
+      "roadPoints": 22,
+      "roadRegulationPlusOtWins": 10,
+      "roadRegulationWins": 9,
+      "roadTies": 0,
+      "roadWins": 10,
+      "seasonId": 20262027,
+      "shootoutLosses": 0,
+      "shootoutWins": 2,
+      "streakCode": "W",
+      "streakCount": 2,
+      "teamName": {
+        "default": "Montréal Canadiens",
+        "fr": "Canadiens de Montréal"
+      },
+      "teamCommonName": {
+        "default": "Canadiens"
+      },
+      "teamAbbrev": {
+        "default": "MTL"
+      },
+      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/MTL_dark.svg",
+      "ties": 0,
+      "waiversSequence": 19,
+      "wildcardSequence": 1,
+      "winPctg": 0.485714,
+      "wins": 17
+    },
+    {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 5,
       "conferenceL10Sequence": 8,
@@ -3711,7 +4229,7 @@
       "leagueHomeSequence": 11,
       "leagueL10Sequence": 15,
       "leagueRoadSequence": 14,
-      "leagueSequence": 12,
+      "leagueSequence": 13,
       "losses": 13,
       "otLosses": 3,
       "placeName": {
@@ -3759,100 +4277,8 @@
     },
     {
       "conferenceAbbrev": "E",
-      "conferenceHomeSequence": 9,
-      "conferenceL10Sequence": 15,
-      "conferenceName": "Eastern",
-      "conferenceRoadSequence": 4,
-      "conferenceSequence": 6,
-      "date": "2026-12-14",
-      "divisionAbbrev": "A",
-      "divisionHomeSequence": 5,
-      "divisionL10Sequence": 7,
-      "divisionName": "Atlantic",
-      "divisionRoadSequence": 3,
-      "divisionSequence": 4,
-      "gameTypeId": 2,
-      "gamesPlayed": 34,
-      "goalDifferential": -6,
-      "goalDifferentialPctg": -0.176471,
-      "goalAgainst": 103,
-      "goalFor": 97,
-      "goalsForPctg": 2.852941,
-      "homeGamesPlayed": 18,
-      "homeGoalDifferential": -11,
-      "homeGoalsAgainst": 61,
-      "homeGoalsFor": 50,
-      "homeLosses": 8,
-      "homeOtLosses": 4,
-      "homePoints": 16,
-      "homeRegulationPlusOtWins": 4,
-      "homeRegulationWins": 2,
-      "homeTies": 0,
-      "homeWins": 6,
-      "l10GamesPlayed": 10,
-      "l10GoalDifferential": -12,
-      "l10GoalsAgainst": 32,
-      "l10GoalsFor": 20,
-      "l10Losses": 6,
-      "l10OtLosses": 2,
-      "l10Points": 6,
-      "l10RegulationPlusOtWins": 2,
-      "l10RegulationWins": 2,
-      "l10Ties": 0,
-      "l10Wins": 2,
-      "leagueHomeSequence": 22,
-      "leagueL10Sequence": 30,
-      "leagueRoadSequence": 6,
-      "leagueSequence": 13,
-      "losses": 12,
-      "otLosses": 6,
-      "placeName": {
-        "default": "Montréal"
-      },
-      "pointPctg": 0.558824,
-      "points": 38,
-      "regulationPlusOtWinPctg": 0.411765,
-      "regulationPlusOtWins": 14,
-      "regulationWinPctg": 0.323529,
-      "regulationWins": 11,
-      "roadGamesPlayed": 16,
-      "roadGoalDifferential": 5,
-      "roadGoalsAgainst": 42,
-      "roadGoalsFor": 47,
-      "roadLosses": 4,
-      "roadOtLosses": 2,
-      "roadPoints": 22,
-      "roadRegulationPlusOtWins": 10,
-      "roadRegulationWins": 9,
-      "roadTies": 0,
-      "roadWins": 10,
-      "seasonId": 20262027,
-      "shootoutLosses": 0,
-      "shootoutWins": 2,
-      "streakCode": "W",
-      "streakCount": 1,
-      "teamName": {
-        "default": "Montréal Canadiens",
-        "fr": "Canadiens de Montréal"
-      },
-      "teamCommonName": {
-        "default": "Canadiens"
-      },
-      "teamAbbrev": {
-        "default": "MTL"
-      },
-      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/MTL_dark.svg",
-      "ties": 0,
-      "waiversSequence": 18,
-      "wildcardSequence": 1,
-      "winPctg": 0.470588,
-      "wins": 16
-    },
-    {
-      "conferenceAbbrev": "E",
       "conferenceHomeSequence": 6,
-      "conferenceL10Sequence": 12,
+      "conferenceL10Sequence": 11,
       "conferenceName": "Eastern",
       "conferenceRoadSequence": 10,
       "conferenceSequence": 7,
@@ -3893,7 +4319,7 @@
       "l10Ties": 0,
       "l10Wins": 4,
       "leagueHomeSequence": 10,
-      "leagueL10Sequence": 27,
+      "leagueL10Sequence": 26,
       "leagueRoadSequence": 20,
       "leagueSequence": 14,
       "losses": 13,
@@ -4220,7 +4646,7 @@
     {
       "conferenceAbbrev": "E",
       "conferenceHomeSequence": 13,
-      "conferenceL10Sequence": 14,
+      "conferenceL10Sequence": 15,
       "conferenceName": "Eastern",
       "conferenceRoadSequence": 7,
       "conferenceSequence": 9,
@@ -4261,7 +4687,7 @@
       "l10Ties": 0,
       "l10Wins": 3,
       "leagueHomeSequence": 27,
-      "leagueL10Sequence": 29,
+      "leagueL10Sequence": 30,
       "leagueRoadSequence": 12,
       "leagueSequence": 18,
       "losses": 11,
@@ -4444,7 +4870,7 @@
       "l10RegulationWins": 4,
       "l10Ties": 0,
       "l10Wins": 5,
-      "leagueHomeSequence": 21,
+      "leagueHomeSequence": 23,
       "leagueL10Sequence": 13,
       "leagueRoadSequence": 13,
       "leagueSequence": 20,
@@ -4537,7 +4963,7 @@
       "l10Ties": 0,
       "l10Wins": 7,
       "leagueHomeSequence": 19,
-      "leagueL10Sequence": 6,
+      "leagueL10Sequence": 5,
       "leagueRoadSequence": 18,
       "leagueSequence": 21,
       "losses": 13,
@@ -4580,7 +5006,7 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_dark.svg",
       "ties": 0,
-      "waiversSequence": 19,
+      "waiversSequence": 18,
       "wildcardSequence": 5,
       "winPctg": 0.566667,
       "wins": 17
@@ -4812,7 +5238,7 @@
       "l10RegulationWins": 4,
       "l10Ties": 0,
       "l10Wins": 4,
-      "leagueHomeSequence": 23,
+      "leagueHomeSequence": 24,
       "leagueL10Sequence": 24,
       "leagueRoadSequence": 22,
       "leagueSequence": 24,
@@ -4863,18 +5289,111 @@
     },
     {
       "conferenceAbbrev": "E",
+      "conferenceHomeSequence": 10,
+      "conferenceL10Sequence": 12,
+      "conferenceName": "Eastern",
+      "conferenceRoadSequence": 14,
+      "conferenceSequence": 12,
+      "date": "2026-12-14",
+      "divisionAbbrev": "M",
+      "divisionHomeSequence": 5,
+      "divisionL10Sequence": 7,
+      "divisionName": "Metropolitan",
+      "divisionRoadSequence": 7,
+      "divisionSequence": 6,
+      "gameTypeId": 2,
+      "gamesPlayed": 35,
+      "goalDifferential": -22,
+      "goalDifferentialPctg": -0.628571,
+      "goalAgainst": 114,
+      "goalFor": 92,
+      "goalsForPctg": 2.628571,
+      "homeGamesPlayed": 17,
+      "homeGoalDifferential": -6,
+      "homeGoalsAgainst": 54,
+      "homeGoalsFor": 48,
+      "homeLosses": 7,
+      "homeOtLosses": 3,
+      "homePoints": 17,
+      "homeRegulationPlusOtWins": 6,
+      "homeRegulationWins": 6,
+      "homeTies": 0,
+      "homeWins": 7,
+      "l10GamesPlayed": 10,
+      "l10GoalDifferential": 0,
+      "l10GoalsAgainst": 29,
+      "l10GoalsFor": 29,
+      "l10Losses": 6,
+      "l10OtLosses": 0,
+      "l10Points": 8,
+      "l10RegulationPlusOtWins": 3,
+      "l10RegulationWins": 3,
+      "l10Ties": 0,
+      "l10Wins": 4,
+      "leagueHomeSequence": 22,
+      "leagueL10Sequence": 27,
+      "leagueRoadSequence": 26,
+      "leagueSequence": 25,
+      "losses": 17,
+      "otLosses": 6,
+      "placeName": {
+        "default": "Philadelphia",
+        "fr": "Philadelphie"
+      },
+      "pointPctg": 0.428571,
+      "points": 30,
+      "regulationPlusOtWinPctg": 0.314286,
+      "regulationPlusOtWins": 11,
+      "regulationWinPctg": 0.285714,
+      "regulationWins": 10,
+      "roadGamesPlayed": 18,
+      "roadGoalDifferential": -16,
+      "roadGoalsAgainst": 60,
+      "roadGoalsFor": 44,
+      "roadLosses": 10,
+      "roadOtLosses": 3,
+      "roadPoints": 13,
+      "roadRegulationPlusOtWins": 5,
+      "roadRegulationWins": 4,
+      "roadTies": 0,
+      "roadWins": 5,
+      "seasonId": 20262027,
+      "shootoutLosses": 1,
+      "shootoutWins": 1,
+      "streakCode": "W",
+      "streakCount": 2,
+      "teamName": {
+        "default": "Philadelphia Flyers",
+        "fr": "Flyers de Philadelphie"
+      },
+      "teamCommonName": {
+        "default": "Flyers"
+      },
+      "teamAbbrev": {
+        "default": "PHI"
+      },
+      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/PHI_dark.svg",
+      "ties": 0,
+      "waiversSequence": 6,
+      "wildcardSequence": 6,
+      "winPctg": 0.342857,
+      "wins": 12
+    },
+    {
+      "conferenceAbbrev": "E",
       "conferenceHomeSequence": 11,
       "conferenceL10Sequence": 8,
       "conferenceName": "Eastern",
       "conferenceRoadSequence": 12,
-      "conferenceSequence": 12,
+      "conferenceSequence": 13,
       "date": "2026-12-14",
       "divisionAbbrev": "M",
       "divisionHomeSequence": 6,
       "divisionL10Sequence": 5,
       "divisionName": "Metropolitan",
       "divisionRoadSequence": 5,
-      "divisionSequence": 6,
+      "divisionSequence": 7,
       "gameTypeId": 2,
       "gamesPlayed": 31,
       "goalDifferential": -14,
@@ -4907,7 +5426,7 @@
       "leagueHomeSequence": 25,
       "leagueL10Sequence": 17,
       "leagueRoadSequence": 23,
-      "leagueSequence": 25,
+      "leagueSequence": 26,
       "losses": 16,
       "otLosses": 1,
       "placeName": {
@@ -4949,7 +5468,7 @@
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg",
       "ties": 0,
       "waiversSequence": 10,
-      "wildcardSequence": 6,
+      "wildcardSequence": 7,
       "winPctg": 0.451613,
       "wins": 14
     },
@@ -4959,7 +5478,7 @@
       "conferenceL10Sequence": 9,
       "conferenceName": "Eastern",
       "conferenceRoadSequence": 11,
-      "conferenceSequence": 13,
+      "conferenceSequence": 14,
       "date": "2026-12-14",
       "divisionAbbrev": "A",
       "divisionHomeSequence": 6,
@@ -4999,7 +5518,7 @@
       "leagueHomeSequence": 28,
       "leagueL10Sequence": 18,
       "leagueRoadSequence": 21,
-      "leagueSequence": 26,
+      "leagueSequence": 27,
       "losses": 17,
       "otLosses": 5,
       "placeName": {
@@ -5040,8 +5559,8 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/TOR_dark.svg",
       "ties": 0,
-      "waiversSequence": 6,
-      "wildcardSequence": 7,
+      "waiversSequence": 5,
+      "wildcardSequence": 8,
       "winPctg": 0.352941,
       "wins": 12
     },
@@ -5091,7 +5610,7 @@
       "leagueHomeSequence": 31,
       "leagueL10Sequence": 11,
       "leagueRoadSequence": 19,
-      "leagueSequence": 27,
+      "leagueSequence": 28,
       "losses": 15,
       "otLosses": 2,
       "placeName": {
@@ -5143,14 +5662,14 @@
       "conferenceL10Sequence": 7,
       "conferenceName": "Eastern",
       "conferenceRoadSequence": 13,
-      "conferenceSequence": 14,
+      "conferenceSequence": 15,
       "date": "2026-12-14",
       "divisionAbbrev": "M",
       "divisionHomeSequence": 7,
       "divisionL10Sequence": 4,
       "divisionName": "Metropolitan",
       "divisionRoadSequence": 6,
-      "divisionSequence": 7,
+      "divisionSequence": 8,
       "gameTypeId": 2,
       "gamesPlayed": 33,
       "goalDifferential": -15,
@@ -5183,7 +5702,7 @@
       "leagueHomeSequence": 26,
       "leagueL10Sequence": 14,
       "leagueRoadSequence": 25,
-      "leagueSequence": 28,
+      "leagueSequence": 29,
       "losses": 18,
       "otLosses": 2,
       "placeName": {
@@ -5224,103 +5743,10 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/PIT_dark.svg",
       "ties": 0,
-      "waiversSequence": 5,
-      "wildcardSequence": 8,
-      "winPctg": 0.393939,
-      "wins": 13
-    },
-    {
-      "conferenceAbbrev": "E",
-      "conferenceHomeSequence": 10,
-      "conferenceL10Sequence": 11,
-      "conferenceName": "Eastern",
-      "conferenceRoadSequence": 14,
-      "conferenceSequence": 15,
-      "date": "2026-12-14",
-      "divisionAbbrev": "M",
-      "divisionHomeSequence": 5,
-      "divisionL10Sequence": 7,
-      "divisionName": "Metropolitan",
-      "divisionRoadSequence": 7,
-      "divisionSequence": 8,
-      "gameTypeId": 2,
-      "gamesPlayed": 34,
-      "goalDifferential": -23,
-      "goalDifferentialPctg": -0.676471,
-      "goalAgainst": 111,
-      "goalFor": 88,
-      "goalsForPctg": 2.588235,
-      "homeGamesPlayed": 16,
-      "homeGoalDifferential": -7,
-      "homeGoalsAgainst": 51,
-      "homeGoalsFor": 44,
-      "homeLosses": 7,
-      "homeOtLosses": 3,
-      "homePoints": 15,
-      "homeRegulationPlusOtWins": 6,
-      "homeRegulationWins": 6,
-      "homeTies": 0,
-      "homeWins": 6,
-      "l10GamesPlayed": 10,
-      "l10GoalDifferential": 0,
-      "l10GoalsAgainst": 31,
-      "l10GoalsFor": 31,
-      "l10Losses": 6,
-      "l10OtLosses": 0,
-      "l10Points": 8,
-      "l10RegulationPlusOtWins": 4,
-      "l10RegulationWins": 3,
-      "l10Ties": 0,
-      "l10Wins": 4,
-      "leagueHomeSequence": 24,
-      "leagueL10Sequence": 26,
-      "leagueRoadSequence": 26,
-      "leagueSequence": 29,
-      "losses": 17,
-      "otLosses": 6,
-      "placeName": {
-        "default": "Philadelphia",
-        "fr": "Philadelphie"
-      },
-      "pointPctg": 0.411765,
-      "points": 28,
-      "regulationPlusOtWinPctg": 0.323529,
-      "regulationPlusOtWins": 11,
-      "regulationWinPctg": 0.294118,
-      "regulationWins": 10,
-      "roadGamesPlayed": 18,
-      "roadGoalDifferential": -16,
-      "roadGoalsAgainst": 60,
-      "roadGoalsFor": 44,
-      "roadLosses": 10,
-      "roadOtLosses": 3,
-      "roadPoints": 13,
-      "roadRegulationPlusOtWins": 5,
-      "roadRegulationWins": 4,
-      "roadTies": 0,
-      "roadWins": 5,
-      "seasonId": 20262027,
-      "shootoutLosses": 1,
-      "shootoutWins": 0,
-      "streakCode": "W",
-      "streakCount": 1,
-      "teamName": {
-        "default": "Philadelphia Flyers",
-        "fr": "Flyers de Philadelphie"
-      },
-      "teamCommonName": {
-        "default": "Flyers"
-      },
-      "teamAbbrev": {
-        "default": "PHI"
-      },
-      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/PHI_dark.svg",
-      "ties": 0,
       "waiversSequence": 4,
       "wildcardSequence": 9,
-      "winPctg": 0.323529,
-      "wins": 11
+      "winPctg": 0.393939,
+      "wins": 13
     },
     {
       "conferenceAbbrev": "W",
@@ -5365,7 +5791,7 @@
       "l10RegulationWins": 4,
       "l10Ties": 0,
       "l10Wins": 4,
-      "leagueHomeSequence": 20,
+      "leagueHomeSequence": 21,
       "leagueL10Sequence": 25,
       "leagueRoadSequence": 32,
       "leagueSequence": 30,
@@ -5601,6 +6027,34 @@
   ],
   "news": [
     {
+      "headline": "Florida Panthers vs. Philadelphia Flyers: Game Highlights",
+      "description": "Florida Panthers vs. Philadelphia Flyers: Game Highlights",
+      "published": "2026-12-15T03:51:47Z",
+      "url": "https://www.espn.com/video/clip/_/id/50785843/game-highlights",
+      "source": "ESPN"
+    },
+    {
+      "headline": "Michkov and Couturier send Flyers past Panthers 4-3 after squandering 3-goal lead",
+      "description": "— Matvei Michkov had a goal and an assist, and Sean Couturier scored the winner in the eighth round of a shootout as the Philadelphia Flyers beat the Florida Panthers 4-3 on Monday night after blowing a three-goal lead.",
+      "published": "2026-12-15T03:38:43Z",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892927",
+      "source": "ESPN"
+    },
+    {
+      "headline": "Larkin has three points, Canadiens top Oilers 4-1 to snap Edmonton's win streak",
+      "description": "— Dylan Larkin scored in his fourth straight game and added two assists as the Montreal Canadiens downed Edmonton 4-1 to snap the Oilers’ seven-game winning streak Monday night.",
+      "published": "2026-12-15T03:41:32Z",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892928",
+      "source": "ESPN"
+    },
+    {
+      "headline": "Edmonton Oilers vs. Montreal Canadiens: Game Highlights",
+      "description": "Edmonton Oilers vs. Montreal Canadiens: Game Highlights",
+      "published": "2026-12-15T03:21:09Z",
+      "url": "https://www.espn.com/video/clip/_/id/50785574/game-highlights",
+      "source": "ESPN"
+    },
+    {
       "headline": "Blackhawks D Bowen Byram feeling better, nearing return from 'scary' head injury",
       "description": "- Bowen Byram is feeling much better. Finding that positive direction, he says, was a miserable experience.",
       "published": "2026-12-14T23:04:11Z",
@@ -5612,34 +6066,6 @@
       "description": "— Konsta Helenius scored with 2:58 left in overtime and the Buffalo Sabres rallied for a 4-3 win over the Ottawa Senators on Monday.",
       "published": "2026-12-14T22:21:32Z",
       "url": "http://www.espn.com/nhl/recap?gameId=401892926",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Buffalo Sabres vs. Ottawa Senators: Game Highlights",
-      "description": "Buffalo Sabres vs. Ottawa Senators: Game Highlights",
-      "published": "2026-12-14T21:58:16Z",
-      "url": "https://www.espn.com/video/clip/_/id/50783340/game-highlights",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Fantasy hockey pickups: Add these scorers from league-best Devils offense",
-      "description": "Begin your fantasy hockey week with forwards, defensemen, goalies and streamers to add to your lineup.",
-      "published": "2026-12-14T18:37:19Z",
-      "url": "https://www.espn.com/fantasy/hockey/story/_/id/50780966/fantasy-hockey-picks-forwards-defense-goalies-streamers",
-      "source": "ESPN"
-    },
-    {
-      "headline": "Overheard at the NHL board of governors meetings: Expansion, succession, playoff format, more",
-      "description": "You've read the headlines, now dive even deeper into the latest big news.",
-      "published": "2026-12-14T19:02:24Z",
-      "url": "https://www.espn.com/nhl/story/_/id/50771655/nhl-2026-27-board-governors-expansion-playoffs-rules-gary-bettman-succession",
-      "source": "ESPN"
-    },
-    {
-      "headline": "NHL Tonight: Mammoth-Avalanche highlights Monday's five-game slate",
-      "description": "Find game previews, betting intel, broadcast information, stats and highlights here.",
-      "published": "2026-12-14T10:57:16Z",
-      "url": "https://www.espn.com/nhl/story/_/id/50770616/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
       "source": "ESPN"
     }
   ],
