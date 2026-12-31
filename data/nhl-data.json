@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:54:39.693479+00:00",
+  "updatedAt": "2026-12-31T12:05:38.847139+00:00",
   "season": "current",
   "sourceStatus": {
     "nhlStats": false,
@@ -778,7 +778,7 @@
           "sequenceNumber": 418
         }
       ],
-      "gameState": "FINAL",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 22,
@@ -804,6 +804,7 @@
       "threeMinRecap": "/video/edm-at-bos-recap-6410341963112",
       "threeMinRecapFr": "/fr/video/edm-vs-bos-30-12-2026-resume-6410342547112",
       "condensedGame": "/video/edm-at-bos-condensed-game-6410341592112",
+      "condensedGameFr": "/fr/video/match-condense-oilers-bruins-30-12-2026-6410342752112",
       "clock": {
         "timeRemaining": "00:00",
         "secondsRemaining": 0,
@@ -1109,7 +1110,7 @@
           "sequenceNumber": 654
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 55,
@@ -1117,8 +1118,8 @@
           "default": "Kraken"
         },
         "abbrev": "SEA",
-        "score": 0,
-        "sog": 15,
+        "score": 1,
+        "sog": 29,
         "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
       },
       "homeTeam": {
@@ -1127,24 +1128,30 @@
           "default": "Canucks"
         },
         "abbrev": "VAN",
-        "score": 2,
-        "sog": 12,
+        "score": 3,
+        "sog": 21,
         "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
       },
       "gameCenterLink": "/gamecenter/sea-vs-van/2026/12/30/2026020640",
+      "threeMinRecap": "/video/sea-at-van-recap-6410342718112",
+      "threeMinRecapFr": "/fr/video/sea-vs-van-30-12-2026-resume-6410344022112",
+      "condensedGame": "/video/sea-at-van-condensed-game-6410344479112",
       "clock": {
-        "timeRemaining": "07:08",
-        "secondsRemaining": 428,
-        "running": true,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
+        "running": false,
         "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "America/Vancouver",
-      "period": 2,
+      "period": 3,
       "periodDescriptor": {
-        "number": 2,
+        "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "REG"
       },
       "goals": [
         {
@@ -1242,6 +1249,103 @@
           "highlightClipFr": 6410339670112,
           "discreteClip": 6410341142112,
           "discreteClipFr": 6410340263112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "15:47",
+          "playerId": 8484241,
+          "name": {
+            "default": "M. Wood"
+          },
+          "firstName": {
+            "default": "Matthew"
+          },
+          "lastName": {
+            "default": "Wood"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8474586,
+              "name": {
+                "default": "J. Eberle"
+              },
+              "assistsToDate": 16
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8484241.png",
+          "teamAbbrev": "SEA",
+          "goalsToDate": 8,
+          "awayScore": 1,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/sea-van-wood-scores-goal-against-leevi-merilainen-6410343164112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sea-van-wood-marque-un-but-contre-leevi-merilainen-6410342764112",
+          "highlightClip": 6410343164112,
+          "highlightClipFr": 6410342764112,
+          "discreteClip": 6410343260112,
+          "discreteClipFr": 6410341701112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "17:02",
+          "playerId": 8483499,
+          "name": {
+            "default": "L. Ohgren",
+            "cs": "L. Öhgren",
+            "fi": "L. Öhgren",
+            "sk": "L. Öhgren",
+            "sv": "L. Öhgren"
+          },
+          "firstName": {
+            "default": "Liam"
+          },
+          "lastName": {
+            "default": "Ohgren",
+            "cs": "Öhgren",
+            "fi": "Öhgren",
+            "sk": "Öhgren",
+            "sv": "Öhgren"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8484240,
+              "name": {
+                "default": "T. Willander"
+              },
+              "assistsToDate": 7
+            },
+            {
+              "playerId": 8482079,
+              "name": {
+                "default": "M. Rossi"
+              },
+              "assistsToDate": 13
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483499.png",
+          "teamAbbrev": "VAN",
+          "goalsToDate": 11,
+          "awayScore": 1,
+          "homeScore": 3,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/sea-van-ohgren-scores-goal-against-joey-daccord-6410343893112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sea-van-ohgren-marque-un-but-contre-joey-daccord-6410344596112",
+          "highlightClip": 6410343893112,
+          "highlightClipFr": 6410344596112,
+          "discreteClip": 6410342817112,
+          "discreteClipFr": 6410343011112
         }
       ]
     },
@@ -1273,7 +1377,7 @@
           "sequenceNumber": 202
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 10,
@@ -1282,7 +1386,7 @@
         },
         "abbrev": "TOR",
         "score": 2,
-        "sog": 11,
+        "sog": 31,
         "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
       },
       "homeTeam": {
@@ -1291,37 +1395,30 @@
           "default": "Kings"
         },
         "abbrev": "LAK",
-        "score": 0,
-        "sog": 6,
+        "score": 3,
+        "sog": 22,
         "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
       },
       "gameCenterLink": "/gamecenter/tor-vs-lak/2026/12/30/2026020641",
+      "threeMinRecap": "/video/tor-at-lak-recap-6410344213112",
+      "threeMinRecapFr": "/fr/video/tor-vs-lak-30-12-2026-resume-6410345383112",
+      "condensedGame": "/video/tor-at-lak-condensed-game-6410343823112",
       "clock": {
-        "timeRemaining": "09:53",
-        "secondsRemaining": 593,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
         "running": false,
-        "inIntermission": true
+        "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "America/Los_Angeles",
-      "period": 1,
+      "period": 3,
       "periodDescriptor": {
-        "number": 1,
+        "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
       },
-      "situation": {
-        "homeTeam": {
-          "abbrev": "LAK",
-          "strength": 4
-        },
-        "awayTeam": {
-          "abbrev": "TOR",
-          "strength": 4
-        },
-        "situationCode": "1441",
-        "timeRemaining": "01:23",
-        "secondsRemaining": 83
+      "gameOutcome": {
+        "lastPeriodType": "REG"
       },
       "goals": [
         {
@@ -1422,6 +1519,130 @@
           "highlightClipFr": 6410342751112,
           "discreteClip": 6410340515112,
           "discreteClipFr": 6410342171112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "14:50",
+          "playerId": 8482155,
+          "name": {
+            "default": "A. Laferriere"
+          },
+          "firstName": {
+            "default": "Alex"
+          },
+          "lastName": {
+            "default": "Laferriere"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8478550,
+              "name": {
+                "default": "A. Panarin"
+              },
+              "assistsToDate": 31
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482155.png",
+          "teamAbbrev": "LAK",
+          "goalsToDate": 16,
+          "awayScore": 2,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/tor-lak-laferriere-scores-goal-against-sergei-bobrovsky-6410342096112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/tor-lak-laferriere-marque-un-but-contre-sergei-bobrovsky-6410343969112",
+          "highlightClip": 6410342096112,
+          "highlightClipFr": 6410343969112,
+          "discreteClip": 6410342790112,
+          "discreteClipFr": 6410342416112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "04:23",
+          "playerId": 8482155,
+          "name": {
+            "default": "A. Laferriere"
+          },
+          "firstName": {
+            "default": "Alex"
+          },
+          "lastName": {
+            "default": "Laferriere"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8475208,
+              "name": {
+                "default": "B. Dumoulin"
+              },
+              "assistsToDate": 10
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482155.png",
+          "teamAbbrev": "LAK",
+          "goalsToDate": 17,
+          "goalInGame": 2,
+          "awayScore": 2,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/tor-lak-laferriere-scores-goal-against-sergei-bobrovsky-6410343613112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/tor-lak-laferriere-marque-un-but-contre-sergei-bobrovsky-6410342837112",
+          "highlightClip": 6410343613112,
+          "highlightClipFr": 6410342837112,
+          "discreteClip": 6410344387112,
+          "discreteClipFr": 6410343321112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "14:11",
+          "playerId": 8476469,
+          "name": {
+            "default": "J. Armia"
+          },
+          "firstName": {
+            "default": "Joel"
+          },
+          "lastName": {
+            "default": "Armia"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482730,
+              "name": {
+                "default": "B. Clarke"
+              },
+              "assistsToDate": 18
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8476469.png",
+          "teamAbbrev": "LAK",
+          "goalsToDate": 6,
+          "awayScore": 2,
+          "homeScore": 3,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/tor-lak-armia-scores-goal-against-sergei-bobrovsky-6410344871112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/tor-lak-armia-marque-un-but-contre-sergei-bobrovsky-6410344587112",
+          "highlightClip": 6410344871112,
+          "highlightClipFr": 6410344587112,
+          "discreteClip": 6410344323112,
+          "discreteClipFr": 6410344026112
         }
       ]
     }
@@ -2195,7 +2416,7 @@
           "sequenceNumber": 418
         }
       ],
-      "gameState": "FINAL",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 22,
@@ -2221,6 +2442,7 @@
       "threeMinRecap": "/video/edm-at-bos-recap-6410341963112",
       "threeMinRecapFr": "/fr/video/edm-vs-bos-30-12-2026-resume-6410342547112",
       "condensedGame": "/video/edm-at-bos-condensed-game-6410341592112",
+      "condensedGameFr": "/fr/video/match-condense-oilers-bruins-30-12-2026-6410342752112",
       "clock": {
         "timeRemaining": "00:00",
         "secondsRemaining": 0,
@@ -2526,7 +2748,7 @@
           "sequenceNumber": 654
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 55,
@@ -2534,8 +2756,8 @@
           "default": "Kraken"
         },
         "abbrev": "SEA",
-        "score": 0,
-        "sog": 15,
+        "score": 1,
+        "sog": 29,
         "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
       },
       "homeTeam": {
@@ -2544,24 +2766,30 @@
           "default": "Canucks"
         },
         "abbrev": "VAN",
-        "score": 2,
-        "sog": 12,
+        "score": 3,
+        "sog": 21,
         "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
       },
       "gameCenterLink": "/gamecenter/sea-vs-van/2026/12/30/2026020640",
+      "threeMinRecap": "/video/sea-at-van-recap-6410342718112",
+      "threeMinRecapFr": "/fr/video/sea-vs-van-30-12-2026-resume-6410344022112",
+      "condensedGame": "/video/sea-at-van-condensed-game-6410344479112",
       "clock": {
-        "timeRemaining": "07:08",
-        "secondsRemaining": 428,
-        "running": true,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
+        "running": false,
         "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "America/Vancouver",
-      "period": 2,
+      "period": 3,
       "periodDescriptor": {
-        "number": 2,
+        "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
+      },
+      "gameOutcome": {
+        "lastPeriodType": "REG"
       },
       "goals": [
         {
@@ -2659,6 +2887,103 @@
           "highlightClipFr": 6410339670112,
           "discreteClip": 6410341142112,
           "discreteClipFr": 6410340263112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "15:47",
+          "playerId": 8484241,
+          "name": {
+            "default": "M. Wood"
+          },
+          "firstName": {
+            "default": "Matthew"
+          },
+          "lastName": {
+            "default": "Wood"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8474586,
+              "name": {
+                "default": "J. Eberle"
+              },
+              "assistsToDate": 16
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8484241.png",
+          "teamAbbrev": "SEA",
+          "goalsToDate": 8,
+          "awayScore": 1,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/sea-van-wood-scores-goal-against-leevi-merilainen-6410343164112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sea-van-wood-marque-un-but-contre-leevi-merilainen-6410342764112",
+          "highlightClip": 6410343164112,
+          "highlightClipFr": 6410342764112,
+          "discreteClip": 6410343260112,
+          "discreteClipFr": 6410341701112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "17:02",
+          "playerId": 8483499,
+          "name": {
+            "default": "L. Ohgren",
+            "cs": "L. Öhgren",
+            "fi": "L. Öhgren",
+            "sk": "L. Öhgren",
+            "sv": "L. Öhgren"
+          },
+          "firstName": {
+            "default": "Liam"
+          },
+          "lastName": {
+            "default": "Ohgren",
+            "cs": "Öhgren",
+            "fi": "Öhgren",
+            "sk": "Öhgren",
+            "sv": "Öhgren"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8484240,
+              "name": {
+                "default": "T. Willander"
+              },
+              "assistsToDate": 7
+            },
+            {
+              "playerId": 8482079,
+              "name": {
+                "default": "M. Rossi"
+              },
+              "assistsToDate": 13
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483499.png",
+          "teamAbbrev": "VAN",
+          "goalsToDate": 11,
+          "awayScore": 1,
+          "homeScore": 3,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/sea-van-ohgren-scores-goal-against-joey-daccord-6410343893112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/sea-van-ohgren-marque-un-but-contre-joey-daccord-6410344596112",
+          "highlightClip": 6410343893112,
+          "highlightClipFr": 6410344596112,
+          "discreteClip": 6410342817112,
+          "discreteClipFr": 6410343011112
         }
       ]
     },
@@ -2690,7 +3015,7 @@
           "sequenceNumber": 202
         }
       ],
-      "gameState": "LIVE",
+      "gameState": "OFF",
       "gameScheduleState": "OK",
       "awayTeam": {
         "id": 10,
@@ -2699,7 +3024,7 @@
         },
         "abbrev": "TOR",
         "score": 2,
-        "sog": 11,
+        "sog": 31,
         "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
       },
       "homeTeam": {
@@ -2708,37 +3033,30 @@
           "default": "Kings"
         },
         "abbrev": "LAK",
-        "score": 0,
-        "sog": 6,
+        "score": 3,
+        "sog": 22,
         "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
       },
       "gameCenterLink": "/gamecenter/tor-vs-lak/2026/12/30/2026020641",
+      "threeMinRecap": "/video/tor-at-lak-recap-6410344213112",
+      "threeMinRecapFr": "/fr/video/tor-vs-lak-30-12-2026-resume-6410345383112",
+      "condensedGame": "/video/tor-at-lak-condensed-game-6410343823112",
       "clock": {
-        "timeRemaining": "09:53",
-        "secondsRemaining": 593,
+        "timeRemaining": "00:00",
+        "secondsRemaining": 0,
         "running": false,
-        "inIntermission": true
+        "inIntermission": false
       },
       "neutralSite": false,
       "venueTimezone": "America/Los_Angeles",
-      "period": 1,
+      "period": 3,
       "periodDescriptor": {
-        "number": 1,
+        "number": 3,
         "periodType": "REG",
         "maxRegulationPeriods": 3
       },
-      "situation": {
-        "homeTeam": {
-          "abbrev": "LAK",
-          "strength": 4
-        },
-        "awayTeam": {
-          "abbrev": "TOR",
-          "strength": 4
-        },
-        "situationCode": "1441",
-        "timeRemaining": "01:23",
-        "secondsRemaining": 83
+      "gameOutcome": {
+        "lastPeriodType": "REG"
       },
       "goals": [
         {
@@ -2839,6 +3157,130 @@
           "highlightClipFr": 6410342751112,
           "discreteClip": 6410340515112,
           "discreteClipFr": 6410342171112
+        },
+        {
+          "period": 2,
+          "periodDescriptor": {
+            "number": 2,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "14:50",
+          "playerId": 8482155,
+          "name": {
+            "default": "A. Laferriere"
+          },
+          "firstName": {
+            "default": "Alex"
+          },
+          "lastName": {
+            "default": "Laferriere"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8478550,
+              "name": {
+                "default": "A. Panarin"
+              },
+              "assistsToDate": 31
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482155.png",
+          "teamAbbrev": "LAK",
+          "goalsToDate": 16,
+          "awayScore": 2,
+          "homeScore": 1,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/tor-lak-laferriere-scores-goal-against-sergei-bobrovsky-6410342096112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/tor-lak-laferriere-marque-un-but-contre-sergei-bobrovsky-6410343969112",
+          "highlightClip": 6410342096112,
+          "highlightClipFr": 6410343969112,
+          "discreteClip": 6410342790112,
+          "discreteClipFr": 6410342416112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "04:23",
+          "playerId": 8482155,
+          "name": {
+            "default": "A. Laferriere"
+          },
+          "firstName": {
+            "default": "Alex"
+          },
+          "lastName": {
+            "default": "Laferriere"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8475208,
+              "name": {
+                "default": "B. Dumoulin"
+              },
+              "assistsToDate": 10
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8482155.png",
+          "teamAbbrev": "LAK",
+          "goalsToDate": 17,
+          "goalInGame": 2,
+          "awayScore": 2,
+          "homeScore": 2,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/tor-lak-laferriere-scores-goal-against-sergei-bobrovsky-6410343613112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/tor-lak-laferriere-marque-un-but-contre-sergei-bobrovsky-6410342837112",
+          "highlightClip": 6410343613112,
+          "highlightClipFr": 6410342837112,
+          "discreteClip": 6410344387112,
+          "discreteClipFr": 6410343321112
+        },
+        {
+          "period": 3,
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "timeInPeriod": "14:11",
+          "playerId": 8476469,
+          "name": {
+            "default": "J. Armia"
+          },
+          "firstName": {
+            "default": "Joel"
+          },
+          "lastName": {
+            "default": "Armia"
+          },
+          "goalModifier": "none",
+          "assists": [
+            {
+              "playerId": 8482730,
+              "name": {
+                "default": "B. Clarke"
+              },
+              "assistsToDate": 18
+            }
+          ],
+          "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8476469.png",
+          "teamAbbrev": "LAK",
+          "goalsToDate": 6,
+          "awayScore": 2,
+          "homeScore": 3,
+          "strength": "ev",
+          "highlightClipSharingUrl": "https://nhl.com/video/tor-lak-armia-scores-goal-against-sergei-bobrovsky-6410344871112",
+          "highlightClipSharingUrlFr": "https://nhl.com/fr/video/tor-lak-armia-marque-un-but-contre-sergei-bobrovsky-6410344587112",
+          "highlightClip": 6410344871112,
+          "highlightClipFr": 6410344587112,
+          "discreteClip": 6410344323112,
+          "discreteClipFr": 6410344026112
         }
       ]
     }
@@ -3402,14 +3844,14 @@
     {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 2,
-      "conferenceL10Sequence": 12,
+      "conferenceL10Sequence": 11,
       "conferenceName": "Western",
       "conferenceRoadSequence": 4,
       "conferenceSequence": 3,
       "date": "2026-12-30",
       "divisionAbbrev": "P",
       "divisionHomeSequence": 1,
-      "divisionL10Sequence": 6,
+      "divisionL10Sequence": 5,
       "divisionName": "Pacific",
       "divisionRoadSequence": 2,
       "divisionSequence": 2,
@@ -3443,7 +3885,7 @@
       "l10Ties": 0,
       "l10Wins": 3,
       "leagueHomeSequence": 6,
-      "leagueL10Sequence": 21,
+      "leagueL10Sequence": 20,
       "leagueRoadSequence": 7,
       "leagueSequence": 7,
       "losses": 9,
@@ -3995,7 +4437,7 @@
       "l10Ties": 0,
       "l10Wins": 3,
       "leagueHomeSequence": 11,
-      "leagueL10Sequence": 27,
+      "leagueL10Sequence": 26,
       "leagueRoadSequence": 19,
       "leagueSequence": 13,
       "losses": 14,
@@ -4138,7 +4580,7 @@
     {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 6,
-      "conferenceL10Sequence": 14,
+      "conferenceL10Sequence": 13,
       "conferenceName": "Western",
       "conferenceRoadSequence": 11,
       "conferenceSequence": 8,
@@ -4179,7 +4621,7 @@
       "l10Ties": 0,
       "l10Wins": 4,
       "leagueHomeSequence": 12,
-      "leagueL10Sequence": 26,
+      "leagueL10Sequence": 25,
       "leagueRoadSequence": 20,
       "leagueSequence": 15,
       "losses": 16,
@@ -4363,7 +4805,7 @@
       "l10Ties": 0,
       "l10Wins": 5,
       "leagueHomeSequence": 24,
-      "leagueL10Sequence": 22,
+      "leagueL10Sequence": 21,
       "leagueRoadSequence": 9,
       "leagueSequence": 17,
       "losses": 14,
@@ -4590,7 +5032,7 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/SJS_dark.svg",
       "ties": 0,
-      "waiversSequence": 11,
+      "waiversSequence": 12,
       "wildcardSequence": 0,
       "winPctg": 0.488372,
       "wins": 21
@@ -4731,7 +5173,7 @@
       "l10Ties": 0,
       "l10Wins": 3,
       "leagueHomeSequence": 13,
-      "leagueL10Sequence": 29,
+      "leagueL10Sequence": 30,
       "leagueRoadSequence": 24,
       "leagueSequence": 21,
       "losses": 18,
@@ -4866,7 +5308,7 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/ANA_dark.svg",
       "ties": 0,
-      "waiversSequence": 9,
+      "waiversSequence": 8,
       "wildcardSequence": 5,
       "winPctg": 0.463415,
       "wins": 19
@@ -4915,7 +5357,7 @@
       "l10Ties": 0,
       "l10Wins": 5,
       "leagueHomeSequence": 22,
-      "leagueL10Sequence": 24,
+      "leagueL10Sequence": 23,
       "leagueRoadSequence": 23,
       "leagueSequence": 23,
       "losses": 18,
@@ -4958,102 +5400,10 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg",
       "ties": 0,
-      "waiversSequence": 10,
+      "waiversSequence": 9,
       "wildcardSequence": 6,
       "winPctg": 0.487179,
       "wins": 19
-    },
-    {
-      "conferenceAbbrev": "W",
-      "conferenceHomeSequence": 12,
-      "conferenceL10Sequence": 11,
-      "conferenceName": "Western",
-      "conferenceRoadSequence": 13,
-      "conferenceSequence": 12,
-      "date": "2026-12-30",
-      "divisionAbbrev": "P",
-      "divisionHomeSequence": 5,
-      "divisionL10Sequence": 5,
-      "divisionName": "Pacific",
-      "divisionRoadSequence": 6,
-      "divisionSequence": 5,
-      "gameTypeId": 2,
-      "gamesPlayed": 37,
-      "goalDifferential": -9,
-      "goalDifferentialPctg": -0.243243,
-      "goalAgainst": 134,
-      "goalFor": 125,
-      "goalsForPctg": 3.378378,
-      "homeGamesPlayed": 20,
-      "homeGoalDifferential": -4,
-      "homeGoalsAgainst": 65,
-      "homeGoalsFor": 61,
-      "homeLosses": 8,
-      "homeOtLosses": 2,
-      "homePoints": 22,
-      "homeRegulationPlusOtWins": 9,
-      "homeRegulationWins": 8,
-      "homeTies": 0,
-      "homeWins": 10,
-      "l10GamesPlayed": 10,
-      "l10GoalDifferential": -1,
-      "l10GoalsAgainst": 39,
-      "l10GoalsFor": 38,
-      "l10Losses": 2,
-      "l10OtLosses": 5,
-      "l10Points": 11,
-      "l10RegulationPlusOtWins": 3,
-      "l10RegulationWins": 3,
-      "l10Ties": 0,
-      "l10Wins": 3,
-      "leagueHomeSequence": 20,
-      "leagueL10Sequence": 20,
-      "leagueRoadSequence": 25,
-      "leagueSequence": 24,
-      "losses": 14,
-      "otLosses": 7,
-      "placeName": {
-        "default": "Seattle"
-      },
-      "pointPctg": 0.527027,
-      "points": 39,
-      "regulationPlusOtWinPctg": 0.378378,
-      "regulationPlusOtWins": 14,
-      "regulationWinPctg": 0.351351,
-      "regulationWins": 13,
-      "roadGamesPlayed": 17,
-      "roadGoalDifferential": -5,
-      "roadGoalsAgainst": 69,
-      "roadGoalsFor": 64,
-      "roadLosses": 6,
-      "roadOtLosses": 5,
-      "roadPoints": 17,
-      "roadRegulationPlusOtWins": 5,
-      "roadRegulationWins": 5,
-      "roadTies": 0,
-      "roadWins": 6,
-      "seasonId": 20262027,
-      "shootoutLosses": 0,
-      "shootoutWins": 2,
-      "streakCode": "W",
-      "streakCount": 1,
-      "teamName": {
-        "default": "Seattle Kraken",
-        "fr": "Kraken de Seattle"
-      },
-      "teamCommonName": {
-        "default": "Kraken"
-      },
-      "teamAbbrev": {
-        "default": "SEA"
-      },
-      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/SEA_dark.svg",
-      "ties": 0,
-      "waiversSequence": 12,
-      "wildcardSequence": 6,
-      "winPctg": 0.432432,
-      "wins": 16
     },
     {
       "conferenceAbbrev": "W",
@@ -5061,36 +5411,36 @@
       "conferenceL10Sequence": 8,
       "conferenceName": "Western",
       "conferenceRoadSequence": 5,
-      "conferenceSequence": 13,
+      "conferenceSequence": 12,
       "date": "2026-12-30",
       "divisionAbbrev": "P",
       "divisionHomeSequence": 7,
       "divisionL10Sequence": 3,
       "divisionName": "Pacific",
       "divisionRoadSequence": 3,
-      "divisionSequence": 6,
+      "divisionSequence": 5,
       "gameTypeId": 2,
-      "gamesPlayed": 37,
-      "goalDifferential": -2,
-      "goalDifferentialPctg": -0.054054,
-      "goalAgainst": 119,
-      "goalFor": 117,
-      "goalsForPctg": 3.162162,
-      "homeGamesPlayed": 17,
-      "homeGoalDifferential": -3,
-      "homeGoalsAgainst": 55,
-      "homeGoalsFor": 52,
+      "gamesPlayed": 38,
+      "goalDifferential": -1,
+      "goalDifferentialPctg": -0.026316,
+      "goalAgainst": 121,
+      "goalFor": 120,
+      "goalsForPctg": 3.157895,
+      "homeGamesPlayed": 18,
+      "homeGoalDifferential": -2,
+      "homeGoalsAgainst": 57,
+      "homeGoalsFor": 55,
       "homeLosses": 10,
       "homeOtLosses": 0,
-      "homePoints": 14,
-      "homeRegulationPlusOtWins": 6,
-      "homeRegulationWins": 5,
+      "homePoints": 16,
+      "homeRegulationPlusOtWins": 7,
+      "homeRegulationWins": 6,
       "homeTies": 0,
-      "homeWins": 7,
+      "homeWins": 8,
       "l10GamesPlayed": 10,
-      "l10GoalDifferential": 4,
-      "l10GoalsAgainst": 32,
-      "l10GoalsFor": 36,
+      "l10GoalDifferential": 2,
+      "l10GoalsAgainst": 31,
+      "l10GoalsFor": 33,
       "l10Losses": 4,
       "l10OtLosses": 1,
       "l10Points": 11,
@@ -5101,18 +5451,18 @@
       "leagueHomeSequence": 30,
       "leagueL10Sequence": 16,
       "leagueRoadSequence": 11,
-      "leagueSequence": 25,
+      "leagueSequence": 24,
       "losses": 17,
       "otLosses": 3,
       "placeName": {
         "default": "Los Angeles"
       },
-      "pointPctg": 0.5,
-      "points": 37,
-      "regulationPlusOtWinPctg": 0.405405,
-      "regulationPlusOtWins": 15,
-      "regulationWinPctg": 0.324324,
-      "regulationWins": 12,
+      "pointPctg": 0.513158,
+      "points": 39,
+      "regulationPlusOtWinPctg": 0.421053,
+      "regulationPlusOtWins": 16,
+      "regulationWinPctg": 0.342105,
+      "regulationWins": 13,
       "roadGamesPlayed": 20,
       "roadGoalDifferential": 1,
       "roadGoalsAgainst": 64,
@@ -5128,7 +5478,7 @@
       "shootoutLosses": 1,
       "shootoutWins": 2,
       "streakCode": "W",
-      "streakCount": 3,
+      "streakCount": 4,
       "teamName": {
         "default": "Los Angeles Kings",
         "fr": "Kings de Los Angeles"
@@ -5142,10 +5492,102 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/LAK_dark.svg",
       "ties": 0,
-      "waiversSequence": 8,
+      "waiversSequence": 11,
+      "wildcardSequence": 6,
+      "winPctg": 0.473684,
+      "wins": 18
+    },
+    {
+      "conferenceAbbrev": "W",
+      "conferenceHomeSequence": 12,
+      "conferenceL10Sequence": 14,
+      "conferenceName": "Western",
+      "conferenceRoadSequence": 13,
+      "conferenceSequence": 13,
+      "date": "2026-12-30",
+      "divisionAbbrev": "P",
+      "divisionHomeSequence": 5,
+      "divisionL10Sequence": 7,
+      "divisionName": "Pacific",
+      "divisionRoadSequence": 6,
+      "divisionSequence": 6,
+      "gameTypeId": 2,
+      "gamesPlayed": 38,
+      "goalDifferential": -11,
+      "goalDifferentialPctg": -0.289474,
+      "goalAgainst": 137,
+      "goalFor": 126,
+      "goalsForPctg": 3.315789,
+      "homeGamesPlayed": 20,
+      "homeGoalDifferential": -4,
+      "homeGoalsAgainst": 65,
+      "homeGoalsFor": 61,
+      "homeLosses": 8,
+      "homeOtLosses": 2,
+      "homePoints": 22,
+      "homeRegulationPlusOtWins": 9,
+      "homeRegulationWins": 8,
+      "homeTies": 0,
+      "homeWins": 10,
+      "l10GamesPlayed": 10,
+      "l10GoalDifferential": -5,
+      "l10GoalsAgainst": 39,
+      "l10GoalsFor": 34,
+      "l10Losses": 3,
+      "l10OtLosses": 5,
+      "l10Points": 9,
+      "l10RegulationPlusOtWins": 2,
+      "l10RegulationWins": 2,
+      "l10Ties": 0,
+      "l10Wins": 2,
+      "leagueHomeSequence": 20,
+      "leagueL10Sequence": 27,
+      "leagueRoadSequence": 25,
+      "leagueSequence": 25,
+      "losses": 15,
+      "otLosses": 7,
+      "placeName": {
+        "default": "Seattle"
+      },
+      "pointPctg": 0.513158,
+      "points": 39,
+      "regulationPlusOtWinPctg": 0.368421,
+      "regulationPlusOtWins": 14,
+      "regulationWinPctg": 0.342105,
+      "regulationWins": 13,
+      "roadGamesPlayed": 18,
+      "roadGoalDifferential": -7,
+      "roadGoalsAgainst": 72,
+      "roadGoalsFor": 65,
+      "roadLosses": 7,
+      "roadOtLosses": 5,
+      "roadPoints": 17,
+      "roadRegulationPlusOtWins": 5,
+      "roadRegulationWins": 5,
+      "roadTies": 0,
+      "roadWins": 6,
+      "seasonId": 20262027,
+      "shootoutLosses": 0,
+      "shootoutWins": 2,
+      "streakCode": "L",
+      "streakCount": 1,
+      "teamName": {
+        "default": "Seattle Kraken",
+        "fr": "Kraken de Seattle"
+      },
+      "teamCommonName": {
+        "default": "Kraken"
+      },
+      "teamAbbrev": {
+        "default": "SEA"
+      },
+      "teamLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+      "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/SEA_dark.svg",
+      "ties": 0,
+      "waiversSequence": 10,
       "wildcardSequence": 7,
-      "winPctg": 0.459459,
-      "wins": 17
+      "winPctg": 0.421053,
+      "wins": 16
     },
     {
       "conferenceAbbrev": "E",
@@ -5243,14 +5685,14 @@
     {
       "conferenceAbbrev": "W",
       "conferenceHomeSequence": 13,
-      "conferenceL10Sequence": 13,
+      "conferenceL10Sequence": 12,
       "conferenceName": "Western",
       "conferenceRoadSequence": 14,
       "conferenceSequence": 14,
       "date": "2026-12-30",
       "divisionAbbrev": "P",
       "divisionHomeSequence": 6,
-      "divisionL10Sequence": 7,
+      "divisionL10Sequence": 6,
       "divisionName": "Pacific",
       "divisionRoadSequence": 7,
       "divisionSequence": 7,
@@ -5284,7 +5726,7 @@
       "l10Ties": 0,
       "l10Wins": 4,
       "leagueHomeSequence": 27,
-      "leagueL10Sequence": 25,
+      "leagueL10Sequence": 24,
       "leagueRoadSequence": 26,
       "leagueSequence": 27,
       "losses": 20,
@@ -5468,7 +5910,7 @@
       "l10Ties": 0,
       "l10Wins": 5,
       "leagueHomeSequence": 26,
-      "leagueL10Sequence": 23,
+      "leagueL10Sequence": 22,
       "leagueRoadSequence": 30,
       "leagueSequence": 29,
       "losses": 21,
@@ -5531,12 +5973,12 @@
       "divisionRoadSequence": 6,
       "divisionSequence": 8,
       "gameTypeId": 2,
-      "gamesPlayed": 41,
-      "goalDifferential": -23,
-      "goalDifferentialPctg": -0.560976,
-      "goalAgainst": 138,
-      "goalFor": 115,
-      "goalsForPctg": 2.804878,
+      "gamesPlayed": 42,
+      "goalDifferential": -24,
+      "goalDifferentialPctg": -0.571429,
+      "goalAgainst": 141,
+      "goalFor": 117,
+      "goalsForPctg": 2.785714,
       "homeGamesPlayed": 22,
       "homeGoalDifferential": -24,
       "homeGoalsAgainst": 75,
@@ -5549,9 +5991,9 @@
       "homeTies": 0,
       "homeWins": 6,
       "l10GamesPlayed": 10,
-      "l10GoalDifferential": -13,
+      "l10GoalDifferential": -11,
       "l10GoalsAgainst": 34,
-      "l10GoalsFor": 21,
+      "l10GoalsFor": 23,
       "l10Losses": 6,
       "l10OtLosses": 2,
       "l10Points": 6,
@@ -5560,25 +6002,25 @@
       "l10Ties": 0,
       "l10Wins": 2,
       "leagueHomeSequence": 31,
-      "leagueL10Sequence": 30,
+      "leagueL10Sequence": 31,
       "leagueRoadSequence": 21,
       "leagueSequence": 30,
-      "losses": 21,
+      "losses": 22,
       "otLosses": 7,
       "placeName": {
         "default": "Toronto"
       },
-      "pointPctg": 0.402439,
+      "pointPctg": 0.392857,
       "points": 33,
-      "regulationPlusOtWinPctg": 0.317073,
+      "regulationPlusOtWinPctg": 0.309524,
       "regulationPlusOtWins": 13,
-      "regulationWinPctg": 0.268293,
+      "regulationWinPctg": 0.261905,
       "regulationWins": 11,
-      "roadGamesPlayed": 19,
-      "roadGoalDifferential": 1,
-      "roadGoalsAgainst": 63,
-      "roadGoalsFor": 64,
-      "roadLosses": 7,
+      "roadGamesPlayed": 20,
+      "roadGoalDifferential": 0,
+      "roadGoalsAgainst": 66,
+      "roadGoalsFor": 66,
+      "roadLosses": 8,
       "roadOtLosses": 5,
       "roadPoints": 19,
       "roadRegulationPlusOtWins": 7,
@@ -5588,7 +6030,7 @@
       "seasonId": 20262027,
       "shootoutLosses": 2,
       "shootoutWins": 0,
-      "streakCode": "W",
+      "streakCode": "L",
       "streakCount": 1,
       "teamName": {
         "default": "Toronto Maple Leafs",
@@ -5603,9 +6045,9 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/TOR_dark.svg",
       "ties": 0,
-      "waiversSequence": 3,
+      "waiversSequence": 2,
       "wildcardSequence": 10,
-      "winPctg": 0.317073,
+      "winPctg": 0.309524,
       "wins": 13
     },
     {
@@ -5695,7 +6137,7 @@
       "teamLogo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
       "teamLogoDark": "https://assets.nhle.com/logos/nhl/svg/CHI_dark.svg",
       "ties": 0,
-      "waiversSequence": 2,
+      "waiversSequence": 3,
       "wildcardSequence": 9,
       "winPctg": 0.368421,
       "wins": 14
@@ -5715,36 +6157,36 @@
       "divisionRoadSequence": 8,
       "divisionSequence": 8,
       "gameTypeId": 2,
-      "gamesPlayed": 41,
-      "goalDifferential": -65,
-      "goalDifferentialPctg": -1.585366,
-      "goalAgainst": 170,
-      "goalFor": 105,
-      "goalsForPctg": 2.560976,
-      "homeGamesPlayed": 19,
-      "homeGoalDifferential": -28,
-      "homeGoalsAgainst": 80,
-      "homeGoalsFor": 52,
+      "gamesPlayed": 42,
+      "goalDifferential": -63,
+      "goalDifferentialPctg": -1.5,
+      "goalAgainst": 171,
+      "goalFor": 108,
+      "goalsForPctg": 2.571429,
+      "homeGamesPlayed": 20,
+      "homeGoalDifferential": -26,
+      "homeGoalsAgainst": 81,
+      "homeGoalsFor": 55,
       "homeLosses": 16,
       "homeOtLosses": 0,
-      "homePoints": 6,
-      "homeRegulationPlusOtWins": 2,
-      "homeRegulationWins": 2,
+      "homePoints": 8,
+      "homeRegulationPlusOtWins": 3,
+      "homeRegulationWins": 3,
       "homeTies": 0,
-      "homeWins": 3,
+      "homeWins": 4,
       "l10GamesPlayed": 10,
-      "l10GoalDifferential": -12,
-      "l10GoalsAgainst": 33,
-      "l10GoalsFor": 21,
-      "l10Losses": 8,
+      "l10GoalDifferential": -7,
+      "l10GoalsAgainst": 29,
+      "l10GoalsFor": 22,
+      "l10Losses": 7,
       "l10OtLosses": 0,
-      "l10Points": 4,
-      "l10RegulationPlusOtWins": 2,
-      "l10RegulationWins": 2,
+      "l10Points": 6,
+      "l10RegulationPlusOtWins": 3,
+      "l10RegulationWins": 3,
       "l10Ties": 0,
-      "l10Wins": 2,
+      "l10Wins": 3,
       "leagueHomeSequence": 32,
-      "leagueL10Sequence": 31,
+      "leagueL10Sequence": 29,
       "leagueRoadSequence": 31,
       "leagueSequence": 32,
       "losses": 31,
@@ -5752,12 +6194,12 @@
       "placeName": {
         "default": "Vancouver"
       },
-      "pointPctg": 0.219512,
-      "points": 18,
-      "regulationPlusOtWinPctg": 0.170732,
-      "regulationPlusOtWins": 7,
-      "regulationWinPctg": 0.121951,
-      "regulationWins": 5,
+      "pointPctg": 0.238095,
+      "points": 20,
+      "regulationPlusOtWinPctg": 0.190476,
+      "regulationPlusOtWins": 8,
+      "regulationWinPctg": 0.142857,
+      "regulationWins": 6,
       "roadGamesPlayed": 22,
       "roadGoalDifferential": -37,
       "roadGoalsAgainst": 90,
@@ -5772,8 +6214,8 @@
       "seasonId": 20262027,
       "shootoutLosses": 0,
       "shootoutWins": 1,
-      "streakCode": "L",
-      "streakCount": 2,
+      "streakCode": "W",
+      "streakCount": 1,
       "teamName": {
         "default": "Vancouver Canucks",
         "fr": "Canucks de Vancouver"
@@ -5789,51 +6231,51 @@
       "ties": 0,
       "waiversSequence": 1,
       "wildcardSequence": 10,
-      "winPctg": 0.195122,
-      "wins": 8
+      "winPctg": 0.214286,
+      "wins": 9
     }
   ],
   "news": [
     {
-      "headline": "Edmonton Oilers vs. Boston Bruins: Game Highlights",
-      "description": "Edmonton Oilers vs. Boston Bruins: Game Highlights",
-      "published": "2026-12-31T03:44:37Z",
-      "url": "https://www.espn.com/video/clip/_/id/50926411/game-highlights",
+      "headline": "NHL Tonight: What to watch in the final eight games of 2026",
+      "description": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+      "published": "2026-12-31T11:16:26Z",
+      "url": "https://www.espn.com/nhl/story/_/id/50921215/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
       "source": "ESPN"
     },
     {
-      "headline": "Brazeau, Bouchard score early power-play goals in the Oilers' 4-1 victory over the Bruins",
-      "description": "— Justin Brazeau and Evan Bouchard each scored on first-period power plays, Connor McDavid extended his points streak to 18 games with two assists and the Edmonton Oilers beat the Boston Bruins 4-1 on Wednesday night for their 12th win in 14 games.",
-      "published": "2026-12-31T03:34:32Z",
-      "url": "http://www.espn.com/nhl/recap?gameId=401893032",
+      "headline": "The Connor McDavid Scoring Tracker: Can the Oilers' superstar break 200 points?",
+      "description": "Follow along game by game as No. 97 looks to break a benchmark that only No. 99 has done in NHL history.",
+      "published": "2026-12-31T11:24:10Z",
+      "url": "https://www.espn.com/nhl/story/_/id/50502384/nhl-2026-27-connor-mcdavid-scoring-200-points-stats-record-wayne-gretzky",
       "source": "ESPN"
     },
     {
-      "headline": "Buffalo Sabres vs. Florida Panthers: Game Highlights",
-      "description": "Buffalo Sabres vs. Florida Panthers: Game Highlights",
-      "published": "2026-12-31T03:30:21Z",
-      "url": "https://www.espn.com/video/clip/_/id/50926259/game-highlights",
+      "headline": "Nashville takes on Florida following shootout win",
+      "description": "Florida Panthers (24-11-5, in the Atlantic Division) vs. Nashville Predators (21-10-9, in the Central Division)",
+      "published": "2026-12-31T09:11:36Z",
+      "url": "http://www.espn.com/nhl/preview?gameId=401893042",
       "source": "ESPN"
     },
     {
-      "headline": "Matthew Tkachuk gets winner, Panthers rally and top Sabres 4-3 in shootout",
-      "description": "— Matthew Tkachuk scored the decisive goal in the sixth round of the shootout, and the Florida Panthers beat the Buffalo Sabres 4-3 on Wednesday night.",
-      "published": "2026-12-31T03:06:33Z",
-      "url": "http://www.espn.com/nhl/recap?gameId=401893031",
+      "headline": "Flyers bring losing streak into matchup with the Sharks",
+      "description": "Philadelphia Flyers (15-19-7, in the Metropolitan Division) vs. San Jose Sharks (21-19-3, in the Pacific Division)",
+      "published": "2026-12-31T09:11:35Z",
+      "url": "http://www.espn.com/nhl/preview?gameId=401893045",
       "source": "ESPN"
     },
     {
-      "headline": "Latvia, Slovakia secure quarterfinal spots at world junior hockey championship",
-      "description": "Rudolfs Berzkalns scored with 4:34 left and Latvia beat Norway 3-2 on Wednesday to secure a quarterfinal spot in the world junior hockey championship.",
-      "published": "2026-12-31T01:39:03Z",
-      "url": "https://www.espn.com/olympics/hockey/story/_/id/50925137/latvia-slovakia-win-world-junior-hockey-quarterfinals",
+      "headline": "Chicago plays Boston following Donato's 2-goal showing",
+      "description": "Boston Bruins (21-18-1, in the Atlantic Division) vs. Chicago Blackhawks (14-22-2, in the Central Division)",
+      "published": "2026-12-31T09:11:34Z",
+      "url": "http://www.espn.com/nhl/preview?gameId=401893043",
       "source": "ESPN"
     },
     {
-      "headline": "Washington Capitals vs. New York Islanders: Game Highlights",
-      "description": "Washington Capitals vs. New York Islanders: Game Highlights",
-      "published": "2026-12-30T23:59:14Z",
-      "url": "https://www.espn.com/video/clip/_/id/50924277/game-highlights",
+      "headline": "New Jersey brings losing streak into matchup with Anaheim",
+      "description": "New Jersey Devils (27-14, in the Metropolitan Division) vs. Anaheim Ducks (19-19-3, in the Pacific Division)",
+      "published": "2026-12-31T09:11:33Z",
+      "url": "http://www.espn.com/nhl/preview?gameId=401893044",
       "source": "ESPN"
     }
   ],
@@ -7057,28 +7499,6 @@
                   "source": "RotoWire",
                   "injury": {
                     "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3942905/injuries/605130?lang=en&region=us"
-                  }
-                },
-                {
-                  "id": "604751",
-                  "type": "news",
-                  "date": "2026-12-23T16:43Z",
-                  "headline": "out",
-                  "text": "out",
-                  "source": "RotoWire",
-                  "injury": {
-                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3942905/injuries/604751?lang=en&region=us"
-                  }
-                },
-                {
-                  "id": "604726",
-                  "type": "news",
-                  "date": "2026-12-23T12:24Z",
-                  "headline": "day-to-day",
-                  "text": "day-to-day",
-                  "source": "RotoWire",
-                  "injury": {
-                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3942905/injuries/604726?lang=en&region=us"
                   }
                 }
               ]
@@ -8901,17 +9321,6 @@
                   "source": "RotoWire",
                   "injury": {
                     "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3941946/injuries/604804?lang=en&region=us"
-                  }
-                },
-                {
-                  "id": "604723",
-                  "type": "news",
-                  "date": "2026-12-23T12:24Z",
-                  "headline": "day-to-day",
-                  "text": "day-to-day",
-                  "source": "RotoWire",
-                  "injury": {
-                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3941946/injuries/604723?lang=en&region=us"
                   }
                 }
               ]
@@ -27716,14 +28125,6 @@
                   "injury": {
                     "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/4697383/injuries/605451?lang=en&region=us"
                   }
-                },
-                {
-                  "id": "604780",
-                  "type": "news",
-                  "date": "2026-12-23T19:04Z",
-                  "headline": "Byfield scored a goal on two shots in Tuesday's 9-3 win over the Wild.",
-                  "text": "The goal was Byfield's first point in five games since he returned from a lower-body injury that cost him two contests. The 24-year-old continues to play in a second-line role and on the first power-play unit, but he has largely failed to live up to higher expectations this season. He's at 10 goals, five assists, 73 shots on net, 24 hits and a minus-9 rating over 31 appearances, giving him depth appeal in fantasy.",
-                  "source": "RotoWire"
                 }
               ]
             },
@@ -29579,14 +29980,6 @@
                   "injury": {
                     "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/4002/injuries/604856?lang=en&region=us"
                   }
-                },
-                {
-                  "id": "604785",
-                  "type": "news",
-                  "date": "2026-12-23T19:13Z",
-                  "headline": "Bogosian scored a goal and added an assist in Tuesday's 9-3 loss to the Kings.",
-                  "text": "Bogosian picked up his first multi-point effort of the campaign in this blowout loss. The veteran defenseman has maintained a bottom-four role throughout the year, and he typically won't produce much offense. He's up to three goals, five assists, 35 shots on net, 46 hits, 25 blocked shots, 16 PIM and a plus-8 rating through 38 appearances.",
-                  "source": "RotoWire"
                 }
               ]
             },
@@ -30829,17 +31222,6 @@
                   "injury": {
                     "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/5216860/injuries/604805?lang=en&region=us"
                   }
-                },
-                {
-                  "id": "604732",
-                  "type": "news",
-                  "date": "2026-12-23T12:24Z",
-                  "headline": "day-to-day",
-                  "text": "day-to-day",
-                  "source": "RotoWire",
-                  "injury": {
-                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/5216860/injuries/604732?lang=en&region=us"
-                  }
                 }
               ]
             },
@@ -31488,14 +31870,6 @@
                   "injury": {
                     "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3114755/injuries/604866?lang=en&region=us"
                   }
-                },
-                {
-                  "id": "604735",
-                  "type": "news",
-                  "date": "2026-12-23T15:14Z",
-                  "headline": "Larkin scored a goal, provided an assist and launched four shots on net in Tuesday's 4-3 overtime loss to Columbus.",
-                  "text": "Larkin stayed hot in Tuesday's OT loss, as he notched the lone goal of the game's first period before sliding the primary helper on Zachary Bolduc's game-tying goal to ultimately force overtime. The 30-year-old Larkin now has a goal in six of his last seven games during his seven-game point streak. Overall, he's up to eight goals, 18 points, 74 shots on net, 15 hits and 13 blocked shots over 24 games this season. He's found his groove as the Canadiens' second-line center and should contend for another season north of 50 points despite missing a large chunk of time prior to being traded.",
-                  "source": "RotoWire"
                 }
               ]
             },
@@ -34657,14 +35031,6 @@
                   "injury": {
                     "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/5216879/injuries/605310?lang=en&region=us"
                   }
-                },
-                {
-                  "id": "604747",
-                  "type": "news",
-                  "date": "2026-12-23T16:10Z",
-                  "headline": "Silaev scored his first career NHL goal in Tuesday's 3-2 loss to the Rangers.",
-                  "text": "The 10th overall pick in the 2024 NHL Draft has been taking a regular shift for the Devils since late November, and Silaev found the back of the net for the first time in his 14th game, creeping in from the blue line and ripping a shot past Joonas Korpisalo from the faceoff circle early in the third period. It was actually his first goal in North America, as the 20-year-old Silaev had just four assists in 15 games for AHL Utica prior to his promotion. There's still a lot of development ahead for the towering defenseman, but he's already made an impact in his brief time with New Jersey, recording 52 hits, 16 blocked shots and a plus-3 rating in those 14 games along with three points.",
-                  "source": "RotoWire"
                 }
               ]
             },
@@ -47241,17 +47607,6 @@
                   "source": "RotoWire",
                   "injury": {
                     "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/4063401/injuries/604797?lang=en&region=us"
-                  }
-                },
-                {
-                  "id": "604724",
-                  "type": "news",
-                  "date": "2026-12-23T12:24Z",
-                  "headline": "day-to-day",
-                  "text": "day-to-day",
-                  "source": "RotoWire",
-                  "injury": {
-                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/4063401/injuries/604724?lang=en&region=us"
                   }
                 }
               ]
@@ -60071,6 +60426,627 @@
       "displayName": "Toronto Maple Leafs",
       "injuries": [
         {
+          "id": "605462",
+          "longComment": "Paul was injured in the first period and is unable to continue. If he misses additional time, Zack MacEwen will likely take his place in the lineup, while William Nylander or Gavin McKenna could add some extra ice time. The Maple Leafs continue their road trip in San Jose on Saturday.",
+          "shortComment": "Paul (lower body) won't return to Wednesday's game versus the Kings.",
+          "status": "Day-To-Day",
+          "date": "2026-12-31T04:10Z",
+          "athlete": {
+            "firstName": "Nick",
+            "lastName": "Paul",
+            "displayName": "Nick Paul",
+            "shortName": "N. Paul",
+            "links": [
+              {
+                "language": "en-US",
+                "rel": [
+                  "playercard",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/3042111",
+                "text": "Player Card",
+                "shortText": "Player Card",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/stats/_/id/3042111/nick-paul",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3042111&section=stats",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "splits",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/splits/_/id/3042111/nick-paul",
+                "text": "Splits",
+                "shortText": "Splits",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/gamelog/_/id/3042111/nick-paul",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3042111&section=gamelog",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/news/_/id/3042111/nick-paul",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3042111&section=news",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/bio/_/id/3042111/nick-paul",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3042111&section=bio",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/3042111/nick-paul",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:3042111",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              }
+            ],
+            "headshot": {
+              "href": "https://a.espncdn.com/i/headshots/nhl/players/full/3042111.png",
+              "alt": "Nick Paul"
+            },
+            "position": {
+              "id": "2",
+              "name": "Left Wing",
+              "displayName": "Left Wing",
+              "abbreviation": "LW",
+              "leaf": true
+            },
+            "team": {
+              "id": "21",
+              "uid": "s:70~l:90~t:21",
+              "slug": "toronto-maple-leafs",
+              "name": "Maple Leafs",
+              "abbreviation": "TOR",
+              "displayName": "Toronto Maple Leafs",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2024-07-03T19:49Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/tor.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-07-02T15:46Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard"
+                  ],
+                  "lastUpdated": "2024-07-03T19:49Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/tor.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-07-02T15:46Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5aa11fc5-b122-f21a-1ddb-a63c5b3dddee/logos/primary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5aa11fc5-b122-f21a-1ddb-a63c5b3dddee/logos/primary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5aa11fc5-b122-f21a-1ddb-a63c5b3dddee/logos/primary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5aa11fc5-b122-f21a-1ddb-a63c5b3dddee/logos/primary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5aa11fc5-b122-f21a-1ddb-a63c5b3dddee/logos/primary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5aa11fc5-b122-f21a-1ddb-a63c5b3dddee/logos/primary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5aa11fc5-b122-f21a-1ddb-a63c5b3dddee/logos/secondary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5aa11fc5-b122-f21a-1ddb-a63c5b3dddee/logos/secondary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5aa11fc5-b122-f21a-1ddb-a63c5b3dddee/logos/secondary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5aa11fc5-b122-f21a-1ddb-a63c5b3dddee/logos/secondary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5aa11fc5-b122-f21a-1ddb-a63c5b3dddee/logos/secondary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/5aa11fc5-b122-f21a-1ddb-a63c5b3dddee/logos/secondary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                }
+              ],
+              "links": [
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/_/name/tor/toronto-maple-leafs",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "mobile",
+                    "team"
+                  ],
+                  "href": "https://m.espn.com/nhl/clubhouse?teamId=21",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/roster/_/name/tor/toronto-maple-leafs",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:21&section=roster",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/stats/_/name/tor/toronto-maple-leafs",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:21&section=stats",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/schedule/_/name/tor",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:21&section=scores",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "photos",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/photos/_/name/tor",
+                  "text": "photos",
+                  "shortText": "photos",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "tickets",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.vividseats.com/toronto-maple-leafs-tickets--sports-nhl-hockey/performer/878?wsUser=717",
+                  "text": "Tickets",
+                  "shortText": "Tickets",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "transactions",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/transactions/_/name/tor",
+                  "text": "Transactions",
+                  "shortText": "Transactions",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "injuries",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/injuries/_/name/tor",
+                  "text": "Injuries",
+                  "shortText": "Injuries",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/line-combo/_/name/tor",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:21&section=depthchart",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                }
+              ]
+            },
+            "notes": {
+              "items": [
+                {
+                  "id": "605462",
+                  "type": "news",
+                  "date": "2026-12-31T04:10Z",
+                  "headline": "Paul (lower body) won't return to Wednesday's game versus the Kings.",
+                  "text": "Paul was injured in the first period and is unable to continue. If he misses additional time, Zack MacEwen will likely take his place in the lineup, while William Nylander or Gavin McKenna could add some extra ice time. The Maple Leafs continue their road trip in San Jose on Saturday.",
+                  "source": "RotoWire",
+                  "injury": {
+                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3042111/injuries/605462?lang=en&region=us"
+                  }
+                },
+                {
+                  "id": "605461",
+                  "type": "news",
+                  "date": "2026-12-31T04:10Z",
+                  "headline": "day-to-day",
+                  "text": "day-to-day",
+                  "source": "RotoWire",
+                  "injury": {
+                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3042111/injuries/605461?lang=en&region=us"
+                  }
+                },
+                {
+                  "id": "605352",
+                  "type": "news",
+                  "date": "2026-12-30T08:00Z",
+                  "headline": "Paul scored an empty-net goal in Tuesday's 5-2 win over the Ducks.",
+                  "text": "Paul snapped a seven-game point drought with the tally. The 31-year-old forward continues to work in a middle-six role with power-play time on the second unit. Paul has five goals, eight assists, 54 shots on net, 73 hits and a minus-3 rating over 41 appearances. He's a complementary player, not a star, and his fantasy utility often peaks as a streaming option.",
+                  "source": "RotoWire"
+                }
+              ]
+            },
+            "status": {
+              "id": "1",
+              "name": "Active",
+              "type": "active",
+              "abbreviation": "Active"
+            }
+          },
+          "source": {
+            "id": "1",
+            "description": "basic/manual",
+            "state": "basic"
+          },
+          "type": {
+            "id": "6",
+            "name": "INJURY_STATUS_DAYTODAY",
+            "description": "day-to-day",
+            "abbreviation": "DD"
+          },
+          "details": {
+            "fantasyStatus": {
+              "description": "Day-To-Day",
+              "abbreviation": "Day-To-Day"
+            },
+            "type": "Lower Body",
+            "returnDate": "2027-01-02"
+          }
+        },
+        {
           "id": "597628",
           "longComment": "This move was necessary to create cap space for the activation of Dakota Joshua (abdomen) from LTIR. Wood has had no established timeline for a return, but he will be required to miss at least three more games.",
           "shortComment": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
@@ -64218,6 +65194,608 @@
       "id": "22",
       "displayName": "Vancouver Canucks",
       "injuries": [
+        {
+          "id": "605470",
+          "longComment": "day-to-day",
+          "shortComment": "day-to-day",
+          "status": "Day-To-Day",
+          "date": "2026-12-31T05:34Z",
+          "athlete": {
+            "firstName": "Elias N.",
+            "lastName": "Pettersson",
+            "displayName": "Elias N. Pettersson",
+            "shortName": "Elias N. Pettersson",
+            "links": [
+              {
+                "language": "en-US",
+                "rel": [
+                  "playercard",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/5238086",
+                "text": "Player Card",
+                "shortText": "Player Card",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/stats/_/id/5238086/elias-n-pettersson",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "stats",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5238086&section=stats",
+                "text": "Stats",
+                "shortText": "Stats",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "splits",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/splits/_/id/5238086/elias-n-pettersson",
+                "text": "Splits",
+                "shortText": "Splits",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/gamelog/_/id/5238086/elias-n-pettersson",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "gamelog",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5238086&section=gamelog",
+                "text": "Game Log",
+                "shortText": "Game Log",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/news/_/id/5238086/elias-n-pettersson",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "news",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5238086&section=news",
+                "text": "News",
+                "shortText": "News",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/bio/_/id/5238086/elias-n-pettersson",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "bio",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5238086&section=bio",
+                "text": "Bio",
+                "shortText": "Bio",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "desktop",
+                  "athlete"
+                ],
+                "href": "https://www.espn.com/nhl/player/_/id/5238086/elias-n-pettersson",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              },
+              {
+                "language": "en-US",
+                "rel": [
+                  "overview",
+                  "sportscenter",
+                  "app",
+                  "athlete"
+                ],
+                "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~a:5238086",
+                "text": "Overview",
+                "shortText": "Overview",
+                "isExternal": false,
+                "isPremium": false
+              }
+            ],
+            "headshot": {
+              "href": "https://a.espncdn.com/i/headshots/nhl/players/full/5238086.png",
+              "alt": "Elias N. Pettersson"
+            },
+            "position": {
+              "id": "4",
+              "name": "Defense",
+              "displayName": "Defense",
+              "abbreviation": "D",
+              "leaf": true
+            },
+            "team": {
+              "id": "22",
+              "uid": "s:70~l:90~t:22",
+              "slug": "vancouver-canucks",
+              "name": "Canucks",
+              "abbreviation": "VAN",
+              "displayName": "Vancouver Canucks",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2024-07-03T19:59Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/van.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-07-02T15:46Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard"
+                  ],
+                  "lastUpdated": "2024-07-03T19:59Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/scoreboard/van.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-07-02T15:46Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/64856285-41c1-61e8-4b7f-72a347c8c018/logos/primary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/64856285-41c1-61e8-4b7f-72a347c8c018/logos/primary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/64856285-41c1-61e8-4b7f-72a347c8c018/logos/primary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/64856285-41c1-61e8-4b7f-72a347c8c018/logos/primary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/64856285-41c1-61e8-4b7f-72a347c8c018/logos/primary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/64856285-41c1-61e8-4b7f-72a347c8c018/logos/primary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/64856285-41c1-61e8-4b7f-72a347c8c018/logos/secondary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/64856285-41c1-61e8-4b7f-72a347c8c018/logos/secondary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/64856285-41c1-61e8-4b7f-72a347c8c018/logos/secondary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/64856285-41c1-61e8-4b7f-72a347c8c018/logos/secondary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/64856285-41c1-61e8-4b7f-72a347c8c018/logos/secondary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/64856285-41c1-61e8-4b7f-72a347c8c018/logos/secondary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:31Z"
+                }
+              ],
+              "links": [
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/_/name/van/vancouver-canucks",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "clubhouse",
+                    "mobile",
+                    "team"
+                  ],
+                  "href": "https://m.espn.com/nhl/clubhouse?teamId=22",
+                  "text": "Clubhouse",
+                  "shortText": "Clubhouse",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/roster/_/name/van/vancouver-canucks",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "roster",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:22&section=roster",
+                  "text": "Roster",
+                  "shortText": "Roster",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/stats/_/name/van/vancouver-canucks",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "stats",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:22&section=stats",
+                  "text": "Statistics",
+                  "shortText": "Statistics",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/schedule/_/name/van",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "schedule",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:22&section=scores",
+                  "text": "Schedule",
+                  "shortText": "Schedule",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "photos",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/photos/_/name/van",
+                  "text": "photos",
+                  "shortText": "photos",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "tickets",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.vividseats.com/vancouver-canucks-tickets--sports-nhl-hockey/performer/909?wsUser=717",
+                  "text": "Tickets",
+                  "shortText": "Tickets",
+                  "isExternal": true,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "transactions",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/transactions/_/name/van",
+                  "text": "Transactions",
+                  "shortText": "Transactions",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "injuries",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/injuries/_/name/van",
+                  "text": "Injuries",
+                  "shortText": "Injuries",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nhl/team/line-combo/_/name/van",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                },
+                {
+                  "language": "en-US",
+                  "rel": [
+                    "depthchart",
+                    "sportscenter",
+                    "app",
+                    "team"
+                  ],
+                  "href": "sportscenter://x-callback-url/showClubhouse?uid=s:70~l:90~t:22&section=depthchart",
+                  "text": "Line Combo",
+                  "shortText": "Line Combo",
+                  "isExternal": false,
+                  "isPremium": false
+                }
+              ]
+            },
+            "notes": {
+              "items": [
+                {
+                  "id": "605470",
+                  "type": "news",
+                  "date": "2026-12-31T05:34Z",
+                  "headline": "day-to-day",
+                  "text": "day-to-day",
+                  "source": "RotoWire",
+                  "injury": {
+                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/5238086/injuries/605470?lang=en&region=us"
+                  }
+                }
+              ]
+            },
+            "status": {
+              "id": "1",
+              "name": "Active",
+              "type": "active",
+              "abbreviation": "Active"
+            }
+          },
+          "source": {
+            "id": "1",
+            "description": "basic/manual",
+            "state": "basic"
+          },
+          "type": {
+            "id": "6",
+            "name": "INJURY_STATUS_DAYTODAY",
+            "description": "day-to-day",
+            "abbreviation": "DD"
+          },
+          "details": {
+            "fantasyStatus": {
+              "description": "Day-To-Day",
+              "abbreviation": "Day-To-Day"
+            },
+            "type": "Hand",
+            "returnDate": "2027-01-02"
+          }
+        },
         {
           "id": "605448",
           "longComment": "Bains will miss his second straight game, though the Canucks have not given a specific update on his status. His next chance to play comes over the weekend as the Canucks head into a road back-to-back set. They'll visit the Mammoth on Saturday and the Kraken on Sunday.",
@@ -70297,17 +71875,6 @@
                   "injury": {
                     "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3904186/injuries/604860?lang=en&region=us"
                   }
-                },
-                {
-                  "id": "604722",
-                  "type": "news",
-                  "date": "2026-12-23T12:24Z",
-                  "headline": "day-to-day",
-                  "text": "day-to-day",
-                  "source": "RotoWire",
-                  "injury": {
-                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3904186/injuries/604722?lang=en&region=us"
-                  }
                 }
               ]
             },
@@ -70975,17 +72542,6 @@
                   "source": "RotoWire",
                   "injury": {
                     "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3151096/injuries/604861?lang=en&region=us"
-                  }
-                },
-                {
-                  "id": "604727",
-                  "type": "news",
-                  "date": "2026-12-23T12:24Z",
-                  "headline": "day-to-day",
-                  "text": "day-to-day",
-                  "source": "RotoWire",
-                  "injury": {
-                    "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/seasons/2027/athletes/3151096/injuries/604727?lang=en&region=us"
                   }
                 }
               ]
